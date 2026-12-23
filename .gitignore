@@ -1,0 +1,7 @@
+test/tekrar/
+test/kaynak/
+__pycache__/
+.DS_Store
+*.pdf
+*.app
+*.zip

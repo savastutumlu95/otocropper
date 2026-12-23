@@ -1,0 +1,364 @@
+{
+"kitap": "kktc_kgs1_2026",
+"sayfa_sayisi": 20,
+"soru": 51,
+"sorular": [
+{
+"bolum": "Türkçe",
+"no": 1,
+"sayfa": 3,
+"x": 0.0924,
+"y": 0.4107
+},
+{
+"bolum": "Türkçe",
+"no": 2,
+"sayfa": 3,
+"x": 0.0921,
+"y": 0.7996
+},
+{
+"bolum": "Türkçe",
+"no": 3,
+"sayfa": 4,
+"x": 0.0887,
+"y": 0.0945
+},
+{
+"bolum": "Türkçe",
+"no": 4,
+"sayfa": 4,
+"x": 0.0886,
+"y": 0.4082
+},
+{
+"bolum": "Türkçe",
+"no": 5,
+"sayfa": 4,
+"x": 0.0887,
+"y": 0.6518
+},
+{
+"bolum": "Türkçe",
+"no": 6,
+"sayfa": 5,
+"x": 0.0922,
+"y": 0.0976
+},
+{
+"bolum": "Türkçe",
+"no": 7,
+"sayfa": 5,
+"x": 0.0933,
+"y": 0.5111
+},
+{
+"bolum": "Türkçe",
+"no": 8,
+"sayfa": 6,
+"x": 0.0887,
+"y": 0.0945
+},
+{
+"bolum": "Türkçe",
+"no": 9,
+"sayfa": 6,
+"x": 0.0886,
+"y": 0.5183
+},
+{
+"bolum": "Türkçe",
+"no": 10,
+"sayfa": 7,
+"x": 0.0882,
+"y": 0.096
+},
+{
+"bolum": "Türkçe",
+"no": 11,
+"sayfa": 7,
+"x": 0.0872,
+"y": 0.4239
+},
+{
+"bolum": "Türkçe",
+"no": 12,
+"sayfa": 7,
+"x": 0.0873,
+"y": 0.671
+},
+{
+"bolum": "Türkçe",
+"no": 13,
+"sayfa": 8,
+"x": 0.0839,
+"y": 0.0944
+},
+{
+"bolum": "Türkçe",
+"no": 14,
+"sayfa": 8,
+"x": 0.0841,
+"y": 0.6378
+},
+{
+"bolum": "Türkçe",
+"no": 15,
+"sayfa": 9,
+"x": 0.0874,
+"y": 0.0936
+},
+{
+"bolum": "Türkçe",
+"no": 16,
+"sayfa": 9,
+"x": 0.0883,
+"y": 0.3556
+},
+{
+"bolum": "Türkçe",
+"no": 17,
+"sayfa": 9,
+"x": 0.0882,
+"y": 0.709
+},
+{
+"bolum": "Türkçe",
+"no": 18,
+"sayfa": 10,
+"x": 0.084,
+"y": 0.0961
+},
+{
+"bolum": "Türkçe",
+"no": 19,
+"sayfa": 10,
+"x": 0.0858,
+"y": 0.4465
+},
+{
+"bolum": "Türkçe",
+"no": 20,
+"sayfa": 10,
+"x": 0.0837,
+"y": 0.6665
+},
+{
+"bolum": "Türkçe",
+"no": 21,
+"sayfa": 11,
+"x": 0.087,
+"y": 0.0953
+},
+{
+"bolum": "Türkçe",
+"no": 22,
+"sayfa": 11,
+"x": 0.087,
+"y": 0.3699
+},
+{
+"bolum": "Türkçe",
+"no": 23,
+"sayfa": 11,
+"x": 0.087,
+"y": 0.5362
+},
+{
+"bolum": "Türkçe",
+"no": 24,
+"sayfa": 11,
+"x": 0.0872,
+"y": 0.8148
+},
+{
+"bolum": "Türkçe",
+"no": 25,
+"sayfa": 12,
+"x": 0.0835,
+"y": 0.0961
+},
+{
+"bolum": "Türkçe",
+"no": 26,
+"sayfa": 12,
+"x": 0.0856,
+"y": 0.3698
+},
+{
+"bolum": "Türkçe",
+"no": 27,
+"sayfa": 12,
+"x": 0.0855,
+"y": 0.6184
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 1,
+"sayfa": 13,
+"x": 0.0931,
+"y": 0.0944
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 2,
+"sayfa": 13,
+"x": 0.0929,
+"y": 0.4964
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 3,
+"sayfa": 14,
+"x": 0.0884,
+"y": 0.0965
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 4,
+"sayfa": 14,
+"x": 0.0884,
+"y": 0.3656
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 5,
+"sayfa": 14,
+"x": 0.0884,
+"y": 0.7069
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 6,
+"sayfa": 15,
+"x": 0.093,
+"y": 0.0945
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 7,
+"sayfa": 15,
+"x": 0.0928,
+"y": 0.3156
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 8,
+"sayfa": 15,
+"x": 0.0928,
+"y": 0.6437
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 9,
+"sayfa": 16,
+"x": 0.0903,
+"y": 0.0931
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 10,
+"sayfa": 16,
+"x": 0.0857,
+"y": 0.3794
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 11,
+"sayfa": 16,
+"x": 0.0855,
+"y": 0.7476
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 12,
+"sayfa": 17,
+"x": 0.0853,
+"y": 0.0942
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 13,
+"sayfa": 17,
+"x": 0.0853,
+"y": 0.3222
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 14,
+"sayfa": 17,
+"x": 0.0855,
+"y": 0.5198
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 1,
+"sayfa": 18,
+"x": 0.0886,
+"y": 0.0957
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 2,
+"sayfa": 18,
+"x": 0.0905,
+"y": 0.3229
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 3,
+"sayfa": 18,
+"x": 0.0905,
+"y": 0.5445
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 4,
+"sayfa": 18,
+"x": 0.0905,
+"y": 0.7537
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 5,
+"sayfa": 19,
+"x": 0.093,
+"y": 0.0945
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 6,
+"sayfa": 19,
+"x": 0.0931,
+"y": 0.2879
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 7,
+"sayfa": 19,
+"x": 0.093,
+"y": 0.5231
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 8,
+"sayfa": 19,
+"x": 0.093,
+"y": 0.7809
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 9,
+"sayfa": 20,
+"x": 0.0882,
+"y": 0.0957
+},
+{
+"bolum": "Sosyal Bilgiler",
+"no": 10,
+"sayfa": 20,
+"x": 0.0834,
+"y": 0.3606
+}
+]
+}

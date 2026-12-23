@@ -1,0 +1,350 @@
+{
+"kitap": "kktc_kgs2_2026",
+"sayfa_sayisi": 18,
+"soru": 49,
+"sorular": [
+{
+"bolum": "İngilizce",
+"no": 1,
+"sayfa": 3,
+"x": 0.0924,
+"y": 0.1445
+},
+{
+"bolum": "İngilizce",
+"no": 2,
+"sayfa": 3,
+"x": 0.0921,
+"y": 0.3478
+},
+{
+"bolum": "İngilizce",
+"no": 3,
+"sayfa": 3,
+"x": 0.0921,
+"y": 0.5578
+},
+{
+"bolum": "İngilizce",
+"no": 4,
+"sayfa": 3,
+"x": 0.0921,
+"y": 0.7744
+},
+{
+"bolum": "İngilizce",
+"no": 5,
+"sayfa": 4,
+"x": 0.0907,
+"y": 0.0948
+},
+{
+"bolum": "İngilizce",
+"no": 6,
+"sayfa": 4,
+"x": 0.0908,
+"y": 0.2916
+},
+{
+"bolum": "İngilizce",
+"no": 7,
+"sayfa": 4,
+"x": 0.0907,
+"y": 0.5516
+},
+{
+"bolum": "İngilizce",
+"no": 8,
+"sayfa": 4,
+"x": 0.0899,
+"y": 0.7751
+},
+{
+"bolum": "İngilizce",
+"no": 9,
+"sayfa": 5,
+"x": 0.0911,
+"y": 0.0947
+},
+{
+"bolum": "İngilizce",
+"no": 10,
+"sayfa": 5,
+"x": 0.0865,
+"y": 0.3056
+},
+{
+"bolum": "İngilizce",
+"no": 11,
+"sayfa": 5,
+"x": 0.0864,
+"y": 0.5137
+},
+{
+"bolum": "İngilizce",
+"no": 12,
+"sayfa": 5,
+"x": 0.0864,
+"y": 0.716
+},
+{
+"bolum": "İngilizce",
+"no": 13,
+"sayfa": 6,
+"x": 0.085,
+"y": 0.093
+},
+{
+"bolum": "İngilizce",
+"no": 14,
+"sayfa": 6,
+"x": 0.0861,
+"y": 0.4198
+},
+{
+"bolum": "İngilizce",
+"no": 15,
+"sayfa": 7,
+"x": 0.0897,
+"y": 0.7277
+},
+{
+"bolum": "İngilizce",
+"no": 16,
+"sayfa": 7,
+"x": 0.0894,
+"y": 0.7737
+},
+{
+"bolum": "İngilizce",
+"no": 17,
+"sayfa": 7,
+"x": 0.0893,
+"y": 0.8219
+},
+{
+"bolum": "İngilizce",
+"no": 18,
+"sayfa": 7,
+"x": 0.0894,
+"y": 0.871
+},
+{
+"bolum": "İngilizce",
+"no": 19,
+"sayfa": 8,
+"x": 0.0853,
+"y": 0.7869
+},
+{
+"bolum": "İngilizce",
+"no": 20,
+"sayfa": 9,
+"x": 0.087,
+"y": 0.0928
+},
+{
+"bolum": "İngilizce",
+"no": 21,
+"sayfa": 9,
+"x": 0.0868,
+"y": 0.2798
+},
+{
+"bolum": "İngilizce",
+"no": 22,
+"sayfa": 9,
+"x": 0.0869,
+"y": 0.4602
+},
+{
+"bolum": "Matematik",
+"no": 1,
+"sayfa": 10,
+"x": 0.0909,
+"y": 0.0955
+},
+{
+"bolum": "Matematik",
+"no": 2,
+"sayfa": 10,
+"x": 0.0907,
+"y": 0.3104
+},
+{
+"bolum": "Matematik",
+"no": 3,
+"sayfa": 10,
+"x": 0.0903,
+"y": 0.6106
+},
+{
+"bolum": "Matematik",
+"no": 4,
+"sayfa": 11,
+"x": 0.0921,
+"y": 0.0957
+},
+{
+"bolum": "Matematik",
+"no": 5,
+"sayfa": 11,
+"x": 0.0921,
+"y": 0.2602
+},
+{
+"bolum": "Matematik",
+"no": 6,
+"sayfa": 11,
+"x": 0.0922,
+"y": 0.5653
+},
+{
+"bolum": "Matematik",
+"no": 7,
+"sayfa": 12,
+"x": 0.0913,
+"y": 0.0949
+},
+{
+"bolum": "Matematik",
+"no": 8,
+"sayfa": 12,
+"x": 0.0904,
+"y": 0.4463
+},
+{
+"bolum": "Matematik",
+"no": 9,
+"sayfa": 12,
+"x": 0.0904,
+"y": 0.6865
+},
+{
+"bolum": "Matematik",
+"no": 10,
+"sayfa": 13,
+"x": 0.0865,
+"y": 0.0957
+},
+{
+"bolum": "Matematik",
+"no": 11,
+"sayfa": 13,
+"x": 0.0864,
+"y": 0.3113
+},
+{
+"bolum": "Matematik",
+"no": 12,
+"sayfa": 13,
+"x": 0.0864,
+"y": 0.6709
+},
+{
+"bolum": "Matematik",
+"no": 13,
+"sayfa": 14,
+"x": 0.085,
+"y": 0.095
+},
+{
+"bolum": "Matematik",
+"no": 14,
+"sayfa": 14,
+"x": 0.0852,
+"y": 0.315
+},
+{
+"bolum": "Matematik",
+"no": 15,
+"sayfa": 14,
+"x": 0.0849,
+"y": 0.7262
+},
+{
+"bolum": "Matematik",
+"no": 16,
+"sayfa": 15,
+"x": 0.0865,
+"y": 0.0957
+},
+{
+"bolum": "Matematik",
+"no": 17,
+"sayfa": 15,
+"x": 0.0864,
+"y": 0.4384
+},
+{
+"bolum": "Matematik",
+"no": 18,
+"sayfa": 15,
+"x": 0.0865,
+"y": 0.6335
+},
+{
+"bolum": "Matematik",
+"no": 19,
+"sayfa": 16,
+"x": 0.085,
+"y": 0.0947
+},
+{
+"bolum": "Matematik",
+"no": 20,
+"sayfa": 16,
+"x": 0.0848,
+"y": 0.3157
+},
+{
+"bolum": "Matematik",
+"no": 21,
+"sayfa": 16,
+"x": 0.0846,
+"y": 0.6056
+},
+{
+"bolum": "Matematik",
+"no": 22,
+"sayfa": 16,
+"x": 0.0847,
+"y": 0.783
+},
+{
+"bolum": "Matematik",
+"no": 23,
+"sayfa": 17,
+"x": 0.0861,
+"y": 0.0939
+},
+{
+"bolum": "Matematik",
+"no": 24,
+"sayfa": 17,
+"x": 0.0863,
+"y": 0.546
+},
+{
+"bolum": "Matematik",
+"no": 25,
+"sayfa": 18,
+"x": 0.0847,
+"y": 0.0946
+},
+{
+"bolum": "Matematik",
+"no": 26,
+"sayfa": 18,
+"x": 0.0849,
+"y": 0.4236
+},
+{
+"bolum": "Matematik",
+"no": 27,
+"sayfa": 18,
+"x": 0.0848,
+"y": 0.6684
+}
+]
+}

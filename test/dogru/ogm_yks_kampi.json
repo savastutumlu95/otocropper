@@ -1,0 +1,7917 @@
+{
+"kitap": "ogm_yks_kampi",
+"sayfa_sayisi": 262,
+"soru": 1130,
+"sorular": [
+{
+"bolum": "Türkçe Test-1",
+"no": 1,
+"sayfa": 13,
+"x": 0.0746,
+"y": 0.1148
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 2,
+"sayfa": 13,
+"x": 0.0753,
+"y": 0.4471
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 3,
+"sayfa": 13,
+"x": 0.0753,
+"y": 0.7249
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 4,
+"sayfa": 13,
+"x": 0.5278,
+"y": 0.1148
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 5,
+"sayfa": 13,
+"x": 0.5277,
+"y": 0.4204
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 6,
+"sayfa": 13,
+"x": 0.5277,
+"y": 0.7288
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 7,
+"sayfa": 14,
+"x": 0.083,
+"y": 0.0705
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 8,
+"sayfa": 14,
+"x": 0.0754,
+"y": 0.556
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 9,
+"sayfa": 14,
+"x": 0.5278,
+"y": 0.0672
+},
+{
+"bolum": "Türkçe Test-1",
+"no": 10,
+"sayfa": 14,
+"x": 0.532,
+"y": 0.6353
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 1,
+"sayfa": 15,
+"x": 0.0746,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 2,
+"sayfa": 15,
+"x": 0.0753,
+"y": 0.6387
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 3,
+"sayfa": 15,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 4,
+"sayfa": 15,
+"x": 0.5278,
+"y": 0.6646
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 5,
+"sayfa": 16,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 6,
+"sayfa": 16,
+"x": 0.0644,
+"y": 0.352
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 7,
+"sayfa": 16,
+"x": 0.0644,
+"y": 0.6612
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 8,
+"sayfa": 16,
+"x": 0.5168,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 9,
+"sayfa": 16,
+"x": 0.5168,
+"y": 0.3242
+},
+{
+"bolum": "Türkçe Test-2",
+"no": 10,
+"sayfa": 16,
+"x": 0.5211,
+"y": 0.7263
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 1,
+"sayfa": 17,
+"x": 0.0746,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 2,
+"sayfa": 17,
+"x": 0.0753,
+"y": 0.4261
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 3,
+"sayfa": 17,
+"x": 0.0753,
+"y": 0.7582
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 4,
+"sayfa": 17,
+"x": 0.5278,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 5,
+"sayfa": 17,
+"x": 0.5277,
+"y": 0.396
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 6,
+"sayfa": 17,
+"x": 0.5277,
+"y": 0.711
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 7,
+"sayfa": 18,
+"x": 0.0626,
+"y": 0.0697
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 8,
+"sayfa": 18,
+"x": 0.0626,
+"y": 0.6696
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 9,
+"sayfa": 18,
+"x": 0.5174,
+"y": 0.0697
+},
+{
+"bolum": "Türkçe Test-3",
+"no": 10,
+"sayfa": 18,
+"x": 0.5216,
+"y": 0.5108
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 1,
+"sayfa": 19,
+"x": 0.0746,
+"y": 0.1075
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 2,
+"sayfa": 19,
+"x": 0.0753,
+"y": 0.4457
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 3,
+"sayfa": 19,
+"x": 0.0753,
+"y": 0.7267
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 4,
+"sayfa": 19,
+"x": 0.5301,
+"y": 0.1075
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 5,
+"sayfa": 19,
+"x": 0.5301,
+"y": 0.3847
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 6,
+"sayfa": 19,
+"x": 0.5301,
+"y": 0.744
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 7,
+"sayfa": 20,
+"x": 0.0754,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 8,
+"sayfa": 20,
+"x": 0.0754,
+"y": 0.6221
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 9,
+"sayfa": 20,
+"x": 0.5301,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-4",
+"no": 10,
+"sayfa": 20,
+"x": 0.5344,
+"y": 0.6882
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 1,
+"sayfa": 21,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 2,
+"sayfa": 21,
+"x": 0.0643,
+"y": 0.5754
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 3,
+"sayfa": 21,
+"x": 0.5191,
+"y": 0.1081
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 4,
+"sayfa": 21,
+"x": 0.5192,
+"y": 0.419
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 5,
+"sayfa": 21,
+"x": 0.5191,
+"y": 0.7287
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 6,
+"sayfa": 22,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 7,
+"sayfa": 22,
+"x": 0.0754,
+"y": 0.3839
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 8,
+"sayfa": 22,
+"x": 0.0754,
+"y": 0.6604
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 9,
+"sayfa": 22,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-5",
+"no": 10,
+"sayfa": 22,
+"x": 0.5344,
+"y": 0.7004
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 1,
+"sayfa": 23,
+"x": 0.0746,
+"y": 0.1264
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 2,
+"sayfa": 23,
+"x": 0.0753,
+"y": 0.4064
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 3,
+"sayfa": 23,
+"x": 0.0753,
+"y": 0.7044
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 4,
+"sayfa": 23,
+"x": 0.5301,
+"y": 0.1115
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 5,
+"sayfa": 23,
+"x": 0.5301,
+"y": 0.3858
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 6,
+"sayfa": 23,
+"x": 0.5301,
+"y": 0.7234
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 7,
+"sayfa": 24,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 8,
+"sayfa": 24,
+"x": 0.0754,
+"y": 0.6551
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 9,
+"sayfa": 24,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-6",
+"no": 10,
+"sayfa": 24,
+"x": 0.5344,
+"y": 0.6606
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 1,
+"sayfa": 25,
+"x": 0.0746,
+"y": 0.1197
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 2,
+"sayfa": 25,
+"x": 0.0753,
+"y": 0.479
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 3,
+"sayfa": 25,
+"x": 0.5301,
+"y": 0.1198
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 4,
+"sayfa": 25,
+"x": 0.5301,
+"y": 0.6409
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 5,
+"sayfa": 26,
+"x": 0.0753,
+"y": 0.0636
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 6,
+"sayfa": 26,
+"x": 0.0754,
+"y": 0.4742
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 7,
+"sayfa": 26,
+"x": 0.0754,
+"y": 0.746
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 8,
+"sayfa": 26,
+"x": 0.5302,
+"y": 0.0636
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 9,
+"sayfa": 26,
+"x": 0.5301,
+"y": 0.2985
+},
+{
+"bolum": "Türkçe Test-7",
+"no": 10,
+"sayfa": 26,
+"x": 0.5344,
+"y": 0.588
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 1,
+"sayfa": 27,
+"x": 0.0746,
+"y": 0.1336
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 2,
+"sayfa": 27,
+"x": 0.0753,
+"y": 0.6186
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 3,
+"sayfa": 27,
+"x": 0.5301,
+"y": 0.1081
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 4,
+"sayfa": 27,
+"x": 0.5301,
+"y": 0.5488
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 5,
+"sayfa": 28,
+"x": 0.0753,
+"y": 0.0713
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 6,
+"sayfa": 28,
+"x": 0.0754,
+"y": 0.3946
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 7,
+"sayfa": 28,
+"x": 0.0754,
+"y": 0.7005
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 8,
+"sayfa": 28,
+"x": 0.5302,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 9,
+"sayfa": 28,
+"x": 0.5301,
+"y": 0.3634
+},
+{
+"bolum": "Türkçe Test-8",
+"no": 10,
+"sayfa": 28,
+"x": 0.5344,
+"y": 0.6867
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 1,
+"sayfa": 29,
+"x": 0.0746,
+"y": 0.1336
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 2,
+"sayfa": 29,
+"x": 0.0753,
+"y": 0.6566
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 3,
+"sayfa": 29,
+"x": 0.5301,
+"y": 0.1081
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 4,
+"sayfa": 29,
+"x": 0.5301,
+"y": 0.4139
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 5,
+"sayfa": 29,
+"x": 0.5301,
+"y": 0.7301
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 6,
+"sayfa": 30,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 7,
+"sayfa": 30,
+"x": 0.0754,
+"y": 0.6045
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 8,
+"sayfa": 30,
+"x": 0.5302,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 9,
+"sayfa": 30,
+"x": 0.5301,
+"y": 0.4398
+},
+{
+"bolum": "Türkçe Test-9",
+"no": 10,
+"sayfa": 30,
+"x": 0.5344,
+"y": 0.7449
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 1,
+"sayfa": 31,
+"x": 0.0746,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 2,
+"sayfa": 31,
+"x": 0.0753,
+"y": 0.418
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 3,
+"sayfa": 31,
+"x": 0.0753,
+"y": 0.6781
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 4,
+"sayfa": 31,
+"x": 0.5301,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 5,
+"sayfa": 31,
+"x": 0.5301,
+"y": 0.5742
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 6,
+"sayfa": 32,
+"x": 0.0754,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 7,
+"sayfa": 32,
+"x": 0.0754,
+"y": 0.5793
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 8,
+"sayfa": 32,
+"x": 0.5302,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 9,
+"sayfa": 32,
+"x": 0.5301,
+"y": 0.4147
+},
+{
+"bolum": "Türkçe Test-10",
+"no": 10,
+"sayfa": 32,
+"x": 0.5344,
+"y": 0.7253
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 1,
+"sayfa": 33,
+"x": 0.0746,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 2,
+"sayfa": 33,
+"x": 0.0753,
+"y": 0.3627
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 3,
+"sayfa": 33,
+"x": 0.0753,
+"y": 0.6807
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 4,
+"sayfa": 33,
+"x": 0.5301,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 5,
+"sayfa": 33,
+"x": 0.5301,
+"y": 0.4054
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 6,
+"sayfa": 33,
+"x": 0.5301,
+"y": 0.6617
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 7,
+"sayfa": 34,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 8,
+"sayfa": 34,
+"x": 0.0754,
+"y": 0.5437
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 9,
+"sayfa": 34,
+"x": 0.5301,
+"y": 0.0968
+},
+{
+"bolum": "Türkçe Test-11",
+"no": 10,
+"sayfa": 34,
+"x": 0.5344,
+"y": 0.7072
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 1,
+"sayfa": 35,
+"x": 0.0746,
+"y": 0.135
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 2,
+"sayfa": 35,
+"x": 0.0753,
+"y": 0.4426
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 3,
+"sayfa": 35,
+"x": 0.0753,
+"y": 0.7753
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 4,
+"sayfa": 35,
+"x": 0.5301,
+"y": 0.1094
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 5,
+"sayfa": 35,
+"x": 0.5301,
+"y": 0.5652
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 6,
+"sayfa": 36,
+"x": 0.0754,
+"y": 0.0724
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 7,
+"sayfa": 36,
+"x": 0.0754,
+"y": 0.4426
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 8,
+"sayfa": 36,
+"x": 0.0754,
+"y": 0.6877
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 9,
+"sayfa": 36,
+"x": 0.5301,
+"y": 0.098
+},
+{
+"bolum": "Türkçe Test-12",
+"no": 10,
+"sayfa": 36,
+"x": 0.5344,
+"y": 0.6523
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 1,
+"sayfa": 37,
+"x": 0.0746,
+"y": 0.1247
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 2,
+"sayfa": 37,
+"x": 0.0753,
+"y": 0.4377
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 3,
+"sayfa": 37,
+"x": 0.0753,
+"y": 0.73
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 4,
+"sayfa": 37,
+"x": 0.5301,
+"y": 0.1074
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 5,
+"sayfa": 37,
+"x": 0.5301,
+"y": 0.3369
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 6,
+"sayfa": 37,
+"x": 0.5301,
+"y": 0.7018
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 7,
+"sayfa": 38,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 8,
+"sayfa": 38,
+"x": 0.0754,
+"y": 0.7109
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 9,
+"sayfa": 38,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-13",
+"no": 10,
+"sayfa": 38,
+"x": 0.5344,
+"y": 0.5632
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 1,
+"sayfa": 39,
+"x": 0.0746,
+"y": 0.1137
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 2,
+"sayfa": 39,
+"x": 0.0753,
+"y": 0.4088
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 3,
+"sayfa": 39,
+"x": 0.0753,
+"y": 0.7089
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 4,
+"sayfa": 39,
+"x": 0.5301,
+"y": 0.1375
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 5,
+"sayfa": 39,
+"x": 0.5301,
+"y": 0.703
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 6,
+"sayfa": 40,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 7,
+"sayfa": 40,
+"x": 0.0754,
+"y": 0.691
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 8,
+"sayfa": 40,
+"x": 0.5302,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 9,
+"sayfa": 40,
+"x": 0.5301,
+"y": 0.4308
+},
+{
+"bolum": "Türkçe Test-14",
+"no": 10,
+"sayfa": 40,
+"x": 0.5344,
+"y": 0.7078
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 1,
+"sayfa": 41,
+"x": 0.0746,
+"y": 0.113
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 2,
+"sayfa": 41,
+"x": 0.0753,
+"y": 0.7074
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 3,
+"sayfa": 41,
+"x": 0.5301,
+"y": 0.1132
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 4,
+"sayfa": 41,
+"x": 0.5301,
+"y": 0.4739
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 5,
+"sayfa": 41,
+"x": 0.5301,
+"y": 0.7315
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 6,
+"sayfa": 42,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 7,
+"sayfa": 42,
+"x": 0.0754,
+"y": 0.4252
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 8,
+"sayfa": 42,
+"x": 0.0754,
+"y": 0.7228
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 9,
+"sayfa": 42,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-15",
+"no": 10,
+"sayfa": 42,
+"x": 0.5344,
+"y": 0.5247
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 1,
+"sayfa": 43,
+"x": 0.0746,
+"y": 0.1125
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 2,
+"sayfa": 43,
+"x": 0.0753,
+"y": 0.6352
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 3,
+"sayfa": 43,
+"x": 0.5301,
+"y": 0.1126
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 4,
+"sayfa": 43,
+"x": 0.5301,
+"y": 0.6161
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 5,
+"sayfa": 44,
+"x": 0.0753,
+"y": 0.0713
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 6,
+"sayfa": 44,
+"x": 0.0754,
+"y": 0.4047
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 7,
+"sayfa": 44,
+"x": 0.0754,
+"y": 0.6916
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 8,
+"sayfa": 44,
+"x": 0.5302,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 9,
+"sayfa": 44,
+"x": 0.5301,
+"y": 0.4165
+},
+{
+"bolum": "Türkçe Test-16",
+"no": 10,
+"sayfa": 44,
+"x": 0.5344,
+"y": 0.7291
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 1,
+"sayfa": 45,
+"x": 0.0746,
+"y": 0.1223
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 2,
+"sayfa": 45,
+"x": 0.0753,
+"y": 0.6524
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 3,
+"sayfa": 45,
+"x": 0.5301,
+"y": 0.1076
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 4,
+"sayfa": 45,
+"x": 0.5301,
+"y": 0.4876
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 5,
+"sayfa": 45,
+"x": 0.5301,
+"y": 0.7134
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 6,
+"sayfa": 46,
+"x": 0.0754,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 7,
+"sayfa": 46,
+"x": 0.0754,
+"y": 0.3084
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 8,
+"sayfa": 46,
+"x": 0.0754,
+"y": 0.5903
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 9,
+"sayfa": 46,
+"x": 0.5301,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-17",
+"no": 10,
+"sayfa": 46,
+"x": 0.5344,
+"y": 0.6965
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 1,
+"sayfa": 47,
+"x": 0.0746,
+"y": 0.1252
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 2,
+"sayfa": 47,
+"x": 0.0753,
+"y": 0.392
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 3,
+"sayfa": 47,
+"x": 0.0753,
+"y": 0.7255
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 4,
+"sayfa": 47,
+"x": 0.5301,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 5,
+"sayfa": 47,
+"x": 0.5301,
+"y": 0.6452
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 6,
+"sayfa": 48,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 7,
+"sayfa": 48,
+"x": 0.0754,
+"y": 0.4664
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 8,
+"sayfa": 48,
+"x": 0.0754,
+"y": 0.6919
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 9,
+"sayfa": 48,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-18",
+"no": 10,
+"sayfa": 48,
+"x": 0.5344,
+"y": 0.5994
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 1,
+"sayfa": 49,
+"x": 0.0746,
+"y": 0.1075
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 2,
+"sayfa": 49,
+"x": 0.0753,
+"y": 0.6896
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 3,
+"sayfa": 49,
+"x": 0.5301,
+"y": 0.1076
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 4,
+"sayfa": 49,
+"x": 0.5301,
+"y": 0.4682
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 5,
+"sayfa": 49,
+"x": 0.5301,
+"y": 0.704
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 6,
+"sayfa": 50,
+"x": 0.0754,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 7,
+"sayfa": 50,
+"x": 0.0754,
+"y": 0.3755
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 8,
+"sayfa": 50,
+"x": 0.0754,
+"y": 0.6491
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 9,
+"sayfa": 50,
+"x": 0.5301,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-19",
+"no": 10,
+"sayfa": 50,
+"x": 0.5344,
+"y": 0.7027
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 1,
+"sayfa": 51,
+"x": 0.0746,
+"y": 0.1092
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 2,
+"sayfa": 51,
+"x": 0.0753,
+"y": 0.6631
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 3,
+"sayfa": 51,
+"x": 0.5301,
+"y": 0.1265
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 4,
+"sayfa": 51,
+"x": 0.5301,
+"y": 0.4581
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 5,
+"sayfa": 51,
+"x": 0.5301,
+"y": 0.7348
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 6,
+"sayfa": 52,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 7,
+"sayfa": 52,
+"x": 0.0754,
+"y": 0.4353
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 8,
+"sayfa": 52,
+"x": 0.0754,
+"y": 0.7031
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 9,
+"sayfa": 52,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-20",
+"no": 10,
+"sayfa": 52,
+"x": 0.5344,
+"y": 0.6464
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 1,
+"sayfa": 53,
+"x": 0.0746,
+"y": 0.108
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 2,
+"sayfa": 53,
+"x": 0.0753,
+"y": 0.6539
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 3,
+"sayfa": 53,
+"x": 0.5302,
+"y": 0.1081
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 4,
+"sayfa": 53,
+"x": 0.5301,
+"y": 0.4258
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 5,
+"sayfa": 53,
+"x": 0.5301,
+"y": 0.6888
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 6,
+"sayfa": 54,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 7,
+"sayfa": 54,
+"x": 0.0754,
+"y": 0.3708
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 8,
+"sayfa": 54,
+"x": 0.0754,
+"y": 0.6444
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 9,
+"sayfa": 54,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-21",
+"no": 10,
+"sayfa": 54,
+"x": 0.5344,
+"y": 0.5458
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 1,
+"sayfa": 55,
+"x": 0.0746,
+"y": 0.1336
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 2,
+"sayfa": 55,
+"x": 0.0753,
+"y": 0.5431
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 3,
+"sayfa": 55,
+"x": 0.5301,
+"y": 0.1081
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 4,
+"sayfa": 55,
+"x": 0.5301,
+"y": 0.4308
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 5,
+"sayfa": 55,
+"x": 0.5301,
+"y": 0.6987
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 6,
+"sayfa": 56,
+"x": 0.0754,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 7,
+"sayfa": 56,
+"x": 0.0754,
+"y": 0.3865
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 8,
+"sayfa": 56,
+"x": 0.0754,
+"y": 0.739
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 9,
+"sayfa": 56,
+"x": 0.5301,
+"y": 0.0729
+},
+{
+"bolum": "Türkçe Test-22",
+"no": 10,
+"sayfa": 56,
+"x": 0.5344,
+"y": 0.6151
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 1,
+"sayfa": 57,
+"x": 0.0746,
+"y": 0.1293
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 2,
+"sayfa": 57,
+"x": 0.0753,
+"y": 0.4952
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 3,
+"sayfa": 57,
+"x": 0.0753,
+"y": 0.7584
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 4,
+"sayfa": 57,
+"x": 0.5301,
+"y": 0.1131
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 5,
+"sayfa": 57,
+"x": 0.5301,
+"y": 0.4925
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 6,
+"sayfa": 57,
+"x": 0.5301,
+"y": 0.7876
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 7,
+"sayfa": 58,
+"x": 0.0754,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 8,
+"sayfa": 58,
+"x": 0.0754,
+"y": 0.7305
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 9,
+"sayfa": 58,
+"x": 0.5301,
+"y": 0.0712
+},
+{
+"bolum": "Türkçe Test-23",
+"no": 10,
+"sayfa": 58,
+"x": 0.5344,
+"y": 0.6835
+},
+{
+"bolum": "Tarih Test-1",
+"no": 1,
+"sayfa": 61,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-1",
+"no": 2,
+"sayfa": 61,
+"x": 0.0646,
+"y": 0.4757
+},
+{
+"bolum": "Tarih Test-1",
+"no": 3,
+"sayfa": 61,
+"x": 0.0647,
+"y": 0.7368
+},
+{
+"bolum": "Tarih Test-1",
+"no": 4,
+"sayfa": 61,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-1",
+"no": 5,
+"sayfa": 61,
+"x": 0.528,
+"y": 0.625
+},
+{
+"bolum": "Tarih Test-1",
+"no": 6,
+"sayfa": 62,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-1",
+"no": 7,
+"sayfa": 62,
+"x": 0.0644,
+"y": 0.6273
+},
+{
+"bolum": "Tarih Test-1",
+"no": 8,
+"sayfa": 62,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-1",
+"no": 9,
+"sayfa": 62,
+"x": 0.5278,
+"y": 0.4415
+},
+{
+"bolum": "Tarih Test-1",
+"no": 10,
+"sayfa": 62,
+"x": 0.532,
+"y": 0.7618
+},
+{
+"bolum": "Tarih Test-2",
+"no": 1,
+"sayfa": 63,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-2",
+"no": 2,
+"sayfa": 63,
+"x": 0.0646,
+"y": 0.7218
+},
+{
+"bolum": "Tarih Test-2",
+"no": 3,
+"sayfa": 63,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Tarih Test-2",
+"no": 4,
+"sayfa": 63,
+"x": 0.5281,
+"y": 0.5535
+},
+{
+"bolum": "Tarih Test-2",
+"no": 5,
+"sayfa": 64,
+"x": 0.0644,
+"y": 0.0673
+},
+{
+"bolum": "Tarih Test-2",
+"no": 6,
+"sayfa": 64,
+"x": 0.0644,
+"y": 0.3853
+},
+{
+"bolum": "Tarih Test-2",
+"no": 7,
+"sayfa": 64,
+"x": 0.0644,
+"y": 0.6718
+},
+{
+"bolum": "Tarih Test-2",
+"no": 8,
+"sayfa": 64,
+"x": 0.5278,
+"y": 0.0672
+},
+{
+"bolum": "Tarih Test-2",
+"no": 9,
+"sayfa": 64,
+"x": 0.5278,
+"y": 0.3775
+},
+{
+"bolum": "Tarih Test-2",
+"no": 10,
+"sayfa": 64,
+"x": 0.532,
+"y": 0.6921
+},
+{
+"bolum": "Tarih Test-3",
+"no": 1,
+"sayfa": 65,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-3",
+"no": 2,
+"sayfa": 65,
+"x": 0.0646,
+"y": 0.7037
+},
+{
+"bolum": "Tarih Test-3",
+"no": 3,
+"sayfa": 65,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Tarih Test-3",
+"no": 4,
+"sayfa": 65,
+"x": 0.5281,
+"y": 0.7598
+},
+{
+"bolum": "Tarih Test-3",
+"no": 5,
+"sayfa": 66,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Tarih Test-3",
+"no": 6,
+"sayfa": 66,
+"x": 0.0644,
+"y": 0.5494
+},
+{
+"bolum": "Tarih Test-3",
+"no": 7,
+"sayfa": 66,
+"x": 0.0644,
+"y": 0.7722
+},
+{
+"bolum": "Tarih Test-3",
+"no": 8,
+"sayfa": 66,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Tarih Test-3",
+"no": 9,
+"sayfa": 66,
+"x": 0.5278,
+"y": 0.4148
+},
+{
+"bolum": "Tarih Test-3",
+"no": 10,
+"sayfa": 66,
+"x": 0.532,
+"y": 0.6116
+},
+{
+"bolum": "Tarih Test-4",
+"no": 1,
+"sayfa": 67,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-4",
+"no": 2,
+"sayfa": 67,
+"x": 0.0646,
+"y": 0.4531
+},
+{
+"bolum": "Tarih Test-4",
+"no": 3,
+"sayfa": 67,
+"x": 0.0647,
+"y": 0.7942
+},
+{
+"bolum": "Tarih Test-4",
+"no": 4,
+"sayfa": 67,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-4",
+"no": 5,
+"sayfa": 67,
+"x": 0.528,
+"y": 0.5801
+},
+{
+"bolum": "Tarih Test-4",
+"no": 6,
+"sayfa": 68,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-4",
+"no": 7,
+"sayfa": 68,
+"x": 0.0644,
+"y": 0.4058
+},
+{
+"bolum": "Tarih Test-4",
+"no": 8,
+"sayfa": 68,
+"x": 0.0644,
+"y": 0.7257
+},
+{
+"bolum": "Tarih Test-4",
+"no": 9,
+"sayfa": 68,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-4",
+"no": 10,
+"sayfa": 68,
+"x": 0.532,
+"y": 0.6923
+},
+{
+"bolum": "Tarih Test-5",
+"no": 1,
+"sayfa": 69,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-5",
+"no": 2,
+"sayfa": 69,
+"x": 0.0646,
+"y": 0.4362
+},
+{
+"bolum": "Tarih Test-5",
+"no": 3,
+"sayfa": 69,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Tarih Test-5",
+"no": 4,
+"sayfa": 69,
+"x": 0.5281,
+"y": 0.7006
+},
+{
+"bolum": "Tarih Test-5",
+"no": 5,
+"sayfa": 70,
+"x": 0.0644,
+"y": 0.0794
+},
+{
+"bolum": "Tarih Test-5",
+"no": 6,
+"sayfa": 70,
+"x": 0.0644,
+"y": 0.5869
+},
+{
+"bolum": "Tarih Test-5",
+"no": 7,
+"sayfa": 70,
+"x": 0.5317,
+"y": 0.0793
+},
+{
+"bolum": "Tarih Test-5",
+"no": 8,
+"sayfa": 70,
+"x": 0.5278,
+"y": 0.4176
+},
+{
+"bolum": "Tarih Test-5",
+"no": 9,
+"sayfa": 70,
+"x": 0.5278,
+"y": 0.6472
+},
+{
+"bolum": "Tarih Test-6",
+"no": 1,
+"sayfa": 71,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-6",
+"no": 2,
+"sayfa": 71,
+"x": 0.0646,
+"y": 0.6405
+},
+{
+"bolum": "Tarih Test-6",
+"no": 3,
+"sayfa": 71,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Tarih Test-6",
+"no": 4,
+"sayfa": 71,
+"x": 0.5281,
+"y": 0.5746
+},
+{
+"bolum": "Tarih Test-6",
+"no": 5,
+"sayfa": 72,
+"x": 0.0723,
+"y": 0.073
+},
+{
+"bolum": "Tarih Test-6",
+"no": 6,
+"sayfa": 72,
+"x": 0.0644,
+"y": 0.3548
+},
+{
+"bolum": "Tarih Test-6",
+"no": 7,
+"sayfa": 72,
+"x": 0.0644,
+"y": 0.6502
+},
+{
+"bolum": "Tarih Test-6",
+"no": 8,
+"sayfa": 72,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-6",
+"no": 9,
+"sayfa": 72,
+"x": 0.5278,
+"y": 0.3907
+},
+{
+"bolum": "Tarih Test-6",
+"no": 10,
+"sayfa": 72,
+"x": 0.532,
+"y": 0.7236
+},
+{
+"bolum": "Tarih Test-7",
+"no": 1,
+"sayfa": 73,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-7",
+"no": 2,
+"sayfa": 73,
+"x": 0.0646,
+"y": 0.4186
+},
+{
+"bolum": "Tarih Test-7",
+"no": 3,
+"sayfa": 73,
+"x": 0.0647,
+"y": 0.7646
+},
+{
+"bolum": "Tarih Test-7",
+"no": 4,
+"sayfa": 73,
+"x": 0.5281,
+"y": 0.1107
+},
+{
+"bolum": "Tarih Test-7",
+"no": 5,
+"sayfa": 73,
+"x": 0.528,
+"y": 0.5665
+},
+{
+"bolum": "Tarih Test-7",
+"no": 6,
+"sayfa": 74,
+"x": 0.0723,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-7",
+"no": 7,
+"sayfa": 74,
+"x": 0.0644,
+"y": 0.3326
+},
+{
+"bolum": "Tarih Test-7",
+"no": 8,
+"sayfa": 74,
+"x": 0.0644,
+"y": 0.6945
+},
+{
+"bolum": "Tarih Test-7",
+"no": 9,
+"sayfa": 74,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-7",
+"no": 10,
+"sayfa": 74,
+"x": 0.532,
+"y": 0.6062
+},
+{
+"bolum": "Tarih Test-8",
+"no": 1,
+"sayfa": 75,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-8",
+"no": 2,
+"sayfa": 75,
+"x": 0.0726,
+"y": 0.3703
+},
+{
+"bolum": "Tarih Test-8",
+"no": 3,
+"sayfa": 75,
+"x": 0.0647,
+"y": 0.7894
+},
+{
+"bolum": "Tarih Test-8",
+"no": 4,
+"sayfa": 75,
+"x": 0.5281,
+"y": 0.1253
+},
+{
+"bolum": "Tarih Test-8",
+"no": 5,
+"sayfa": 75,
+"x": 0.528,
+"y": 0.352
+},
+{
+"bolum": "Tarih Test-8",
+"no": 6,
+"sayfa": 75,
+"x": 0.528,
+"y": 0.6935
+},
+{
+"bolum": "Tarih Test-8",
+"no": 7,
+"sayfa": 76,
+"x": 0.0656,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-8",
+"no": 8,
+"sayfa": 76,
+"x": 0.0736,
+"y": 0.5793
+},
+{
+"bolum": "Tarih Test-8",
+"no": 9,
+"sayfa": 76,
+"x": 0.5289,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-8",
+"no": 10,
+"sayfa": 76,
+"x": 0.5332,
+"y": 0.6742
+},
+{
+"bolum": "Tarih Test-9",
+"no": 1,
+"sayfa": 77,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-9",
+"no": 2,
+"sayfa": 77,
+"x": 0.0646,
+"y": 0.547
+},
+{
+"bolum": "Tarih Test-9",
+"no": 3,
+"sayfa": 77,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Tarih Test-9",
+"no": 4,
+"sayfa": 77,
+"x": 0.536,
+"y": 0.5514
+},
+{
+"bolum": "Tarih Test-9",
+"no": 5,
+"sayfa": 78,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Tarih Test-9",
+"no": 6,
+"sayfa": 78,
+"x": 0.0644,
+"y": 0.3952
+},
+{
+"bolum": "Tarih Test-9",
+"no": 7,
+"sayfa": 78,
+"x": 0.0644,
+"y": 0.671
+},
+{
+"bolum": "Tarih Test-9",
+"no": 8,
+"sayfa": 78,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Tarih Test-9",
+"no": 9,
+"sayfa": 78,
+"x": 0.5278,
+"y": 0.3242
+},
+{
+"bolum": "Tarih Test-9",
+"no": 10,
+"sayfa": 78,
+"x": 0.532,
+"y": 0.6421
+},
+{
+"bolum": "Tarih Test-10",
+"no": 1,
+"sayfa": 79,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-10",
+"no": 2,
+"sayfa": 79,
+"x": 0.0646,
+"y": 0.4427
+},
+{
+"bolum": "Tarih Test-10",
+"no": 3,
+"sayfa": 79,
+"x": 0.0647,
+"y": 0.6528
+},
+{
+"bolum": "Tarih Test-10",
+"no": 4,
+"sayfa": 79,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Tarih Test-10",
+"no": 5,
+"sayfa": 79,
+"x": 0.528,
+"y": 0.3318
+},
+{
+"bolum": "Tarih Test-10",
+"no": 6,
+"sayfa": 79,
+"x": 0.536,
+"y": 0.6284
+},
+{
+"bolum": "Tarih Test-10",
+"no": 7,
+"sayfa": 80,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Tarih Test-10",
+"no": 8,
+"sayfa": 80,
+"x": 0.0644,
+"y": 0.6486
+},
+{
+"bolum": "Tarih Test-10",
+"no": 9,
+"sayfa": 80,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Tarih Test-10",
+"no": 10,
+"sayfa": 80,
+"x": 0.532,
+"y": 0.3868
+},
+{
+"bolum": "Tarih Test-10",
+"no": 11,
+"sayfa": 80,
+"x": 0.531,
+"y": 0.6431
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 1,
+"sayfa": 83,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 2,
+"sayfa": 83,
+"x": 0.0646,
+"y": 0.5779
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 3,
+"sayfa": 83,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 4,
+"sayfa": 83,
+"x": 0.5281,
+"y": 0.6676
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 5,
+"sayfa": 84,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 6,
+"sayfa": 84,
+"x": 0.0644,
+"y": 0.5864
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 7,
+"sayfa": 84,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-1",
+"no": 8,
+"sayfa": 84,
+"x": 0.5278,
+"y": 0.6238
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 1,
+"sayfa": 85,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 2,
+"sayfa": 85,
+"x": 0.0646,
+"y": 0.5146
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 3,
+"sayfa": 85,
+"x": 0.0647,
+"y": 0.7327
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 4,
+"sayfa": 85,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 5,
+"sayfa": 85,
+"x": 0.528,
+"y": 0.7075
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 6,
+"sayfa": 86,
+"x": 0.0644,
+"y": 0.0672
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 7,
+"sayfa": 86,
+"x": 0.0644,
+"y": 0.5616
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 8,
+"sayfa": 86,
+"x": 0.5278,
+"y": 0.0672
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 9,
+"sayfa": 86,
+"x": 0.5278,
+"y": 0.2819
+},
+{
+"bolum": "Coğrafya Test-2",
+"no": 10,
+"sayfa": 86,
+"x": 0.532,
+"y": 0.5863
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 1,
+"sayfa": 87,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 2,
+"sayfa": 87,
+"x": 0.0646,
+"y": 0.61
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 3,
+"sayfa": 87,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 4,
+"sayfa": 87,
+"x": 0.5281,
+"y": 0.5583
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 5,
+"sayfa": 88,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 6,
+"sayfa": 88,
+"x": 0.0644,
+"y": 0.5865
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 7,
+"sayfa": 88,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 8,
+"sayfa": 88,
+"x": 0.5278,
+"y": 0.4224
+},
+{
+"bolum": "Coğrafya Test-3",
+"no": 9,
+"sayfa": 88,
+"x": 0.5278,
+"y": 0.6516
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 1,
+"sayfa": 89,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 2,
+"sayfa": 89,
+"x": 0.0646,
+"y": 0.4683
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 3,
+"sayfa": 89,
+"x": 0.0647,
+"y": 0.7446
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 4,
+"sayfa": 89,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 5,
+"sayfa": 89,
+"x": 0.528,
+"y": 0.6538
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 6,
+"sayfa": 90,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 7,
+"sayfa": 90,
+"x": 0.0644,
+"y": 0.4527
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 8,
+"sayfa": 90,
+"x": 0.0644,
+"y": 0.7586
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 9,
+"sayfa": 90,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-4",
+"no": 10,
+"sayfa": 90,
+"x": 0.532,
+"y": 0.6297
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 1,
+"sayfa": 91,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 2,
+"sayfa": 91,
+"x": 0.0646,
+"y": 0.5134
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 3,
+"sayfa": 91,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 4,
+"sayfa": 91,
+"x": 0.5281,
+"y": 0.5609
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 5,
+"sayfa": 92,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 6,
+"sayfa": 92,
+"x": 0.0644,
+"y": 0.5316
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 7,
+"sayfa": 92,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Coğrafya Test-5",
+"no": 8,
+"sayfa": 92,
+"x": 0.5278,
+"y": 0.7035
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 1,
+"sayfa": 93,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 2,
+"sayfa": 93,
+"x": 0.0646,
+"y": 0.5096
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 3,
+"sayfa": 93,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 4,
+"sayfa": 93,
+"x": 0.5281,
+"y": 0.6349
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 5,
+"sayfa": 94,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 6,
+"sayfa": 94,
+"x": 0.0644,
+"y": 0.5555
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 7,
+"sayfa": 94,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-6",
+"no": 8,
+"sayfa": 94,
+"x": 0.5278,
+"y": 0.4917
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 1,
+"sayfa": 95,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 2,
+"sayfa": 95,
+"x": 0.0646,
+"y": 0.5208
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 3,
+"sayfa": 95,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 4,
+"sayfa": 95,
+"x": 0.5281,
+"y": 0.5265
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 5,
+"sayfa": 96,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 6,
+"sayfa": 96,
+"x": 0.0644,
+"y": 0.5401
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 7,
+"sayfa": 96,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-7",
+"no": 8,
+"sayfa": 96,
+"x": 0.5278,
+"y": 0.4881
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 1,
+"sayfa": 97,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 2,
+"sayfa": 97,
+"x": 0.0646,
+"y": 0.4033
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 3,
+"sayfa": 97,
+"x": 0.0647,
+"y": 0.6769
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 4,
+"sayfa": 97,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 5,
+"sayfa": 97,
+"x": 0.528,
+"y": 0.5154
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 6,
+"sayfa": 98,
+"x": 0.0656,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 7,
+"sayfa": 98,
+"x": 0.0656,
+"y": 0.5487
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 8,
+"sayfa": 98,
+"x": 0.529,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-8",
+"no": 9,
+"sayfa": 98,
+"x": 0.5289,
+"y": 0.6632
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 1,
+"sayfa": 99,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 2,
+"sayfa": 99,
+"x": 0.0646,
+"y": 0.5636
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 3,
+"sayfa": 99,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 4,
+"sayfa": 99,
+"x": 0.5281,
+"y": 0.4897
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 5,
+"sayfa": 100,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 6,
+"sayfa": 100,
+"x": 0.0644,
+"y": 0.502
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 7,
+"sayfa": 100,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 8,
+"sayfa": 100,
+"x": 0.5278,
+"y": 0.366
+},
+{
+"bolum": "Coğrafya Test-9",
+"no": 9,
+"sayfa": 100,
+"x": 0.5278,
+"y": 0.7001
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 1,
+"sayfa": 101,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 2,
+"sayfa": 101,
+"x": 0.0646,
+"y": 0.3744
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 3,
+"sayfa": 101,
+"x": 0.0647,
+"y": 0.6575
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 4,
+"sayfa": 101,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 5,
+"sayfa": 101,
+"x": 0.528,
+"y": 0.6264
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 6,
+"sayfa": 102,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 7,
+"sayfa": 102,
+"x": 0.0644,
+"y": 0.3492
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 8,
+"sayfa": 102,
+"x": 0.0644,
+"y": 0.593
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 9,
+"sayfa": 102,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Coğrafya Test-10",
+"no": 10,
+"sayfa": 102,
+"x": 0.532,
+"y": 0.5626
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 1,
+"sayfa": 103,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 2,
+"sayfa": 103,
+"x": 0.0646,
+"y": 0.4083
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 3,
+"sayfa": 103,
+"x": 0.0647,
+"y": 0.7241
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 4,
+"sayfa": 103,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 5,
+"sayfa": 103,
+"x": 0.528,
+"y": 0.6353
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 6,
+"sayfa": 104,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 7,
+"sayfa": 104,
+"x": 0.0644,
+"y": 0.3939
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 8,
+"sayfa": 104,
+"x": 0.0644,
+"y": 0.7215
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 9,
+"sayfa": 104,
+"x": 0.5278,
+"y": 0.0961
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 10,
+"sayfa": 104,
+"x": 0.532,
+"y": 0.3956
+},
+{
+"bolum": "Coğrafya Test-11",
+"no": 11,
+"sayfa": 104,
+"x": 0.531,
+"y": 0.6612
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 1,
+"sayfa": 105,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 2,
+"sayfa": 105,
+"x": 0.0646,
+"y": 0.6577
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 3,
+"sayfa": 105,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 4,
+"sayfa": 105,
+"x": 0.5281,
+"y": 0.4481
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 5,
+"sayfa": 105,
+"x": 0.528,
+"y": 0.7173
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 6,
+"sayfa": 106,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 7,
+"sayfa": 106,
+"x": 0.0644,
+"y": 0.7067
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 8,
+"sayfa": 106,
+"x": 0.5278,
+"y": 0.0884
+},
+{
+"bolum": "Coğrafya Test-12",
+"no": 9,
+"sayfa": 106,
+"x": 0.5278,
+"y": 0.6085
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 1,
+"sayfa": 109,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 2,
+"sayfa": 109,
+"x": 0.0646,
+"y": 0.4309
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 3,
+"sayfa": 109,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 4,
+"sayfa": 109,
+"x": 0.5281,
+"y": 0.4362
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 5,
+"sayfa": 109,
+"x": 0.528,
+"y": 0.7286
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 6,
+"sayfa": 110,
+"x": 0.0644,
+"y": 0.0917
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 7,
+"sayfa": 110,
+"x": 0.0644,
+"y": 0.4185
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 8,
+"sayfa": 110,
+"x": 0.0644,
+"y": 0.656
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 9,
+"sayfa": 110,
+"x": 0.5278,
+"y": 0.0917
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 10,
+"sayfa": 110,
+"x": 0.532,
+"y": 0.4514
+},
+{
+"bolum": "Felsefe Test-1",
+"no": 11,
+"sayfa": 110,
+"x": 0.531,
+"y": 0.735
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 1,
+"sayfa": 111,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 2,
+"sayfa": 111,
+"x": 0.0646,
+"y": 0.3485
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 3,
+"sayfa": 111,
+"x": 0.0647,
+"y": 0.7073
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 4,
+"sayfa": 111,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 5,
+"sayfa": 111,
+"x": 0.528,
+"y": 0.412
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 6,
+"sayfa": 111,
+"x": 0.528,
+"y": 0.6576
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 7,
+"sayfa": 112,
+"x": 0.0644,
+"y": 0.0672
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 8,
+"sayfa": 112,
+"x": 0.0644,
+"y": 0.4024
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 9,
+"sayfa": 112,
+"x": 0.0644,
+"y": 0.7261
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 10,
+"sayfa": 112,
+"x": 0.532,
+"y": 0.0927
+},
+{
+"bolum": "Felsefe Test-2",
+"no": 11,
+"sayfa": 112,
+"x": 0.531,
+"y": 0.6109
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 1,
+"sayfa": 113,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 2,
+"sayfa": 113,
+"x": 0.0646,
+"y": 0.4003
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 3,
+"sayfa": 113,
+"x": 0.0647,
+"y": 0.7389
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 4,
+"sayfa": 113,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 5,
+"sayfa": 113,
+"x": 0.528,
+"y": 0.4095
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 6,
+"sayfa": 113,
+"x": 0.528,
+"y": 0.6969
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 7,
+"sayfa": 114,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 8,
+"sayfa": 114,
+"x": 0.0644,
+"y": 0.4127
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 9,
+"sayfa": 114,
+"x": 0.0644,
+"y": 0.6845
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 10,
+"sayfa": 114,
+"x": 0.532,
+"y": 0.0711
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 11,
+"sayfa": 114,
+"x": 0.531,
+"y": 0.4574
+},
+{
+"bolum": "Felsefe Test-3",
+"no": 12,
+"sayfa": 114,
+"x": 0.5319,
+"y": 0.7703
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 1,
+"sayfa": 115,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 2,
+"sayfa": 115,
+"x": 0.0646,
+"y": 0.4516
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 3,
+"sayfa": 115,
+"x": 0.0647,
+"y": 0.7181
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 4,
+"sayfa": 115,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 5,
+"sayfa": 115,
+"x": 0.528,
+"y": 0.4067
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 6,
+"sayfa": 115,
+"x": 0.528,
+"y": 0.7181
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 7,
+"sayfa": 116,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 8,
+"sayfa": 116,
+"x": 0.0644,
+"y": 0.4061
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 9,
+"sayfa": 116,
+"x": 0.0644,
+"y": 0.7135
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 10,
+"sayfa": 116,
+"x": 0.532,
+"y": 0.0984
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 11,
+"sayfa": 116,
+"x": 0.531,
+"y": 0.3939
+},
+{
+"bolum": "Felsefe Test-4",
+"no": 12,
+"sayfa": 116,
+"x": 0.5319,
+"y": 0.6855
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 1,
+"sayfa": 117,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 2,
+"sayfa": 117,
+"x": 0.0646,
+"y": 0.3038
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 3,
+"sayfa": 117,
+"x": 0.0647,
+"y": 0.5156
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 4,
+"sayfa": 117,
+"x": 0.0647,
+"y": 0.7347
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 5,
+"sayfa": 117,
+"x": 0.528,
+"y": 0.1082
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 6,
+"sayfa": 117,
+"x": 0.528,
+"y": 0.6982
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 7,
+"sayfa": 118,
+"x": 0.0644,
+"y": 0.0754
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 8,
+"sayfa": 118,
+"x": 0.0644,
+"y": 0.6495
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 9,
+"sayfa": 118,
+"x": 0.5278,
+"y": 0.101
+},
+{
+"bolum": "Felsefe Test-5",
+"no": 10,
+"sayfa": 118,
+"x": 0.532,
+"y": 0.5621
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 1,
+"sayfa": 119,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 2,
+"sayfa": 119,
+"x": 0.0646,
+"y": 0.4101
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 3,
+"sayfa": 119,
+"x": 0.0647,
+"y": 0.7468
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 4,
+"sayfa": 119,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 5,
+"sayfa": 119,
+"x": 0.528,
+"y": 0.3743
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 6,
+"sayfa": 119,
+"x": 0.528,
+"y": 0.6869
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 7,
+"sayfa": 120,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 8,
+"sayfa": 120,
+"x": 0.0644,
+"y": 0.3856
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 9,
+"sayfa": 120,
+"x": 0.0644,
+"y": 0.7346
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 10,
+"sayfa": 120,
+"x": 0.532,
+"y": 0.0984
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 11,
+"sayfa": 120,
+"x": 0.531,
+"y": 0.4141
+},
+{
+"bolum": "Felsefe Test-6",
+"no": 12,
+"sayfa": 120,
+"x": 0.5319,
+"y": 0.684
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 1,
+"sayfa": 121,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 2,
+"sayfa": 121,
+"x": 0.0646,
+"y": 0.3489
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 3,
+"sayfa": 121,
+"x": 0.0647,
+"y": 0.5797
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 4,
+"sayfa": 121,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 5,
+"sayfa": 121,
+"x": 0.528,
+"y": 0.4056
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 6,
+"sayfa": 121,
+"x": 0.528,
+"y": 0.6932
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 7,
+"sayfa": 122,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 8,
+"sayfa": 122,
+"x": 0.0644,
+"y": 0.6334
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 9,
+"sayfa": 122,
+"x": 0.5278,
+"y": 0.0985
+},
+{
+"bolum": "Felsefe Test-7",
+"no": 10,
+"sayfa": 122,
+"x": 0.532,
+"y": 0.6303
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 1,
+"sayfa": 123,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 2,
+"sayfa": 123,
+"x": 0.0646,
+"y": 0.656
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 3,
+"sayfa": 123,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 4,
+"sayfa": 123,
+"x": 0.5281,
+"y": 0.4267
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 5,
+"sayfa": 123,
+"x": 0.528,
+"y": 0.7028
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 6,
+"sayfa": 124,
+"x": 0.0656,
+"y": 0.0729
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 7,
+"sayfa": 124,
+"x": 0.0656,
+"y": 0.3981
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 8,
+"sayfa": 124,
+"x": 0.0656,
+"y": 0.6903
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 9,
+"sayfa": 124,
+"x": 0.5289,
+"y": 0.089
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 10,
+"sayfa": 124,
+"x": 0.5332,
+"y": 0.4337
+},
+{
+"bolum": "Felsefe Test-8",
+"no": 11,
+"sayfa": 124,
+"x": 0.5322,
+"y": 0.7707
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 1,
+"sayfa": 125,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 2,
+"sayfa": 125,
+"x": 0.0646,
+"y": 0.3798
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 3,
+"sayfa": 125,
+"x": 0.0647,
+"y": 0.6463
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 4,
+"sayfa": 125,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 5,
+"sayfa": 125,
+"x": 0.528,
+"y": 0.4159
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 6,
+"sayfa": 125,
+"x": 0.528,
+"y": 0.7044
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 7,
+"sayfa": 126,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 8,
+"sayfa": 126,
+"x": 0.0644,
+"y": 0.3102
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 9,
+"sayfa": 126,
+"x": 0.0644,
+"y": 0.6331
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 10,
+"sayfa": 126,
+"x": 0.532,
+"y": 0.0984
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 11,
+"sayfa": 126,
+"x": 0.531,
+"y": 0.4058
+},
+{
+"bolum": "Felsefe Test-9",
+"no": 12,
+"sayfa": 126,
+"x": 0.5319,
+"y": 0.7131
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 1,
+"sayfa": 127,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 2,
+"sayfa": 127,
+"x": 0.0646,
+"y": 0.3952
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 3,
+"sayfa": 127,
+"x": 0.0647,
+"y": 0.6979
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 4,
+"sayfa": 127,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 5,
+"sayfa": 127,
+"x": 0.528,
+"y": 0.4792
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 6,
+"sayfa": 127,
+"x": 0.528,
+"y": 0.7116
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 7,
+"sayfa": 128,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 8,
+"sayfa": 128,
+"x": 0.0644,
+"y": 0.3839
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 9,
+"sayfa": 128,
+"x": 0.0644,
+"y": 0.6966
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 10,
+"sayfa": 128,
+"x": 0.532,
+"y": 0.0883
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 11,
+"sayfa": 128,
+"x": 0.531,
+"y": 0.415
+},
+{
+"bolum": "Felsefe Test-10",
+"no": 12,
+"sayfa": 128,
+"x": 0.5319,
+"y": 0.6951
+},
+{
+"bolum": "Matematik Test-1",
+"no": 1,
+"sayfa": 131,
+"x": 0.0637,
+"y": 0.1064
+},
+{
+"bolum": "Matematik Test-1",
+"no": 2,
+"sayfa": 131,
+"x": 0.0643,
+"y": 0.3882
+},
+{
+"bolum": "Matematik Test-1",
+"no": 3,
+"sayfa": 131,
+"x": 0.0644,
+"y": 0.6572
+},
+{
+"bolum": "Matematik Test-1",
+"no": 4,
+"sayfa": 131,
+"x": 0.5278,
+"y": 0.107
+},
+{
+"bolum": "Matematik Test-1",
+"no": 5,
+"sayfa": 131,
+"x": 0.5277,
+"y": 0.6411
+},
+{
+"bolum": "Matematik Test-1",
+"no": 6,
+"sayfa": 132,
+"x": 0.0644,
+"y": 0.0753
+},
+{
+"bolum": "Matematik Test-1",
+"no": 7,
+"sayfa": 132,
+"x": 0.0644,
+"y": 0.4702
+},
+{
+"bolum": "Matematik Test-1",
+"no": 8,
+"sayfa": 132,
+"x": 0.0644,
+"y": 0.6755
+},
+{
+"bolum": "Matematik Test-1",
+"no": 9,
+"sayfa": 132,
+"x": 0.5278,
+"y": 0.0747
+},
+{
+"bolum": "Matematik Test-1",
+"no": 10,
+"sayfa": 132,
+"x": 0.532,
+"y": 0.6647
+},
+{
+"bolum": "Matematik Test-2",
+"no": 1,
+"sayfa": 133,
+"x": 0.0639,
+"y": 0.1106
+},
+{
+"bolum": "Matematik Test-2",
+"no": 2,
+"sayfa": 133,
+"x": 0.0645,
+"y": 0.4126
+},
+{
+"bolum": "Matematik Test-2",
+"no": 3,
+"sayfa": 133,
+"x": 0.0646,
+"y": 0.6842
+},
+{
+"bolum": "Matematik Test-2",
+"no": 4,
+"sayfa": 133,
+"x": 0.528,
+"y": 0.11
+},
+{
+"bolum": "Matematik Test-2",
+"no": 5,
+"sayfa": 133,
+"x": 0.5279,
+"y": 0.6189
+},
+{
+"bolum": "Matematik Test-2",
+"no": 6,
+"sayfa": 134,
+"x": 0.0644,
+"y": 0.0747
+},
+{
+"bolum": "Matematik Test-2",
+"no": 7,
+"sayfa": 134,
+"x": 0.0644,
+"y": 0.5211
+},
+{
+"bolum": "Matematik Test-2",
+"no": 8,
+"sayfa": 134,
+"x": 0.0644,
+"y": 0.7768
+},
+{
+"bolum": "Matematik Test-2",
+"no": 9,
+"sayfa": 134,
+"x": 0.5278,
+"y": 0.0902
+},
+{
+"bolum": "Matematik Test-2",
+"no": 10,
+"sayfa": 134,
+"x": 0.532,
+"y": 0.4062
+},
+{
+"bolum": "Matematik Test-2",
+"no": 11,
+"sayfa": 134,
+"x": 0.531,
+"y": 0.7464
+},
+{
+"bolum": "Matematik Test-3",
+"no": 1,
+"sayfa": 135,
+"x": 0.0639,
+"y": 0.1066
+},
+{
+"bolum": "Matematik Test-3",
+"no": 2,
+"sayfa": 135,
+"x": 0.0645,
+"y": 0.8275
+},
+{
+"bolum": "Matematik Test-3",
+"no": 3,
+"sayfa": 135,
+"x": 0.5279,
+"y": 0.1067
+},
+{
+"bolum": "Matematik Test-3",
+"no": 4,
+"sayfa": 135,
+"x": 0.528,
+"y": 0.5028
+},
+{
+"bolum": "Matematik Test-3",
+"no": 5,
+"sayfa": 135,
+"x": 0.5279,
+"y": 0.7967
+},
+{
+"bolum": "Matematik Test-3",
+"no": 6,
+"sayfa": 136,
+"x": 0.0644,
+"y": 0.0756
+},
+{
+"bolum": "Matematik Test-3",
+"no": 7,
+"sayfa": 136,
+"x": 0.0644,
+"y": 0.6894
+},
+{
+"bolum": "Matematik Test-3",
+"no": 8,
+"sayfa": 136,
+"x": 0.5278,
+"y": 0.0756
+},
+{
+"bolum": "Matematik Test-3",
+"no": 9,
+"sayfa": 136,
+"x": 0.5278,
+"y": 0.652
+},
+{
+"bolum": "Matematik Test-4",
+"no": 1,
+"sayfa": 137,
+"x": 0.0639,
+"y": 0.1066
+},
+{
+"bolum": "Matematik Test-4",
+"no": 2,
+"sayfa": 137,
+"x": 0.0645,
+"y": 0.3113
+},
+{
+"bolum": "Matematik Test-4",
+"no": 3,
+"sayfa": 137,
+"x": 0.0646,
+"y": 0.6832
+},
+{
+"bolum": "Matematik Test-4",
+"no": 4,
+"sayfa": 137,
+"x": 0.528,
+"y": 0.1072
+},
+{
+"bolum": "Matematik Test-4",
+"no": 5,
+"sayfa": 137,
+"x": 0.5279,
+"y": 0.3809
+},
+{
+"bolum": "Matematik Test-4",
+"no": 6,
+"sayfa": 137,
+"x": 0.528,
+"y": 0.8373
+},
+{
+"bolum": "Matematik Test-4",
+"no": 7,
+"sayfa": 138,
+"x": 0.0644,
+"y": 0.0735
+},
+{
+"bolum": "Matematik Test-4",
+"no": 8,
+"sayfa": 138,
+"x": 0.0644,
+"y": 0.6562
+},
+{
+"bolum": "Matematik Test-4",
+"no": 9,
+"sayfa": 138,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-4",
+"no": 10,
+"sayfa": 138,
+"x": 0.532,
+"y": 0.4
+},
+{
+"bolum": "Matematik Test-4",
+"no": 11,
+"sayfa": 138,
+"x": 0.531,
+"y": 0.7979
+},
+{
+"bolum": "Matematik Test-5",
+"no": 1,
+"sayfa": 139,
+"x": 0.0639,
+"y": 0.1066
+},
+{
+"bolum": "Matematik Test-5",
+"no": 2,
+"sayfa": 139,
+"x": 0.0645,
+"y": 0.707
+},
+{
+"bolum": "Matematik Test-5",
+"no": 3,
+"sayfa": 139,
+"x": 0.5279,
+"y": 0.1289
+},
+{
+"bolum": "Matematik Test-5",
+"no": 4,
+"sayfa": 139,
+"x": 0.528,
+"y": 0.4365
+},
+{
+"bolum": "Matematik Test-5",
+"no": 5,
+"sayfa": 139,
+"x": 0.5279,
+"y": 0.7497
+},
+{
+"bolum": "Matematik Test-5",
+"no": 6,
+"sayfa": 140,
+"x": 0.0644,
+"y": 0.0718
+},
+{
+"bolum": "Matematik Test-5",
+"no": 7,
+"sayfa": 140,
+"x": 0.0644,
+"y": 0.6337
+},
+{
+"bolum": "Matematik Test-5",
+"no": 8,
+"sayfa": 140,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-5",
+"no": 9,
+"sayfa": 140,
+"x": 0.5278,
+"y": 0.5114
+},
+{
+"bolum": "Matematik Test-6",
+"no": 1,
+"sayfa": 141,
+"x": 0.0639,
+"y": 0.1254
+},
+{
+"bolum": "Matematik Test-6",
+"no": 2,
+"sayfa": 141,
+"x": 0.0645,
+"y": 0.6437
+},
+{
+"bolum": "Matematik Test-6",
+"no": 3,
+"sayfa": 141,
+"x": 0.5279,
+"y": 0.1067
+},
+{
+"bolum": "Matematik Test-6",
+"no": 4,
+"sayfa": 141,
+"x": 0.528,
+"y": 0.4806
+},
+{
+"bolum": "Matematik Test-6",
+"no": 5,
+"sayfa": 141,
+"x": 0.5279,
+"y": 0.8683
+},
+{
+"bolum": "Matematik Test-6",
+"no": 6,
+"sayfa": 142,
+"x": 0.0644,
+"y": 0.0917
+},
+{
+"bolum": "Matematik Test-6",
+"no": 7,
+"sayfa": 142,
+"x": 0.0644,
+"y": 0.5861
+},
+{
+"bolum": "Matematik Test-6",
+"no": 8,
+"sayfa": 142,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-6",
+"no": 9,
+"sayfa": 142,
+"x": 0.5278,
+"y": 0.4569
+},
+{
+"bolum": "Matematik Test-6",
+"no": 10,
+"sayfa": 142,
+"x": 0.532,
+"y": 0.6804
+},
+{
+"bolum": "Matematik Test-7",
+"no": 1,
+"sayfa": 143,
+"x": 0.0639,
+"y": 0.1066
+},
+{
+"bolum": "Matematik Test-7",
+"no": 2,
+"sayfa": 143,
+"x": 0.0645,
+"y": 0.4476
+},
+{
+"bolum": "Matematik Test-7",
+"no": 3,
+"sayfa": 143,
+"x": 0.0646,
+"y": 0.6829
+},
+{
+"bolum": "Matematik Test-7",
+"no": 4,
+"sayfa": 143,
+"x": 0.528,
+"y": 0.1221
+},
+{
+"bolum": "Matematik Test-7",
+"no": 5,
+"sayfa": 143,
+"x": 0.5279,
+"y": 0.5818
+},
+{
+"bolum": "Matematik Test-7",
+"no": 6,
+"sayfa": 144,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-7",
+"no": 7,
+"sayfa": 144,
+"x": 0.0644,
+"y": 0.7213
+},
+{
+"bolum": "Matematik Test-7",
+"no": 8,
+"sayfa": 144,
+"x": 0.5278,
+"y": 0.0731
+},
+{
+"bolum": "Matematik Test-7",
+"no": 9,
+"sayfa": 144,
+"x": 0.5278,
+"y": 0.6676
+},
+{
+"bolum": "Matematik Test-8",
+"no": 1,
+"sayfa": 145,
+"x": 0.0639,
+"y": 0.1108
+},
+{
+"bolum": "Matematik Test-8",
+"no": 2,
+"sayfa": 145,
+"x": 0.0645,
+"y": 0.6819
+},
+{
+"bolum": "Matematik Test-8",
+"no": 3,
+"sayfa": 145,
+"x": 0.5279,
+"y": 0.1109
+},
+{
+"bolum": "Matematik Test-8",
+"no": 4,
+"sayfa": 145,
+"x": 0.528,
+"y": 0.6995
+},
+{
+"bolum": "Matematik Test-8",
+"no": 5,
+"sayfa": 146,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Matematik Test-8",
+"no": 6,
+"sayfa": 146,
+"x": 0.0644,
+"y": 0.7454
+},
+{
+"bolum": "Matematik Test-8",
+"no": 7,
+"sayfa": 146,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-8",
+"no": 8,
+"sayfa": 146,
+"x": 0.5278,
+"y": 0.3305
+},
+{
+"bolum": "Matematik Test-8",
+"no": 9,
+"sayfa": 146,
+"x": 0.5278,
+"y": 0.6737
+},
+{
+"bolum": "Matematik Test-9",
+"no": 1,
+"sayfa": 147,
+"x": 0.0635,
+"y": 0.11
+},
+{
+"bolum": "Matematik Test-9",
+"no": 2,
+"sayfa": 147,
+"x": 0.0642,
+"y": 0.7757
+},
+{
+"bolum": "Matematik Test-9",
+"no": 3,
+"sayfa": 147,
+"x": 0.5276,
+"y": 0.1101
+},
+{
+"bolum": "Matematik Test-9",
+"no": 4,
+"sayfa": 147,
+"x": 0.5276,
+"y": 0.5312
+},
+{
+"bolum": "Matematik Test-9",
+"no": 5,
+"sayfa": 148,
+"x": 0.0644,
+"y": 0.0719
+},
+{
+"bolum": "Matematik Test-9",
+"no": 6,
+"sayfa": 148,
+"x": 0.0644,
+"y": 0.7629
+},
+{
+"bolum": "Matematik Test-9",
+"no": 7,
+"sayfa": 148,
+"x": 0.5278,
+"y": 0.0718
+},
+{
+"bolum": "Matematik Test-9",
+"no": 8,
+"sayfa": 148,
+"x": 0.5278,
+"y": 0.347
+},
+{
+"bolum": "Matematik Test-9",
+"no": 9,
+"sayfa": 148,
+"x": 0.5278,
+"y": 0.7696
+},
+{
+"bolum": "Matematik Test-10",
+"no": 1,
+"sayfa": 149,
+"x": 0.0647,
+"y": 0.11
+},
+{
+"bolum": "Matematik Test-10",
+"no": 2,
+"sayfa": 149,
+"x": 0.0654,
+"y": 0.737
+},
+{
+"bolum": "Matematik Test-10",
+"no": 3,
+"sayfa": 149,
+"x": 0.5287,
+"y": 0.1101
+},
+{
+"bolum": "Matematik Test-10",
+"no": 4,
+"sayfa": 149,
+"x": 0.5288,
+"y": 0.4713
+},
+{
+"bolum": "Matematik Test-10",
+"no": 5,
+"sayfa": 149,
+"x": 0.5287,
+"y": 0.7829
+},
+{
+"bolum": "Matematik Test-10",
+"no": 6,
+"sayfa": 150,
+"x": 0.0644,
+"y": 0.0867
+},
+{
+"bolum": "Matematik Test-10",
+"no": 7,
+"sayfa": 150,
+"x": 0.0644,
+"y": 0.6985
+},
+{
+"bolum": "Matematik Test-10",
+"no": 8,
+"sayfa": 150,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-10",
+"no": 9,
+"sayfa": 150,
+"x": 0.5278,
+"y": 0.5435
+},
+{
+"bolum": "Matematik Test-11",
+"no": 1,
+"sayfa": 151,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-11",
+"no": 2,
+"sayfa": 151,
+"x": 0.0643,
+"y": 0.5104
+},
+{
+"bolum": "Matematik Test-11",
+"no": 3,
+"sayfa": 151,
+"x": 0.0644,
+"y": 0.8194
+},
+{
+"bolum": "Matematik Test-11",
+"no": 4,
+"sayfa": 151,
+"x": 0.5278,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-11",
+"no": 5,
+"sayfa": 151,
+"x": 0.5277,
+"y": 0.4347
+},
+{
+"bolum": "Matematik Test-11",
+"no": 6,
+"sayfa": 151,
+"x": 0.5277,
+"y": 0.7653
+},
+{
+"bolum": "Matematik Test-11",
+"no": 7,
+"sayfa": 152,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-11",
+"no": 8,
+"sayfa": 152,
+"x": 0.0644,
+"y": 0.2905
+},
+{
+"bolum": "Matematik Test-11",
+"no": 9,
+"sayfa": 152,
+"x": 0.0644,
+"y": 0.7932
+},
+{
+"bolum": "Matematik Test-11",
+"no": 10,
+"sayfa": 152,
+"x": 0.532,
+"y": 0.0916
+},
+{
+"bolum": "Matematik Test-11",
+"no": 11,
+"sayfa": 152,
+"x": 0.531,
+"y": 0.8386
+},
+{
+"bolum": "Matematik Test-12",
+"no": 1,
+"sayfa": 153,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-12",
+"no": 2,
+"sayfa": 153,
+"x": 0.0643,
+"y": 0.6872
+},
+{
+"bolum": "Matematik Test-12",
+"no": 3,
+"sayfa": 153,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-12",
+"no": 4,
+"sayfa": 153,
+"x": 0.5278,
+"y": 0.7076
+},
+{
+"bolum": "Matematik Test-12",
+"no": 5,
+"sayfa": 154,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Matematik Test-12",
+"no": 6,
+"sayfa": 154,
+"x": 0.0644,
+"y": 0.5919
+},
+{
+"bolum": "Matematik Test-12",
+"no": 7,
+"sayfa": 154,
+"x": 0.5278,
+"y": 0.0815
+},
+{
+"bolum": "Matematik Test-12",
+"no": 8,
+"sayfa": 154,
+"x": 0.5278,
+"y": 0.4351
+},
+{
+"bolum": "Matematik Test-13",
+"no": 1,
+"sayfa": 155,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-13",
+"no": 2,
+"sayfa": 155,
+"x": 0.0643,
+"y": 0.7271
+},
+{
+"bolum": "Matematik Test-13",
+"no": 3,
+"sayfa": 155,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-13",
+"no": 4,
+"sayfa": 155,
+"x": 0.5278,
+"y": 0.5129
+},
+{
+"bolum": "Matematik Test-13",
+"no": 5,
+"sayfa": 155,
+"x": 0.5277,
+"y": 0.7678
+},
+{
+"bolum": "Matematik Test-13",
+"no": 6,
+"sayfa": 156,
+"x": 0.0644,
+"y": 0.0773
+},
+{
+"bolum": "Matematik Test-13",
+"no": 7,
+"sayfa": 156,
+"x": 0.0644,
+"y": 0.4394
+},
+{
+"bolum": "Matematik Test-13",
+"no": 8,
+"sayfa": 156,
+"x": 0.0644,
+"y": 0.7558
+},
+{
+"bolum": "Matematik Test-13",
+"no": 9,
+"sayfa": 156,
+"x": 0.5278,
+"y": 0.0773
+},
+{
+"bolum": "Matematik Test-13",
+"no": 10,
+"sayfa": 156,
+"x": 0.532,
+"y": 0.3741
+},
+{
+"bolum": "Matematik Test-13",
+"no": 11,
+"sayfa": 156,
+"x": 0.531,
+"y": 0.6856
+},
+{
+"bolum": "Matematik Test-14",
+"no": 1,
+"sayfa": 157,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-14",
+"no": 2,
+"sayfa": 157,
+"x": 0.0643,
+"y": 0.7878
+},
+{
+"bolum": "Matematik Test-14",
+"no": 3,
+"sayfa": 157,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-14",
+"no": 4,
+"sayfa": 157,
+"x": 0.5278,
+"y": 0.6563
+},
+{
+"bolum": "Matematik Test-14",
+"no": 5,
+"sayfa": 158,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Matematik Test-14",
+"no": 6,
+"sayfa": 158,
+"x": 0.0644,
+"y": 0.6104
+},
+{
+"bolum": "Matematik Test-14",
+"no": 7,
+"sayfa": 158,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-14",
+"no": 8,
+"sayfa": 158,
+"x": 0.5278,
+"y": 0.59
+},
+{
+"bolum": "Matematik Test-15",
+"no": 1,
+"sayfa": 159,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-15",
+"no": 2,
+"sayfa": 159,
+"x": 0.0643,
+"y": 0.4077
+},
+{
+"bolum": "Matematik Test-15",
+"no": 3,
+"sayfa": 159,
+"x": 0.0644,
+"y": 0.7329
+},
+{
+"bolum": "Matematik Test-15",
+"no": 4,
+"sayfa": 159,
+"x": 0.5278,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-15",
+"no": 5,
+"sayfa": 159,
+"x": 0.5277,
+"y": 0.4816
+},
+{
+"bolum": "Matematik Test-15",
+"no": 6,
+"sayfa": 160,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-15",
+"no": 7,
+"sayfa": 160,
+"x": 0.0644,
+"y": 0.8044
+},
+{
+"bolum": "Matematik Test-15",
+"no": 8,
+"sayfa": 160,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-15",
+"no": 9,
+"sayfa": 160,
+"x": 0.5278,
+"y": 0.7079
+},
+{
+"bolum": "Matematik Test-16",
+"no": 1,
+"sayfa": 161,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-16",
+"no": 2,
+"sayfa": 161,
+"x": 0.0643,
+"y": 0.6945
+},
+{
+"bolum": "Matematik Test-16",
+"no": 3,
+"sayfa": 161,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-16",
+"no": 4,
+"sayfa": 161,
+"x": 0.5278,
+"y": 0.7175
+},
+{
+"bolum": "Matematik Test-16",
+"no": 5,
+"sayfa": 162,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Matematik Test-16",
+"no": 6,
+"sayfa": 162,
+"x": 0.0644,
+"y": 0.3613
+},
+{
+"bolum": "Matematik Test-16",
+"no": 7,
+"sayfa": 162,
+"x": 0.0644,
+"y": 0.8546
+},
+{
+"bolum": "Matematik Test-16",
+"no": 8,
+"sayfa": 162,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Matematik Test-16",
+"no": 9,
+"sayfa": 162,
+"x": 0.5278,
+"y": 0.3825
+},
+{
+"bolum": "Matematik Test-16",
+"no": 10,
+"sayfa": 162,
+"x": 0.532,
+"y": 0.7329
+},
+{
+"bolum": "Matematik Test-17",
+"no": 1,
+"sayfa": 163,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-17",
+"no": 2,
+"sayfa": 163,
+"x": 0.0643,
+"y": 0.5884
+},
+{
+"bolum": "Matematik Test-17",
+"no": 3,
+"sayfa": 163,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-17",
+"no": 4,
+"sayfa": 163,
+"x": 0.5278,
+"y": 0.4231
+},
+{
+"bolum": "Matematik Test-17",
+"no": 5,
+"sayfa": 163,
+"x": 0.5277,
+"y": 0.7983
+},
+{
+"bolum": "Matematik Test-17",
+"no": 6,
+"sayfa": 164,
+"x": 0.0644,
+"y": 0.0758
+},
+{
+"bolum": "Matematik Test-17",
+"no": 7,
+"sayfa": 164,
+"x": 0.0644,
+"y": 0.7392
+},
+{
+"bolum": "Matematik Test-17",
+"no": 8,
+"sayfa": 164,
+"x": 0.5278,
+"y": 0.0727
+},
+{
+"bolum": "Matematik Test-17",
+"no": 9,
+"sayfa": 164,
+"x": 0.5278,
+"y": 0.7189
+},
+{
+"bolum": "Matematik Test-18",
+"no": 1,
+"sayfa": 165,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-18",
+"no": 2,
+"sayfa": 165,
+"x": 0.0643,
+"y": 0.4668
+},
+{
+"bolum": "Matematik Test-18",
+"no": 3,
+"sayfa": 165,
+"x": 0.0644,
+"y": 0.6834
+},
+{
+"bolum": "Matematik Test-18",
+"no": 4,
+"sayfa": 165,
+"x": 0.5278,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-18",
+"no": 5,
+"sayfa": 165,
+"x": 0.5277,
+"y": 0.6733
+},
+{
+"bolum": "Matematik Test-18",
+"no": 6,
+"sayfa": 166,
+"x": 0.0644,
+"y": 0.0739
+},
+{
+"bolum": "Matematik Test-18",
+"no": 7,
+"sayfa": 166,
+"x": 0.0644,
+"y": 0.7231
+},
+{
+"bolum": "Matematik Test-18",
+"no": 8,
+"sayfa": 166,
+"x": 0.5278,
+"y": 0.0739
+},
+{
+"bolum": "Matematik Test-18",
+"no": 9,
+"sayfa": 166,
+"x": 0.5278,
+"y": 0.6222
+},
+{
+"bolum": "Matematik Test-19",
+"no": 1,
+"sayfa": 167,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-19",
+"no": 2,
+"sayfa": 167,
+"x": 0.0643,
+"y": 0.4657
+},
+{
+"bolum": "Matematik Test-19",
+"no": 3,
+"sayfa": 167,
+"x": 0.0644,
+"y": 0.7963
+},
+{
+"bolum": "Matematik Test-19",
+"no": 4,
+"sayfa": 167,
+"x": 0.5278,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-19",
+"no": 5,
+"sayfa": 167,
+"x": 0.5277,
+"y": 0.4261
+},
+{
+"bolum": "Matematik Test-19",
+"no": 6,
+"sayfa": 167,
+"x": 0.5277,
+"y": 0.7105
+},
+{
+"bolum": "Matematik Test-19",
+"no": 7,
+"sayfa": 168,
+"x": 0.0644,
+"y": 0.0772
+},
+{
+"bolum": "Matematik Test-19",
+"no": 8,
+"sayfa": 168,
+"x": 0.0644,
+"y": 0.4102
+},
+{
+"bolum": "Matematik Test-19",
+"no": 9,
+"sayfa": 168,
+"x": 0.0644,
+"y": 0.8714
+},
+{
+"bolum": "Matematik Test-19",
+"no": 10,
+"sayfa": 168,
+"x": 0.532,
+"y": 0.0772
+},
+{
+"bolum": "Matematik Test-19",
+"no": 11,
+"sayfa": 168,
+"x": 0.531,
+"y": 0.4257
+},
+{
+"bolum": "Matematik Test-19",
+"no": 12,
+"sayfa": 168,
+"x": 0.5319,
+"y": 0.8257
+},
+{
+"bolum": "Matematik Test-20",
+"no": 1,
+"sayfa": 169,
+"x": 0.0637,
+"y": 0.1126
+},
+{
+"bolum": "Matematik Test-20",
+"no": 2,
+"sayfa": 169,
+"x": 0.0643,
+"y": 0.8719
+},
+{
+"bolum": "Matematik Test-20",
+"no": 3,
+"sayfa": 169,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-20",
+"no": 4,
+"sayfa": 169,
+"x": 0.5278,
+"y": 0.4888
+},
+{
+"bolum": "Matematik Test-20",
+"no": 5,
+"sayfa": 170,
+"x": 0.0644,
+"y": 0.0736
+},
+{
+"bolum": "Matematik Test-20",
+"no": 6,
+"sayfa": 170,
+"x": 0.0644,
+"y": 0.3671
+},
+{
+"bolum": "Matematik Test-20",
+"no": 7,
+"sayfa": 170,
+"x": 0.0644,
+"y": 0.8631
+},
+{
+"bolum": "Matematik Test-20",
+"no": 8,
+"sayfa": 170,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-20",
+"no": 9,
+"sayfa": 170,
+"x": 0.5278,
+"y": 0.3696
+},
+{
+"bolum": "Matematik Test-20",
+"no": 10,
+"sayfa": 170,
+"x": 0.532,
+"y": 0.712
+},
+{
+"bolum": "Matematik Test-21",
+"no": 1,
+"sayfa": 171,
+"x": 0.0637,
+"y": 0.1068
+},
+{
+"bolum": "Matematik Test-21",
+"no": 2,
+"sayfa": 171,
+"x": 0.5276,
+"y": 0.1068
+},
+{
+"bolum": "Matematik Test-21",
+"no": 3,
+"sayfa": 171,
+"x": 0.5277,
+"y": 0.3394
+},
+{
+"bolum": "Matematik Test-21",
+"no": 4,
+"sayfa": 171,
+"x": 0.5278,
+"y": 0.6981
+},
+{
+"bolum": "Matematik Test-21",
+"no": 5,
+"sayfa": 172,
+"x": 0.0644,
+"y": 0.0772
+},
+{
+"bolum": "Matematik Test-21",
+"no": 6,
+"sayfa": 172,
+"x": 0.0644,
+"y": 0.3281
+},
+{
+"bolum": "Matematik Test-21",
+"no": 7,
+"sayfa": 172,
+"x": 0.0644,
+"y": 0.7329
+},
+{
+"bolum": "Matematik Test-21",
+"no": 8,
+"sayfa": 172,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-21",
+"no": 9,
+"sayfa": 172,
+"x": 0.5278,
+"y": 0.7337
+},
+{
+"bolum": "Matematik Test-22",
+"no": 1,
+"sayfa": 173,
+"x": 0.0637,
+"y": 0.1068
+},
+{
+"bolum": "Matematik Test-22",
+"no": 2,
+"sayfa": 173,
+"x": 0.0643,
+"y": 0.6568
+},
+{
+"bolum": "Matematik Test-22",
+"no": 3,
+"sayfa": 173,
+"x": 0.5277,
+"y": 0.1223
+},
+{
+"bolum": "Matematik Test-22",
+"no": 4,
+"sayfa": 173,
+"x": 0.5278,
+"y": 0.7235
+},
+{
+"bolum": "Matematik Test-22",
+"no": 5,
+"sayfa": 174,
+"x": 0.0644,
+"y": 0.0867
+},
+{
+"bolum": "Matematik Test-22",
+"no": 6,
+"sayfa": 174,
+"x": 0.0644,
+"y": 0.6607
+},
+{
+"bolum": "Matematik Test-22",
+"no": 7,
+"sayfa": 174,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-22",
+"no": 8,
+"sayfa": 174,
+"x": 0.5278,
+"y": 0.471
+},
+{
+"bolum": "Matematik Test-23",
+"no": 1,
+"sayfa": 175,
+"x": 0.0649,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-23",
+"no": 2,
+"sayfa": 175,
+"x": 0.0655,
+"y": 0.7319
+},
+{
+"bolum": "Matematik Test-23",
+"no": 3,
+"sayfa": 175,
+"x": 0.5289,
+"y": 0.1137
+},
+{
+"bolum": "Matematik Test-23",
+"no": 4,
+"sayfa": 175,
+"x": 0.5289,
+"y": 0.792
+},
+{
+"bolum": "Matematik Test-23",
+"no": 5,
+"sayfa": 176,
+"x": 0.0644,
+"y": 0.0749
+},
+{
+"bolum": "Matematik Test-23",
+"no": 6,
+"sayfa": 176,
+"x": 0.0644,
+"y": 0.7689
+},
+{
+"bolum": "Matematik Test-23",
+"no": 7,
+"sayfa": 176,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Matematik Test-23",
+"no": 8,
+"sayfa": 176,
+"x": 0.5278,
+"y": 0.5709
+},
+{
+"bolum": "Matematik Test-24",
+"no": 1,
+"sayfa": 177,
+"x": 0.0649,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-24",
+"no": 2,
+"sayfa": 177,
+"x": 0.0655,
+"y": 0.4807
+},
+{
+"bolum": "Matematik Test-24",
+"no": 3,
+"sayfa": 177,
+"x": 0.5289,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-24",
+"no": 4,
+"sayfa": 177,
+"x": 0.5289,
+"y": 0.8125
+},
+{
+"bolum": "Matematik Test-24",
+"no": 5,
+"sayfa": 178,
+"x": 0.0644,
+"y": 0.0685
+},
+{
+"bolum": "Matematik Test-24",
+"no": 6,
+"sayfa": 178,
+"x": 0.0644,
+"y": 0.7245
+},
+{
+"bolum": "Matematik Test-24",
+"no": 7,
+"sayfa": 178,
+"x": 0.5278,
+"y": 0.0839
+},
+{
+"bolum": "Matematik Test-24",
+"no": 8,
+"sayfa": 178,
+"x": 0.5278,
+"y": 0.6644
+},
+{
+"bolum": "Matematik Test-25",
+"no": 1,
+"sayfa": 179,
+"x": 0.0649,
+"y": 0.108
+},
+{
+"bolum": "Matematik Test-25",
+"no": 2,
+"sayfa": 179,
+"x": 0.0655,
+"y": 0.6877
+},
+{
+"bolum": "Matematik Test-25",
+"no": 3,
+"sayfa": 179,
+"x": 0.5289,
+"y": 0.1081
+},
+{
+"bolum": "Matematik Test-25",
+"no": 4,
+"sayfa": 179,
+"x": 0.5289,
+"y": 0.6857
+},
+{
+"bolum": "Matematik Test-25",
+"no": 5,
+"sayfa": 180,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Matematik Test-25",
+"no": 6,
+"sayfa": 180,
+"x": 0.0644,
+"y": 0.6935
+},
+{
+"bolum": "Matematik Test-25",
+"no": 7,
+"sayfa": 180,
+"x": 0.5278,
+"y": 0.0734
+},
+{
+"bolum": "Matematik Test-25",
+"no": 8,
+"sayfa": 180,
+"x": 0.5278,
+"y": 0.6767
+},
+{
+"bolum": "Fizik Test-1",
+"no": 1,
+"sayfa": 183,
+"x": 0.0637,
+"y": 0.1148
+},
+{
+"bolum": "Fizik Test-1",
+"no": 2,
+"sayfa": 183,
+"x": 0.0643,
+"y": 0.3301
+},
+{
+"bolum": "Fizik Test-1",
+"no": 3,
+"sayfa": 183,
+"x": 0.0644,
+"y": 0.6943
+},
+{
+"bolum": "Fizik Test-1",
+"no": 4,
+"sayfa": 183,
+"x": 0.5278,
+"y": 0.1148
+},
+{
+"bolum": "Fizik Test-1",
+"no": 5,
+"sayfa": 183,
+"x": 0.5277,
+"y": 0.6462
+},
+{
+"bolum": "Fizik Test-1",
+"no": 6,
+"sayfa": 184,
+"x": 0.0639,
+"y": 0.0672
+},
+{
+"bolum": "Fizik Test-1",
+"no": 7,
+"sayfa": 184,
+"x": 0.0639,
+"y": 0.4138
+},
+{
+"bolum": "Fizik Test-1",
+"no": 8,
+"sayfa": 184,
+"x": 0.064,
+"y": 0.7426
+},
+{
+"bolum": "Fizik Test-1",
+"no": 9,
+"sayfa": 184,
+"x": 0.5273,
+"y": 0.0672
+},
+{
+"bolum": "Fizik Test-1",
+"no": 10,
+"sayfa": 184,
+"x": 0.5315,
+"y": 0.436
+},
+{
+"bolum": "Fizik Test-2",
+"no": 1,
+"sayfa": 185,
+"x": 0.0641,
+"y": 0.1089
+},
+{
+"bolum": "Fizik Test-2",
+"no": 2,
+"sayfa": 185,
+"x": 0.0647,
+"y": 0.702
+},
+{
+"bolum": "Fizik Test-2",
+"no": 3,
+"sayfa": 185,
+"x": 0.5281,
+"y": 0.1278
+},
+{
+"bolum": "Fizik Test-2",
+"no": 4,
+"sayfa": 185,
+"x": 0.5282,
+"y": 0.6161
+},
+{
+"bolum": "Fizik Test-2",
+"no": 5,
+"sayfa": 186,
+"x": 0.0644,
+"y": 0.0901
+},
+{
+"bolum": "Fizik Test-2",
+"no": 6,
+"sayfa": 186,
+"x": 0.0644,
+"y": 0.6902
+},
+{
+"bolum": "Fizik Test-2",
+"no": 7,
+"sayfa": 186,
+"x": 0.5278,
+"y": 0.0718
+},
+{
+"bolum": "Fizik Test-2",
+"no": 8,
+"sayfa": 186,
+"x": 0.5278,
+"y": 0.5767
+},
+{
+"bolum": "Fizik Test-3",
+"no": 1,
+"sayfa": 187,
+"x": 0.0637,
+"y": 0.1123
+},
+{
+"bolum": "Fizik Test-3",
+"no": 2,
+"sayfa": 187,
+"x": 0.0643,
+"y": 0.6067
+},
+{
+"bolum": "Fizik Test-3",
+"no": 3,
+"sayfa": 187,
+"x": 0.5277,
+"y": 0.1278
+},
+{
+"bolum": "Fizik Test-3",
+"no": 4,
+"sayfa": 187,
+"x": 0.5278,
+"y": 0.4652
+},
+{
+"bolum": "Fizik Test-3",
+"no": 5,
+"sayfa": 187,
+"x": 0.5277,
+"y": 0.8214
+},
+{
+"bolum": "Fizik Test-3",
+"no": 6,
+"sayfa": 188,
+"x": 0.0644,
+"y": 0.0693
+},
+{
+"bolum": "Fizik Test-3",
+"no": 7,
+"sayfa": 188,
+"x": 0.0644,
+"y": 0.5638
+},
+{
+"bolum": "Fizik Test-3",
+"no": 8,
+"sayfa": 188,
+"x": 0.5278,
+"y": 0.0693
+},
+{
+"bolum": "Fizik Test-3",
+"no": 9,
+"sayfa": 188,
+"x": 0.5278,
+"y": 0.4824
+},
+{
+"bolum": "Fizik Test-4",
+"no": 1,
+"sayfa": 189,
+"x": 0.0637,
+"y": 0.1097
+},
+{
+"bolum": "Fizik Test-4",
+"no": 2,
+"sayfa": 189,
+"x": 0.0643,
+"y": 0.5139
+},
+{
+"bolum": "Fizik Test-4",
+"no": 3,
+"sayfa": 189,
+"x": 0.5277,
+"y": 0.1098
+},
+{
+"bolum": "Fizik Test-4",
+"no": 4,
+"sayfa": 189,
+"x": 0.5278,
+"y": 0.5616
+},
+{
+"bolum": "Fizik Test-4",
+"no": 5,
+"sayfa": 190,
+"x": 0.0644,
+"y": 0.0961
+},
+{
+"bolum": "Fizik Test-4",
+"no": 6,
+"sayfa": 190,
+"x": 0.0644,
+"y": 0.5915
+},
+{
+"bolum": "Fizik Test-4",
+"no": 7,
+"sayfa": 190,
+"x": 0.5278,
+"y": 0.0745
+},
+{
+"bolum": "Fizik Test-4",
+"no": 8,
+"sayfa": 190,
+"x": 0.5278,
+"y": 0.5942
+},
+{
+"bolum": "Fizik Test-5",
+"no": 1,
+"sayfa": 191,
+"x": 0.0637,
+"y": 0.1082
+},
+{
+"bolum": "Fizik Test-5",
+"no": 2,
+"sayfa": 191,
+"x": 0.0643,
+"y": 0.5819
+},
+{
+"bolum": "Fizik Test-5",
+"no": 3,
+"sayfa": 191,
+"x": 0.5277,
+"y": 0.1083
+},
+{
+"bolum": "Fizik Test-5",
+"no": 4,
+"sayfa": 191,
+"x": 0.5278,
+"y": 0.521
+},
+{
+"bolum": "Fizik Test-5",
+"no": 5,
+"sayfa": 192,
+"x": 0.0644,
+"y": 0.0694
+},
+{
+"bolum": "Fizik Test-5",
+"no": 6,
+"sayfa": 192,
+"x": 0.0644,
+"y": 0.6408
+},
+{
+"bolum": "Fizik Test-5",
+"no": 7,
+"sayfa": 192,
+"x": 0.5278,
+"y": 0.0693
+},
+{
+"bolum": "Fizik Test-5",
+"no": 8,
+"sayfa": 192,
+"x": 0.5278,
+"y": 0.4991
+},
+{
+"bolum": "Fizik Test-6",
+"no": 1,
+"sayfa": 193,
+"x": 0.0637,
+"y": 0.108
+},
+{
+"bolum": "Fizik Test-6",
+"no": 2,
+"sayfa": 193,
+"x": 0.0643,
+"y": 0.6995
+},
+{
+"bolum": "Fizik Test-6",
+"no": 3,
+"sayfa": 193,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Fizik Test-6",
+"no": 4,
+"sayfa": 193,
+"x": 0.5278,
+"y": 0.7004
+},
+{
+"bolum": "Fizik Test-6",
+"no": 5,
+"sayfa": 194,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Fizik Test-6",
+"no": 6,
+"sayfa": 194,
+"x": 0.0644,
+"y": 0.5907
+},
+{
+"bolum": "Fizik Test-6",
+"no": 7,
+"sayfa": 194,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Fizik Test-6",
+"no": 8,
+"sayfa": 194,
+"x": 0.5278,
+"y": 0.5796
+},
+{
+"bolum": "Fizik Test-7",
+"no": 1,
+"sayfa": 195,
+"x": 0.0637,
+"y": 0.1268
+},
+{
+"bolum": "Fizik Test-7",
+"no": 2,
+"sayfa": 195,
+"x": 0.0643,
+"y": 0.3519
+},
+{
+"bolum": "Fizik Test-7",
+"no": 3,
+"sayfa": 195,
+"x": 0.0644,
+"y": 0.7055
+},
+{
+"bolum": "Fizik Test-7",
+"no": 4,
+"sayfa": 195,
+"x": 0.5278,
+"y": 0.108
+},
+{
+"bolum": "Fizik Test-7",
+"no": 5,
+"sayfa": 195,
+"x": 0.5277,
+"y": 0.5694
+},
+{
+"bolum": "Fizik Test-7",
+"no": 6,
+"sayfa": 196,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Fizik Test-7",
+"no": 7,
+"sayfa": 196,
+"x": 0.0644,
+"y": 0.6154
+},
+{
+"bolum": "Fizik Test-7",
+"no": 8,
+"sayfa": 196,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Fizik Test-7",
+"no": 9,
+"sayfa": 196,
+"x": 0.5278,
+"y": 0.3754
+},
+{
+"bolum": "Fizik Test-7",
+"no": 10,
+"sayfa": 196,
+"x": 0.532,
+"y": 0.7408
+},
+{
+"bolum": "Fizik Test-8",
+"no": 1,
+"sayfa": 197,
+"x": 0.0637,
+"y": 0.1235
+},
+{
+"bolum": "Fizik Test-8",
+"no": 2,
+"sayfa": 197,
+"x": 0.0643,
+"y": 0.5893
+},
+{
+"bolum": "Fizik Test-8",
+"no": 3,
+"sayfa": 197,
+"x": 0.5277,
+"y": 0.1081
+},
+{
+"bolum": "Fizik Test-8",
+"no": 4,
+"sayfa": 197,
+"x": 0.5278,
+"y": 0.664
+},
+{
+"bolum": "Fizik Test-8",
+"no": 5,
+"sayfa": 198,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Fizik Test-8",
+"no": 6,
+"sayfa": 198,
+"x": 0.0644,
+"y": 0.584
+},
+{
+"bolum": "Fizik Test-8",
+"no": 7,
+"sayfa": 198,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Fizik Test-8",
+"no": 8,
+"sayfa": 198,
+"x": 0.5278,
+"y": 0.3769
+},
+{
+"bolum": "Fizik Test-8",
+"no": 9,
+"sayfa": 198,
+"x": 0.5278,
+"y": 0.6924
+},
+{
+"bolum": "Fizik Test-9",
+"no": 1,
+"sayfa": 199,
+"x": 0.0649,
+"y": 0.108
+},
+{
+"bolum": "Fizik Test-9",
+"no": 2,
+"sayfa": 199,
+"x": 0.0655,
+"y": 0.6539
+},
+{
+"bolum": "Fizik Test-9",
+"no": 3,
+"sayfa": 199,
+"x": 0.5289,
+"y": 0.1236
+},
+{
+"bolum": "Fizik Test-9",
+"no": 4,
+"sayfa": 199,
+"x": 0.5289,
+"y": 0.5884
+},
+{
+"bolum": "Fizik Test-9",
+"no": 5,
+"sayfa": 200,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Fizik Test-9",
+"no": 6,
+"sayfa": 200,
+"x": 0.0644,
+"y": 0.5583
+},
+{
+"bolum": "Fizik Test-9",
+"no": 7,
+"sayfa": 200,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Fizik Test-9",
+"no": 8,
+"sayfa": 200,
+"x": 0.5278,
+"y": 0.5599
+},
+{
+"bolum": "Fizik Test-10",
+"no": 1,
+"sayfa": 201,
+"x": 0.0637,
+"y": 0.1047
+},
+{
+"bolum": "Fizik Test-10",
+"no": 2,
+"sayfa": 201,
+"x": 0.0643,
+"y": 0.4379
+},
+{
+"bolum": "Fizik Test-10",
+"no": 3,
+"sayfa": 201,
+"x": 0.0644,
+"y": 0.7229
+},
+{
+"bolum": "Fizik Test-10",
+"no": 4,
+"sayfa": 201,
+"x": 0.5278,
+"y": 0.1047
+},
+{
+"bolum": "Fizik Test-10",
+"no": 5,
+"sayfa": 201,
+"x": 0.5277,
+"y": 0.4627
+},
+{
+"bolum": "Fizik Test-10",
+"no": 6,
+"sayfa": 202,
+"x": 0.0644,
+"y": 0.0867
+},
+{
+"bolum": "Fizik Test-10",
+"no": 7,
+"sayfa": 202,
+"x": 0.0644,
+"y": 0.5249
+},
+{
+"bolum": "Fizik Test-10",
+"no": 8,
+"sayfa": 202,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Fizik Test-10",
+"no": 9,
+"sayfa": 202,
+"x": 0.5278,
+"y": 0.3663
+},
+{
+"bolum": "Fizik Test-10",
+"no": 10,
+"sayfa": 202,
+"x": 0.532,
+"y": 0.6073
+},
+{
+"bolum": "Fizik Test-11",
+"no": 1,
+"sayfa": 203,
+"x": 0.0639,
+"y": 0.108
+},
+{
+"bolum": "Fizik Test-11",
+"no": 2,
+"sayfa": 203,
+"x": 0.0645,
+"y": 0.6073
+},
+{
+"bolum": "Fizik Test-11",
+"no": 3,
+"sayfa": 203,
+"x": 0.5279,
+"y": 0.1081
+},
+{
+"bolum": "Fizik Test-11",
+"no": 4,
+"sayfa": 203,
+"x": 0.528,
+"y": 0.6593
+},
+{
+"bolum": "Fizik Test-11",
+"no": 5,
+"sayfa": 204,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Fizik Test-11",
+"no": 6,
+"sayfa": 204,
+"x": 0.0644,
+"y": 0.7685
+},
+{
+"bolum": "Fizik Test-11",
+"no": 7,
+"sayfa": 204,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Fizik Test-11",
+"no": 8,
+"sayfa": 204,
+"x": 0.5278,
+"y": 0.5752
+},
+{
+"bolum": "Kimya Test-1",
+"no": 1,
+"sayfa": 207,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-1",
+"no": 2,
+"sayfa": 207,
+"x": 0.0646,
+"y": 0.4974
+},
+{
+"bolum": "Kimya Test-1",
+"no": 3,
+"sayfa": 207,
+"x": 0.0647,
+"y": 0.7381
+},
+{
+"bolum": "Kimya Test-1",
+"no": 4,
+"sayfa": 207,
+"x": 0.5281,
+"y": 0.1086
+},
+{
+"bolum": "Kimya Test-1",
+"no": 5,
+"sayfa": 207,
+"x": 0.528,
+"y": 0.5235
+},
+{
+"bolum": "Kimya Test-1",
+"no": 6,
+"sayfa": 207,
+"x": 0.528,
+"y": 0.7233
+},
+{
+"bolum": "Kimya Test-1",
+"no": 7,
+"sayfa": 208,
+"x": 0.0644,
+"y": 0.0711
+},
+{
+"bolum": "Kimya Test-1",
+"no": 8,
+"sayfa": 208,
+"x": 0.0644,
+"y": 0.6697
+},
+{
+"bolum": "Kimya Test-1",
+"no": 9,
+"sayfa": 208,
+"x": 0.5278,
+"y": 0.0867
+},
+{
+"bolum": "Kimya Test-1",
+"no": 10,
+"sayfa": 208,
+"x": 0.532,
+"y": 0.3969
+},
+{
+"bolum": "Kimya Test-1",
+"no": 11,
+"sayfa": 208,
+"x": 0.531,
+"y": 0.7295
+},
+{
+"bolum": "Kimya Test-2",
+"no": 1,
+"sayfa": 209,
+"x": 0.064,
+"y": 0.1235
+},
+{
+"bolum": "Kimya Test-2",
+"no": 2,
+"sayfa": 209,
+"x": 0.0646,
+"y": 0.501
+},
+{
+"bolum": "Kimya Test-2",
+"no": 3,
+"sayfa": 209,
+"x": 0.0647,
+"y": 0.7804
+},
+{
+"bolum": "Kimya Test-2",
+"no": 4,
+"sayfa": 209,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-2",
+"no": 5,
+"sayfa": 209,
+"x": 0.528,
+"y": 0.3984
+},
+{
+"bolum": "Kimya Test-2",
+"no": 6,
+"sayfa": 209,
+"x": 0.528,
+"y": 0.7407
+},
+{
+"bolum": "Kimya Test-2",
+"no": 7,
+"sayfa": 210,
+"x": 0.0644,
+"y": 0.0672
+},
+{
+"bolum": "Kimya Test-2",
+"no": 8,
+"sayfa": 210,
+"x": 0.0644,
+"y": 0.3777
+},
+{
+"bolum": "Kimya Test-2",
+"no": 9,
+"sayfa": 210,
+"x": 0.0644,
+"y": 0.7709
+},
+{
+"bolum": "Kimya Test-2",
+"no": 10,
+"sayfa": 210,
+"x": 0.532,
+"y": 0.0677
+},
+{
+"bolum": "Kimya Test-2",
+"no": 11,
+"sayfa": 210,
+"x": 0.531,
+"y": 0.605
+},
+{
+"bolum": "Kimya Test-3",
+"no": 1,
+"sayfa": 211,
+"x": 0.064,
+"y": 0.1086
+},
+{
+"bolum": "Kimya Test-3",
+"no": 2,
+"sayfa": 211,
+"x": 0.0646,
+"y": 0.475
+},
+{
+"bolum": "Kimya Test-3",
+"no": 3,
+"sayfa": 211,
+"x": 0.0647,
+"y": 0.8004
+},
+{
+"bolum": "Kimya Test-3",
+"no": 4,
+"sayfa": 211,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-3",
+"no": 5,
+"sayfa": 211,
+"x": 0.528,
+"y": 0.6314
+},
+{
+"bolum": "Kimya Test-3",
+"no": 6,
+"sayfa": 212,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-3",
+"no": 7,
+"sayfa": 212,
+"x": 0.0644,
+"y": 0.7464
+},
+{
+"bolum": "Kimya Test-3",
+"no": 8,
+"sayfa": 212,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-3",
+"no": 9,
+"sayfa": 212,
+"x": 0.5278,
+"y": 0.3868
+},
+{
+"bolum": "Kimya Test-3",
+"no": 10,
+"sayfa": 212,
+"x": 0.532,
+"y": 0.6742
+},
+{
+"bolum": "Kimya Test-4",
+"no": 1,
+"sayfa": 213,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-4",
+"no": 2,
+"sayfa": 213,
+"x": 0.0646,
+"y": 0.4221
+},
+{
+"bolum": "Kimya Test-4",
+"no": 3,
+"sayfa": 213,
+"x": 0.0647,
+"y": 0.7372
+},
+{
+"bolum": "Kimya Test-4",
+"no": 4,
+"sayfa": 213,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-4",
+"no": 5,
+"sayfa": 213,
+"x": 0.528,
+"y": 0.431
+},
+{
+"bolum": "Kimya Test-4",
+"no": 6,
+"sayfa": 213,
+"x": 0.528,
+"y": 0.7588
+},
+{
+"bolum": "Kimya Test-4",
+"no": 7,
+"sayfa": 214,
+"x": 0.0644,
+"y": 0.0917
+},
+{
+"bolum": "Kimya Test-4",
+"no": 8,
+"sayfa": 214,
+"x": 0.0644,
+"y": 0.6862
+},
+{
+"bolum": "Kimya Test-4",
+"no": 9,
+"sayfa": 214,
+"x": 0.5278,
+"y": 0.0884
+},
+{
+"bolum": "Kimya Test-4",
+"no": 10,
+"sayfa": 214,
+"x": 0.532,
+"y": 0.7168
+},
+{
+"bolum": "Kimya Test-5",
+"no": 1,
+"sayfa": 215,
+"x": 0.064,
+"y": 0.1235
+},
+{
+"bolum": "Kimya Test-5",
+"no": 2,
+"sayfa": 215,
+"x": 0.0646,
+"y": 0.455
+},
+{
+"bolum": "Kimya Test-5",
+"no": 3,
+"sayfa": 215,
+"x": 0.0647,
+"y": 0.7779
+},
+{
+"bolum": "Kimya Test-5",
+"no": 4,
+"sayfa": 215,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-5",
+"no": 5,
+"sayfa": 215,
+"x": 0.528,
+"y": 0.6497
+},
+{
+"bolum": "Kimya Test-5",
+"no": 6,
+"sayfa": 215,
+"x": 0.528,
+"y": 0.8509
+},
+{
+"bolum": "Kimya Test-5",
+"no": 7,
+"sayfa": 216,
+"x": 0.0644,
+"y": 0.0735
+},
+{
+"bolum": "Kimya Test-5",
+"no": 8,
+"sayfa": 216,
+"x": 0.0644,
+"y": 0.4186
+},
+{
+"bolum": "Kimya Test-5",
+"no": 9,
+"sayfa": 216,
+"x": 0.5278,
+"y": 0.0734
+},
+{
+"bolum": "Kimya Test-5",
+"no": 10,
+"sayfa": 216,
+"x": 0.532,
+"y": 0.3697
+},
+{
+"bolum": "Kimya Test-5",
+"no": 11,
+"sayfa": 216,
+"x": 0.531,
+"y": 0.7075
+},
+{
+"bolum": "Kimya Test-6",
+"no": 1,
+"sayfa": 217,
+"x": 0.0637,
+"y": 0.1097
+},
+{
+"bolum": "Kimya Test-6",
+"no": 2,
+"sayfa": 217,
+"x": 0.0643,
+"y": 0.7079
+},
+{
+"bolum": "Kimya Test-6",
+"no": 3,
+"sayfa": 217,
+"x": 0.5277,
+"y": 0.1128
+},
+{
+"bolum": "Kimya Test-6",
+"no": 4,
+"sayfa": 217,
+"x": 0.5278,
+"y": 0.7011
+},
+{
+"bolum": "Kimya Test-6",
+"no": 5,
+"sayfa": 218,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Kimya Test-6",
+"no": 6,
+"sayfa": 218,
+"x": 0.0644,
+"y": 0.7099
+},
+{
+"bolum": "Kimya Test-6",
+"no": 7,
+"sayfa": 218,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-6",
+"no": 8,
+"sayfa": 218,
+"x": 0.5278,
+"y": 0.4987
+},
+{
+"bolum": "Kimya Test-6",
+"no": 9,
+"sayfa": 218,
+"x": 0.5278,
+"y": 0.7516
+},
+{
+"bolum": "Kimya Test-7",
+"no": 1,
+"sayfa": 219,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-7",
+"no": 2,
+"sayfa": 219,
+"x": 0.0646,
+"y": 0.4375
+},
+{
+"bolum": "Kimya Test-7",
+"no": 3,
+"sayfa": 219,
+"x": 0.0647,
+"y": 0.7141
+},
+{
+"bolum": "Kimya Test-7",
+"no": 4,
+"sayfa": 219,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-7",
+"no": 5,
+"sayfa": 219,
+"x": 0.528,
+"y": 0.7266
+},
+{
+"bolum": "Kimya Test-7",
+"no": 6,
+"sayfa": 220,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-7",
+"no": 7,
+"sayfa": 220,
+"x": 0.0644,
+"y": 0.3408
+},
+{
+"bolum": "Kimya Test-7",
+"no": 8,
+"sayfa": 220,
+"x": 0.0644,
+"y": 0.6515
+},
+{
+"bolum": "Kimya Test-7",
+"no": 9,
+"sayfa": 220,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-7",
+"no": 10,
+"sayfa": 220,
+"x": 0.532,
+"y": 0.3392
+},
+{
+"bolum": "Kimya Test-7",
+"no": 11,
+"sayfa": 220,
+"x": 0.531,
+"y": 0.634
+},
+{
+"bolum": "Kimya Test-8",
+"no": 1,
+"sayfa": 221,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-8",
+"no": 2,
+"sayfa": 221,
+"x": 0.0646,
+"y": 0.3728
+},
+{
+"bolum": "Kimya Test-8",
+"no": 3,
+"sayfa": 221,
+"x": 0.0647,
+"y": 0.7079
+},
+{
+"bolum": "Kimya Test-8",
+"no": 4,
+"sayfa": 221,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-8",
+"no": 5,
+"sayfa": 221,
+"x": 0.528,
+"y": 0.3441
+},
+{
+"bolum": "Kimya Test-8",
+"no": 6,
+"sayfa": 221,
+"x": 0.528,
+"y": 0.7393
+},
+{
+"bolum": "Kimya Test-8",
+"no": 7,
+"sayfa": 222,
+"x": 0.0656,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-8",
+"no": 8,
+"sayfa": 222,
+"x": 0.0656,
+"y": 0.7645
+},
+{
+"bolum": "Kimya Test-8",
+"no": 9,
+"sayfa": 222,
+"x": 0.5289,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-8",
+"no": 10,
+"sayfa": 222,
+"x": 0.5332,
+"y": 0.7282
+},
+{
+"bolum": "Kimya Test-9",
+"no": 1,
+"sayfa": 223,
+"x": 0.064,
+"y": 0.1234
+},
+{
+"bolum": "Kimya Test-9",
+"no": 2,
+"sayfa": 223,
+"x": 0.0646,
+"y": 0.5585
+},
+{
+"bolum": "Kimya Test-9",
+"no": 3,
+"sayfa": 223,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Kimya Test-9",
+"no": 4,
+"sayfa": 223,
+"x": 0.5281,
+"y": 0.3966
+},
+{
+"bolum": "Kimya Test-9",
+"no": 5,
+"sayfa": 223,
+"x": 0.528,
+"y": 0.6786
+},
+{
+"bolum": "Kimya Test-9",
+"no": 6,
+"sayfa": 224,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-9",
+"no": 7,
+"sayfa": 224,
+"x": 0.0644,
+"y": 0.3222
+},
+{
+"bolum": "Kimya Test-9",
+"no": 8,
+"sayfa": 224,
+"x": 0.0644,
+"y": 0.6652
+},
+{
+"bolum": "Kimya Test-9",
+"no": 9,
+"sayfa": 224,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Kimya Test-9",
+"no": 10,
+"sayfa": 224,
+"x": 0.532,
+"y": 0.5834
+},
+{
+"bolum": "Kimya Test-10",
+"no": 1,
+"sayfa": 225,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Kimya Test-10",
+"no": 2,
+"sayfa": 225,
+"x": 0.0646,
+"y": 0.6712
+},
+{
+"bolum": "Kimya Test-10",
+"no": 3,
+"sayfa": 225,
+"x": 0.528,
+"y": 0.1236
+},
+{
+"bolum": "Kimya Test-10",
+"no": 4,
+"sayfa": 225,
+"x": 0.5281,
+"y": 0.6612
+},
+{
+"bolum": "Kimya Test-10",
+"no": 5,
+"sayfa": 226,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Kimya Test-10",
+"no": 6,
+"sayfa": 226,
+"x": 0.0644,
+"y": 0.3988
+},
+{
+"bolum": "Kimya Test-10",
+"no": 7,
+"sayfa": 226,
+"x": 0.0644,
+"y": 0.7056
+},
+{
+"bolum": "Kimya Test-10",
+"no": 8,
+"sayfa": 226,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-10",
+"no": 9,
+"sayfa": 226,
+"x": 0.5278,
+"y": 0.3836
+},
+{
+"bolum": "Kimya Test-10",
+"no": 10,
+"sayfa": 226,
+"x": 0.532,
+"y": 0.7754
+},
+{
+"bolum": "Kimya Test-11",
+"no": 1,
+"sayfa": 227,
+"x": 0.0632,
+"y": 0.1098
+},
+{
+"bolum": "Kimya Test-11",
+"no": 2,
+"sayfa": 227,
+"x": 0.0639,
+"y": 0.521
+},
+{
+"bolum": "Kimya Test-11",
+"no": 3,
+"sayfa": 227,
+"x": 0.5273,
+"y": 0.11
+},
+{
+"bolum": "Kimya Test-11",
+"no": 4,
+"sayfa": 227,
+"x": 0.5273,
+"y": 0.5038
+},
+{
+"bolum": "Kimya Test-11",
+"no": 5,
+"sayfa": 227,
+"x": 0.5273,
+"y": 0.7822
+},
+{
+"bolum": "Kimya Test-11",
+"no": 6,
+"sayfa": 228,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-11",
+"no": 7,
+"sayfa": 228,
+"x": 0.0644,
+"y": 0.3718
+},
+{
+"bolum": "Kimya Test-11",
+"no": 8,
+"sayfa": 228,
+"x": 0.0644,
+"y": 0.7766
+},
+{
+"bolum": "Kimya Test-11",
+"no": 9,
+"sayfa": 228,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-11",
+"no": 10,
+"sayfa": 228,
+"x": 0.532,
+"y": 0.6904
+},
+{
+"bolum": "Kimya Test-12",
+"no": 1,
+"sayfa": 229,
+"x": 0.0632,
+"y": 0.1253
+},
+{
+"bolum": "Kimya Test-12",
+"no": 2,
+"sayfa": 229,
+"x": 0.0639,
+"y": 0.5739
+},
+{
+"bolum": "Kimya Test-12",
+"no": 3,
+"sayfa": 229,
+"x": 0.5273,
+"y": 0.11
+},
+{
+"bolum": "Kimya Test-12",
+"no": 4,
+"sayfa": 229,
+"x": 0.5273,
+"y": 0.3574
+},
+{
+"bolum": "Kimya Test-12",
+"no": 5,
+"sayfa": 229,
+"x": 0.5273,
+"y": 0.5796
+},
+{
+"bolum": "Kimya Test-12",
+"no": 6,
+"sayfa": 230,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-12",
+"no": 7,
+"sayfa": 230,
+"x": 0.0644,
+"y": 0.7954
+},
+{
+"bolum": "Kimya Test-12",
+"no": 8,
+"sayfa": 230,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-12",
+"no": 9,
+"sayfa": 230,
+"x": 0.5278,
+"y": 0.6239
+},
+{
+"bolum": "Kimya Test-13",
+"no": 1,
+"sayfa": 231,
+"x": 0.0632,
+"y": 0.1253
+},
+{
+"bolum": "Kimya Test-13",
+"no": 2,
+"sayfa": 231,
+"x": 0.0639,
+"y": 0.7526
+},
+{
+"bolum": "Kimya Test-13",
+"no": 3,
+"sayfa": 231,
+"x": 0.5273,
+"y": 0.11
+},
+{
+"bolum": "Kimya Test-13",
+"no": 4,
+"sayfa": 231,
+"x": 0.5273,
+"y": 0.666
+},
+{
+"bolum": "Kimya Test-13",
+"no": 5,
+"sayfa": 232,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Kimya Test-13",
+"no": 6,
+"sayfa": 232,
+"x": 0.0644,
+"y": 0.631
+},
+{
+"bolum": "Kimya Test-13",
+"no": 7,
+"sayfa": 232,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Kimya Test-13",
+"no": 8,
+"sayfa": 232,
+"x": 0.5278,
+"y": 0.7328
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 1,
+"sayfa": 235,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 2,
+"sayfa": 235,
+"x": 0.0646,
+"y": 0.4766
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 3,
+"sayfa": 235,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 4,
+"sayfa": 235,
+"x": 0.5281,
+"y": 0.6643
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 5,
+"sayfa": 236,
+"x": 0.0644,
+"y": 0.073
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 6,
+"sayfa": 236,
+"x": 0.0644,
+"y": 0.7191
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 7,
+"sayfa": 236,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 8,
+"sayfa": 236,
+"x": 0.5278,
+"y": 0.4704
+},
+{
+"bolum": "Biyoloji Test-1",
+"no": 9,
+"sayfa": 236,
+"x": 0.5278,
+"y": 0.7895
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 1,
+"sayfa": 237,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 2,
+"sayfa": 237,
+"x": 0.0646,
+"y": 0.3465
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 3,
+"sayfa": 237,
+"x": 0.0647,
+"y": 0.7692
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 4,
+"sayfa": 237,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 5,
+"sayfa": 237,
+"x": 0.528,
+"y": 0.5813
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 6,
+"sayfa": 238,
+"x": 0.0644,
+"y": 0.0672
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 7,
+"sayfa": 238,
+"x": 0.0644,
+"y": 0.5222
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 8,
+"sayfa": 238,
+"x": 0.5278,
+"y": 0.0672
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 9,
+"sayfa": 238,
+"x": 0.5278,
+"y": 0.4405
+},
+{
+"bolum": "Biyoloji Test-2",
+"no": 10,
+"sayfa": 238,
+"x": 0.532,
+"y": 0.7781
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 1,
+"sayfa": 239,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 2,
+"sayfa": 239,
+"x": 0.0646,
+"y": 0.3884
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 3,
+"sayfa": 239,
+"x": 0.0647,
+"y": 0.8083
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 4,
+"sayfa": 239,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 5,
+"sayfa": 239,
+"x": 0.528,
+"y": 0.6585
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 6,
+"sayfa": 240,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 7,
+"sayfa": 240,
+"x": 0.0644,
+"y": 0.6066
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 8,
+"sayfa": 240,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 9,
+"sayfa": 240,
+"x": 0.5278,
+"y": 0.4089
+},
+{
+"bolum": "Biyoloji Test-3",
+"no": 10,
+"sayfa": 240,
+"x": 0.532,
+"y": 0.7054
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 1,
+"sayfa": 241,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 2,
+"sayfa": 241,
+"x": 0.0646,
+"y": 0.3542
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 3,
+"sayfa": 241,
+"x": 0.0647,
+"y": 0.5993
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 4,
+"sayfa": 241,
+"x": 0.5281,
+"y": 0.1252
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 5,
+"sayfa": 241,
+"x": 0.528,
+"y": 0.7508
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 6,
+"sayfa": 242,
+"x": 0.0644,
+"y": 0.0985
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 7,
+"sayfa": 242,
+"x": 0.0644,
+"y": 0.5745
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 8,
+"sayfa": 242,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 9,
+"sayfa": 242,
+"x": 0.5278,
+"y": 0.5176
+},
+{
+"bolum": "Biyoloji Test-4",
+"no": 10,
+"sayfa": 242,
+"x": 0.532,
+"y": 0.7799
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 1,
+"sayfa": 243,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 2,
+"sayfa": 243,
+"x": 0.0646,
+"y": 0.4443
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 3,
+"sayfa": 243,
+"x": 0.0647,
+"y": 0.7996
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 4,
+"sayfa": 243,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 5,
+"sayfa": 243,
+"x": 0.528,
+"y": 0.4292
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 6,
+"sayfa": 243,
+"x": 0.528,
+"y": 0.6676
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 7,
+"sayfa": 244,
+"x": 0.0644,
+"y": 0.072
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 8,
+"sayfa": 244,
+"x": 0.0644,
+"y": 0.6396
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 9,
+"sayfa": 244,
+"x": 0.5278,
+"y": 0.072
+},
+{
+"bolum": "Biyoloji Test-5",
+"no": 10,
+"sayfa": 244,
+"x": 0.532,
+"y": 0.7211
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 1,
+"sayfa": 245,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 2,
+"sayfa": 245,
+"x": 0.0646,
+"y": 0.4614
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 3,
+"sayfa": 245,
+"x": 0.0647,
+"y": 0.776
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 4,
+"sayfa": 245,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 5,
+"sayfa": 245,
+"x": 0.528,
+"y": 0.4514
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 6,
+"sayfa": 245,
+"x": 0.528,
+"y": 0.7717
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 7,
+"sayfa": 246,
+"x": 0.0644,
+"y": 0.0737
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 8,
+"sayfa": 246,
+"x": 0.0644,
+"y": 0.3368
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 9,
+"sayfa": 246,
+"x": 0.0644,
+"y": 0.7933
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 10,
+"sayfa": 246,
+"x": 0.532,
+"y": 0.0736
+},
+{
+"bolum": "Biyoloji Test-6",
+"no": 11,
+"sayfa": 246,
+"x": 0.531,
+"y": 0.5093
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 1,
+"sayfa": 247,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 2,
+"sayfa": 247,
+"x": 0.0646,
+"y": 0.5386
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 3,
+"sayfa": 247,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 4,
+"sayfa": 247,
+"x": 0.5281,
+"y": 0.391
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 5,
+"sayfa": 247,
+"x": 0.528,
+"y": 0.7312
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 6,
+"sayfa": 248,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 7,
+"sayfa": 248,
+"x": 0.0644,
+"y": 0.6321
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 8,
+"sayfa": 248,
+"x": 0.5278,
+"y": 0.0917
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 9,
+"sayfa": 248,
+"x": 0.5278,
+"y": 0.4993
+},
+{
+"bolum": "Biyoloji Test-7",
+"no": 10,
+"sayfa": 248,
+"x": 0.532,
+"y": 0.7851
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 1,
+"sayfa": 249,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 2,
+"sayfa": 249,
+"x": 0.0646,
+"y": 0.4817
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 3,
+"sayfa": 249,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 4,
+"sayfa": 249,
+"x": 0.5281,
+"y": 0.5529
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 5,
+"sayfa": 250,
+"x": 0.0655,
+"y": 0.073
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 6,
+"sayfa": 250,
+"x": 0.0656,
+"y": 0.6939
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 7,
+"sayfa": 250,
+"x": 0.5289,
+"y": 0.0728
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 8,
+"sayfa": 250,
+"x": 0.529,
+"y": 0.4393
+},
+{
+"bolum": "Biyoloji Test-8",
+"no": 9,
+"sayfa": 250,
+"x": 0.5289,
+"y": 0.6078
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 1,
+"sayfa": 251,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 2,
+"sayfa": 251,
+"x": 0.0646,
+"y": 0.3815
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 3,
+"sayfa": 251,
+"x": 0.0647,
+"y": 0.7711
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 4,
+"sayfa": 251,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 5,
+"sayfa": 251,
+"x": 0.528,
+"y": 0.6962
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 6,
+"sayfa": 252,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 7,
+"sayfa": 252,
+"x": 0.0644,
+"y": 0.6051
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 8,
+"sayfa": 252,
+"x": 0.5278,
+"y": 0.0729
+},
+{
+"bolum": "Biyoloji Test-9",
+"no": 9,
+"sayfa": 252,
+"x": 0.5278,
+"y": 0.6966
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 1,
+"sayfa": 253,
+"x": 0.064,
+"y": 0.1336
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 2,
+"sayfa": 253,
+"x": 0.5279,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 3,
+"sayfa": 253,
+"x": 0.528,
+"y": 0.5022
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 4,
+"sayfa": 253,
+"x": 0.5281,
+"y": 0.8006
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 5,
+"sayfa": 254,
+"x": 0.0644,
+"y": 0.0713
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 6,
+"sayfa": 254,
+"x": 0.0644,
+"y": 0.2651
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 7,
+"sayfa": 254,
+"x": 0.0644,
+"y": 0.675
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 8,
+"sayfa": 254,
+"x": 0.5278,
+"y": 0.0712
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 9,
+"sayfa": 254,
+"x": 0.5278,
+"y": 0.3323
+},
+{
+"bolum": "Biyoloji Test-10",
+"no": 10,
+"sayfa": 254,
+"x": 0.532,
+"y": 0.6998
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 1,
+"sayfa": 255,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 2,
+"sayfa": 255,
+"x": 0.0646,
+"y": 0.3798
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 3,
+"sayfa": 255,
+"x": 0.0647,
+"y": 0.6578
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 4,
+"sayfa": 255,
+"x": 0.5281,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 5,
+"sayfa": 255,
+"x": 0.528,
+"y": 0.4459
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 6,
+"sayfa": 255,
+"x": 0.528,
+"y": 0.8146
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 7,
+"sayfa": 256,
+"x": 0.0644,
+"y": 0.0729
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 8,
+"sayfa": 256,
+"x": 0.0644,
+"y": 0.503
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 9,
+"sayfa": 256,
+"x": 0.0644,
+"y": 0.8259
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 10,
+"sayfa": 256,
+"x": 0.532,
+"y": 0.0916
+},
+{
+"bolum": "Biyoloji Test-11",
+"no": 11,
+"sayfa": 256,
+"x": 0.531,
+"y": 0.6239
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 1,
+"sayfa": 257,
+"x": 0.064,
+"y": 0.108
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 2,
+"sayfa": 257,
+"x": 0.0646,
+"y": 0.6132
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 3,
+"sayfa": 257,
+"x": 0.528,
+"y": 0.1081
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 4,
+"sayfa": 257,
+"x": 0.5281,
+"y": 0.4721
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 5,
+"sayfa": 257,
+"x": 0.528,
+"y": 0.7426
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 6,
+"sayfa": 258,
+"x": 0.0644,
+"y": 0.0712
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 7,
+"sayfa": 258,
+"x": 0.0644,
+"y": 0.6087
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 8,
+"sayfa": 258,
+"x": 0.5278,
+"y": 0.0968
+},
+{
+"bolum": "Biyoloji Test-12",
+"no": 9,
+"sayfa": 258,
+"x": 0.5278,
+"y": 0.7741
+}
+]
+}

@@ -1,0 +1,571 @@
+{
+"kitap": "ytu_yos_2019",
+"sayfa_sayisi": 29,
+"soru": 80,
+"sorular": [
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 1,
+"sayfa": 3,
+"x": 0.1412,
+"y": 0.1061
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 2,
+"sayfa": 3,
+"x": 0.1368,
+"y": 0.3807
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 3,
+"sayfa": 3,
+"x": 0.1324,
+"y": 0.675
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 4,
+"sayfa": 3,
+"x": 0.5553,
+"y": 0.0996
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 5,
+"sayfa": 3,
+"x": 0.5504,
+"y": 0.4192
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 6,
+"sayfa": 4,
+"x": 0.1334,
+"y": 0.0995
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 7,
+"sayfa": 4,
+"x": 0.1338,
+"y": 0.4589
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 8,
+"sayfa": 4,
+"x": 0.5475,
+"y": 0.0992
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 9,
+"sayfa": 4,
+"x": 0.5478,
+"y": 0.4305
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 10,
+"sayfa": 4,
+"x": 0.5535,
+"y": 0.7482
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 11,
+"sayfa": 5,
+"x": 0.142,
+"y": 0.1003
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 12,
+"sayfa": 5,
+"x": 0.1406,
+"y": 0.5767
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 13,
+"sayfa": 5,
+"x": 0.5562,
+"y": 0.0987
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 14,
+"sayfa": 5,
+"x": 0.5549,
+"y": 0.6029
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 15,
+"sayfa": 6,
+"x": 0.1339,
+"y": 0.1035
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 16,
+"sayfa": 6,
+"x": 0.1391,
+"y": 0.5483
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 17,
+"sayfa": 6,
+"x": 0.5481,
+"y": 0.102
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 18,
+"sayfa": 6,
+"x": 0.5527,
+"y": 0.496
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 19,
+"sayfa": 7,
+"x": 0.1414,
+"y": 0.0987
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 20,
+"sayfa": 7,
+"x": 0.1393,
+"y": 0.3052
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 21,
+"sayfa": 7,
+"x": 0.1365,
+"y": 0.5901
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 22,
+"sayfa": 7,
+"x": 0.5552,
+"y": 0.1075
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 23,
+"sayfa": 7,
+"x": 0.5528,
+"y": 0.3602
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 24,
+"sayfa": 8,
+"x": 0.134,
+"y": 0.1171
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 25,
+"sayfa": 8,
+"x": 0.1355,
+"y": 0.3333
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 26,
+"sayfa": 8,
+"x": 0.1378,
+"y": 0.5788
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 27,
+"sayfa": 8,
+"x": 0.5481,
+"y": 0.133
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 28,
+"sayfa": 8,
+"x": 0.5504,
+"y": 0.3888
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 29,
+"sayfa": 8,
+"x": 0.5523,
+"y": 0.6334
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 30,
+"sayfa": 9,
+"x": 0.1451,
+"y": 0.0977
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 31,
+"sayfa": 9,
+"x": 0.1422,
+"y": 0.3416
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 32,
+"sayfa": 9,
+"x": 0.139,
+"y": 0.6405
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 33,
+"sayfa": 9,
+"x": 0.5589,
+"y": 0.1101
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 34,
+"sayfa": 9,
+"x": 0.5567,
+"y": 0.3411
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 35,
+"sayfa": 9,
+"x": 0.5525,
+"y": 0.697
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 36,
+"sayfa": 10,
+"x": 0.1456,
+"y": 0.1146
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 37,
+"sayfa": 10,
+"x": 0.1421,
+"y": 0.4958
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 38,
+"sayfa": 10,
+"x": 0.5599,
+"y": 0.1004
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 39,
+"sayfa": 11,
+"x": 0.1392,
+"y": 0.0937
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 40,
+"sayfa": 11,
+"x": 0.558,
+"y": 0.0955
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 41,
+"sayfa": 12,
+"x": 0.1416,
+"y": 0.0935
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 42,
+"sayfa": 12,
+"x": 0.1356,
+"y": 0.6376
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 43,
+"sayfa": 12,
+"x": 0.5557,
+"y": 0.0962
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 44,
+"sayfa": 13,
+"x": 0.1457,
+"y": 0.0925
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 45,
+"sayfa": 13,
+"x": 0.1399,
+"y": 0.5293
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 46,
+"sayfa": 13,
+"x": 0.5598,
+"y": 0.0957
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 47,
+"sayfa": 13,
+"x": 0.5529,
+"y": 0.6183
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 48,
+"sayfa": 14,
+"x": 0.1466,
+"y": 0.0977
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 49,
+"sayfa": 14,
+"x": 0.1412,
+"y": 0.5592
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 50,
+"sayfa": 14,
+"x": 0.561,
+"y": 0.1006
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 51,
+"sayfa": 15,
+"x": 0.1358,
+"y": 0.1006
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 52,
+"sayfa": 15,
+"x": 0.1401,
+"y": 0.4614
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 53,
+"sayfa": 15,
+"x": 0.5501,
+"y": 0.0978
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 54,
+"sayfa": 16,
+"x": 0.1381,
+"y": 0.0952
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 55,
+"sayfa": 16,
+"x": 0.551,
+"y": 0.0954,
+"elle": true
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 56,
+"sayfa": 16,
+"x": 0.5515,
+"y": 0.4231
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 57,
+"sayfa": 17,
+"x": 0.1419,
+"y": 0.0963
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 58,
+"sayfa": 17,
+"x": 0.5551,
+"y": 0.0995,
+"elle": true
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 59,
+"sayfa": 18,
+"x": 0.1462,
+"y": 0.0955
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 60,
+"sayfa": 18,
+"x": 0.1406,
+"y": 0.4747
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 61,
+"sayfa": 18,
+"x": 0.5602,
+"y": 0.0991
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 62,
+"sayfa": 18,
+"x": 0.5531,
+"y": 0.5811
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 63,
+"sayfa": 19,
+"x": 0.1343,
+"y": 0.118
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 64,
+"sayfa": 19,
+"x": 0.5475,
+"y": 0.1149,
+"elle": true
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 65,
+"sayfa": 20,
+"x": 0.1398,
+"y": 0.0988
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 66,
+"sayfa": 20,
+"x": 0.1379,
+"y": 0.419
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 67,
+"sayfa": 20,
+"x": 0.5539,
+"y": 0.1003
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 68,
+"sayfa": 21,
+"x": 0.1377,
+"y": 0.1
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 69,
+"sayfa": 21,
+"x": 0.5508,
+"y": 0.0986,
+"elle": true
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 70,
+"sayfa": 21,
+"x": 0.5542,
+"y": 0.5406
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 71,
+"sayfa": 22,
+"x": 0.1393,
+"y": 0.0985
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 72,
+"sayfa": 22,
+"x": 0.136,
+"y": 0.523
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 73,
+"sayfa": 22,
+"x": 0.5534,
+"y": 0.1004
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 74,
+"sayfa": 23,
+"x": 0.1368,
+"y": 0.0992
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 75,
+"sayfa": 23,
+"x": 0.5507,
+"y": 0.0975
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 76,
+"sayfa": 24,
+"x": 0.1358,
+"y": 0.0965
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 77,
+"sayfa": 24,
+"x": 0.5498,
+"y": 0.0955
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 78,
+"sayfa": 24,
+"x": 0.5518,
+"y": 0.5349
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 79,
+"sayfa": 25,
+"x": 0.1369,
+"y": 0.1004
+},
+{
+"bolum": "Matematik ve Genel Yetenek",
+"no": 80,
+"sayfa": 25,
+"x": 0.5513,
+"y": 0.1161
+}
+]
+}

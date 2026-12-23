@@ -1,0 +1,147 @@
+{
+"kitap": "tekirdag_mat2",
+"sayfa_sayisi": 11,
+"soru": 20,
+"sorular": [
+{
+"bolum": "Matematik 2",
+"no": 1,
+"sayfa": 2,
+"x": 0.0892,
+"y": 0.1253
+},
+{
+"bolum": "Matematik 2",
+"no": 2,
+"sayfa": 2,
+"x": 0.0909,
+"y": 0.5604
+},
+{
+"bolum": "Matematik 2",
+"no": 3,
+"sayfa": 3,
+"x": 0.0986,
+"y": 0.1248
+},
+{
+"bolum": "Matematik 2",
+"no": 4,
+"sayfa": 3,
+"x": 0.0935,
+"y": 0.554
+},
+{
+"bolum": "Matematik 2",
+"no": 5,
+"sayfa": 4,
+"x": 0.096,
+"y": 0.1326
+},
+{
+"bolum": "Matematik 2",
+"no": 6,
+"sayfa": 4,
+"x": 0.0907,
+"y": 0.5265
+},
+{
+"bolum": "Matematik 2",
+"no": 7,
+"sayfa": 4,
+"x": 0.5319,
+"y": 0.1328
+},
+{
+"bolum": "Matematik 2",
+"no": 8,
+"sayfa": 4,
+"x": 0.513,
+"y": 0.7635
+},
+{
+"bolum": "Matematik 2",
+"no": 9,
+"sayfa": 5,
+"x": 0.0911,
+"y": 0.1264
+},
+{
+"bolum": "Matematik 2",
+"no": 10,
+"sayfa": 6,
+"x": 0.0907,
+"y": 0.1282
+},
+{
+"bolum": "Matematik 2",
+"no": 11,
+"sayfa": 6,
+"x": 0.09,
+"y": 0.5706
+},
+{
+"bolum": "Matematik 2",
+"no": 12,
+"sayfa": 7,
+"x": 0.0872,
+"y": 0.1287
+},
+{
+"bolum": "Matematik 2",
+"no": 13,
+"sayfa": 8,
+"x": 0.0894,
+"y": 0.1288
+},
+{
+"bolum": "Matematik 2",
+"no": 14,
+"sayfa": 8,
+"x": 0.0969,
+"y": 0.6985
+},
+{
+"bolum": "Matematik 2",
+"no": 15,
+"sayfa": 9,
+"x": 0.0922,
+"y": 0.1278
+},
+{
+"bolum": "Matematik 2",
+"no": 16,
+"sayfa": 9,
+"x": 0.0979,
+"y": 0.5267
+},
+{
+"bolum": "Matematik 2",
+"no": 17,
+"sayfa": 10,
+"x": 0.1013,
+"y": 0.1217
+},
+{
+"bolum": "Matematik 2",
+"no": 18,
+"sayfa": 10,
+"x": 0.0923,
+"y": 0.7963
+},
+{
+"bolum": "Matematik 2",
+"no": 19,
+"sayfa": 11,
+"x": 0.0958,
+"y": 0.1221
+},
+{
+"bolum": "Matematik 2",
+"no": 20,
+"sayfa": 11,
+"x": 0.0935,
+"y": 0.5328
+}
+]
+}

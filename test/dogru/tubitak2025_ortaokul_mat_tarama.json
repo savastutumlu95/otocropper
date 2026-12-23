@@ -1,0 +1,231 @@
+{
+"kitap": "tubitak2025_ortaokul_mat",
+"sayfa_sayisi": 25,
+"soru": 32,
+"sorular": [
+{
+"bolum": "Matematik",
+"no": 1,
+"sayfa": 2,
+"x": 0.2011,
+"y": 0.1432
+},
+{
+"bolum": "Matematik",
+"no": 2,
+"sayfa": 2,
+"x": 0.1992,
+"y": 0.3306
+},
+{
+"bolum": "Matematik",
+"no": 3,
+"sayfa": 2,
+"x": 0.1978,
+"y": 0.4816
+},
+{
+"bolum": "Matematik",
+"no": 4,
+"sayfa": 2,
+"x": 0.1952,
+"y": 0.7484
+},
+{
+"bolum": "Matematik",
+"no": 5,
+"sayfa": 4,
+"x": 0.1912,
+"y": 0.1445
+},
+{
+"bolum": "Matematik",
+"no": 6,
+"sayfa": 4,
+"x": 0.1934,
+"y": 0.3609
+},
+{
+"bolum": "Matematik",
+"no": 7,
+"sayfa": 4,
+"x": 0.1956,
+"y": 0.5221
+},
+{
+"bolum": "Matematik",
+"no": 8,
+"sayfa": 4,
+"x": 0.1971,
+"y": 0.7167
+},
+{
+"bolum": "Matematik",
+"no": 9,
+"sayfa": 6,
+"x": 0.2019,
+"y": 0.1428
+},
+{
+"bolum": "Matematik",
+"no": 10,
+"sayfa": 6,
+"x": 0.195,
+"y": 0.3245
+},
+{
+"bolum": "Matematik",
+"no": 11,
+"sayfa": 6,
+"x": 0.1922,
+"y": 0.5229
+},
+{
+"bolum": "Matematik",
+"no": 12,
+"sayfa": 6,
+"x": 0.1905,
+"y": 0.6816
+},
+{
+"bolum": "Matematik",
+"no": 13,
+"sayfa": 8,
+"x": 0.1865,
+"y": 0.1474
+},
+{
+"bolum": "Matematik",
+"no": 14,
+"sayfa": 8,
+"x": 0.1891,
+"y": 0.3343
+},
+{
+"bolum": "Matematik",
+"no": 15,
+"sayfa": 8,
+"x": 0.1914,
+"y": 0.5186
+},
+{
+"bolum": "Matematik",
+"no": 16,
+"sayfa": 8,
+"x": 0.1943,
+"y": 0.7361
+},
+{
+"bolum": "Matematik",
+"no": 17,
+"sayfa": 10,
+"x": 0.1963,
+"y": 0.1438
+},
+{
+"bolum": "Matematik",
+"no": 18,
+"sayfa": 10,
+"x": 0.1934,
+"y": 0.3679
+},
+{
+"bolum": "Matematik",
+"no": 19,
+"sayfa": 10,
+"x": 0.1911,
+"y": 0.5778
+},
+{
+"bolum": "Matematik",
+"no": 20,
+"sayfa": 10,
+"x": 0.189,
+"y": 0.7491
+},
+{
+"bolum": "Matematik",
+"no": 21,
+"sayfa": 12,
+"x": 0.1823,
+"y": 0.1477
+},
+{
+"bolum": "Matematik",
+"no": 22,
+"sayfa": 12,
+"x": 0.185,
+"y": 0.3351
+},
+{
+"bolum": "Matematik",
+"no": 23,
+"sayfa": 12,
+"x": 0.1878,
+"y": 0.5358
+},
+{
+"bolum": "Matematik",
+"no": 24,
+"sayfa": 12,
+"x": 0.1905,
+"y": 0.7199
+},
+{
+"bolum": "Matematik",
+"no": 25,
+"sayfa": 14,
+"x": 0.1863,
+"y": 0.1481
+},
+{
+"bolum": "Matematik",
+"no": 26,
+"sayfa": 14,
+"x": 0.1883,
+"y": 0.3319
+},
+{
+"bolum": "Matematik",
+"no": 27,
+"sayfa": 14,
+"x": 0.1903,
+"y": 0.4888
+},
+{
+"bolum": "Matematik",
+"no": 28,
+"sayfa": 14,
+"x": 0.1926,
+"y": 0.7368
+},
+{
+"bolum": "Matematik",
+"no": 29,
+"sayfa": 16,
+"x": 0.1886,
+"y": 0.1439
+},
+{
+"bolum": "Matematik",
+"no": 30,
+"sayfa": 16,
+"x": 0.1881,
+"y": 0.3701
+},
+{
+"bolum": "Matematik",
+"no": 31,
+"sayfa": 16,
+"x": 0.1873,
+"y": 0.552
+},
+{
+"bolum": "Matematik",
+"no": 32,
+"sayfa": 16,
+"x": 0.1871,
+"y": 0.7493
+}
+]
+}

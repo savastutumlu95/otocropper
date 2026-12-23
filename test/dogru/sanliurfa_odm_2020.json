@@ -1,0 +1,749 @@
+{
+"kitap": "sanliurfa_odm_2020",
+"sayfa_sayisi": 56,
+"soru": 106,
+"sorular": [
+{
+"bolum": "Türkçe",
+"no": 1,
+"sayfa": 3,
+"x": 0.0583,
+"y": 0.1634
+},
+{
+"bolum": "Türkçe",
+"no": 2,
+"sayfa": 3,
+"x": 0.0588,
+"y": 0.5239
+},
+{
+"bolum": "Türkçe",
+"no": 3,
+"sayfa": 4,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "Türkçe",
+"no": 4,
+"sayfa": 5,
+"x": 0.0471,
+"y": 0.0899
+},
+{
+"bolum": "Türkçe",
+"no": 5,
+"sayfa": 5,
+"x": 0.0473,
+"y": 0.6141
+},
+{
+"bolum": "Türkçe",
+"no": 6,
+"sayfa": 6,
+"x": 0.0472,
+"y": 0.09
+},
+{
+"bolum": "Türkçe",
+"no": 7,
+"sayfa": 6,
+"x": 0.0471,
+"y": 0.7045
+},
+{
+"bolum": "Türkçe",
+"no": 8,
+"sayfa": 7,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "Türkçe",
+"no": 9,
+"sayfa": 7,
+"x": 0.047,
+"y": 0.356
+},
+{
+"bolum": "Türkçe",
+"no": 10,
+"sayfa": 7,
+"x": 0.052,
+"y": 0.7266
+},
+{
+"bolum": "Türkçe",
+"no": 11,
+"sayfa": 8,
+"x": 0.0506,
+"y": 0.0899
+},
+{
+"bolum": "Türkçe",
+"no": 12,
+"sayfa": 8,
+"x": 0.052,
+"y": 0.3972
+},
+{
+"bolum": "Türkçe",
+"no": 13,
+"sayfa": 8,
+"x": 0.0522,
+"y": 0.6798
+},
+{
+"bolum": "Türkçe",
+"no": 14,
+"sayfa": 9,
+"x": 0.0522,
+"y": 0.0899
+},
+{
+"bolum": "Türkçe",
+"no": 15,
+"sayfa": 9,
+"x": 0.0522,
+"y": 0.3273
+},
+{
+"bolum": "Türkçe",
+"no": 16,
+"sayfa": 9,
+"x": 0.0521,
+"y": 0.5521
+},
+{
+"bolum": "Türkçe",
+"no": 17,
+"sayfa": 9,
+"x": 0.0521,
+"y": 0.7415
+},
+{
+"bolum": "Türkçe",
+"no": 18,
+"sayfa": 10,
+"x": 0.0521,
+"y": 0.0849
+},
+{
+"bolum": "Türkçe",
+"no": 19,
+"sayfa": 10,
+"x": 0.052,
+"y": 0.5055
+},
+{
+"bolum": "Türkçe",
+"no": 20,
+"sayfa": 11,
+"x": 0.0516,
+"y": 0.0899
+},
+{
+"bolum": "Türkçe",
+"no": 21,
+"sayfa": 11,
+"x": 0.0506,
+"y": 0.4997
+},
+{
+"bolum": "Matematik",
+"no": 1,
+"sayfa": 12,
+"x": 0.0464,
+"y": 0.1634
+},
+{
+"bolum": "Matematik",
+"no": 2,
+"sayfa": 13,
+"x": 0.0469,
+"y": 0.0899
+},
+{
+"bolum": "Matematik",
+"no": 3,
+"sayfa": 13,
+"x": 0.0471,
+"y": 0.5109
+},
+{
+"bolum": "Matematik",
+"no": 4,
+"sayfa": 14,
+"x": 0.0471,
+"y": 0.0994
+},
+{
+"bolum": "Matematik",
+"no": 5,
+"sayfa": 14,
+"x": 0.0472,
+"y": 0.549
+},
+{
+"bolum": "Matematik",
+"no": 6,
+"sayfa": 15,
+"x": 0.0472,
+"y": 0.09
+},
+{
+"bolum": "Matematik",
+"no": 7,
+"sayfa": 15,
+"x": 0.0471,
+"y": 0.5769
+},
+{
+"bolum": "Matematik",
+"no": 8,
+"sayfa": 16,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "Matematik",
+"no": 9,
+"sayfa": 16,
+"x": 0.047,
+"y": 0.6089
+},
+{
+"bolum": "Matematik",
+"no": 10,
+"sayfa": 17,
+"x": 0.052,
+"y": 0.0899
+},
+{
+"bolum": "Matematik",
+"no": 11,
+"sayfa": 17,
+"x": 0.0507,
+"y": 0.5548
+},
+{
+"bolum": "Matematik",
+"no": 12,
+"sayfa": 18,
+"x": 0.0521,
+"y": 0.0899
+},
+{
+"bolum": "Matematik",
+"no": 13,
+"sayfa": 18,
+"x": 0.0522,
+"y": 0.5265
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 1,
+"sayfa": 19,
+"x": 0.0476,
+"y": 0.1634
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 2,
+"sayfa": 20,
+"x": 0.0469,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 3,
+"sayfa": 21,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 4,
+"sayfa": 21,
+"x": 0.0471,
+"y": 0.7354
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 5,
+"sayfa": 22,
+"x": 0.0473,
+"y": 0.0901
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 6,
+"sayfa": 23,
+"x": 0.0472,
+"y": 0.09
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 7,
+"sayfa": 23,
+"x": 0.0472,
+"y": 0.7144
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 8,
+"sayfa": 24,
+"x": 0.0472,
+"y": 0.09
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 9,
+"sayfa": 24,
+"x": 0.047,
+"y": 0.5797
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 10,
+"sayfa": 25,
+"x": 0.052,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 11,
+"sayfa": 25,
+"x": 0.0507,
+"y": 0.458
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 12,
+"sayfa": 26,
+"x": 0.0521,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 13,
+"sayfa": 26,
+"x": 0.0521,
+"y": 0.3411
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 14,
+"sayfa": 26,
+"x": 0.0524,
+"y": 0.6339
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 15,
+"sayfa": 27,
+"x": 0.0522,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 16,
+"sayfa": 28,
+"x": 0.0521,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 17,
+"sayfa": 28,
+"x": 0.0522,
+"y": 0.4829
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 18,
+"sayfa": 29,
+"x": 0.0522,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 19,
+"sayfa": 29,
+"x": 0.0522,
+"y": 0.4687
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 20,
+"sayfa": 30,
+"x": 0.0516,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 21,
+"sayfa": 30,
+"x": 0.0506,
+"y": 0.4832
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 22,
+"sayfa": 31,
+"x": 0.0517,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 23,
+"sayfa": 32,
+"x": 0.0516,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 24,
+"sayfa": 32,
+"x": 0.0518,
+"y": 0.5276
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 25,
+"sayfa": 33,
+"x": 0.0519,
+"y": 0.0899
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 26,
+"sayfa": 33,
+"x": 0.0518,
+"y": 0.4974
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 27,
+"sayfa": 34,
+"x": 0.0516,
+"y": 0.0899
+},
+{
+"bolum": "İnkılap",
+"no": 1,
+"sayfa": 35,
+"x": 0.0464,
+"y": 0.1634
+},
+{
+"bolum": "İnkılap",
+"no": 2,
+"sayfa": 35,
+"x": 0.0469,
+"y": 0.4212
+},
+{
+"bolum": "İnkılap",
+"no": 3,
+"sayfa": 36,
+"x": 0.0472,
+"y": 0.09
+},
+{
+"bolum": "İnkılap",
+"no": 4,
+"sayfa": 36,
+"x": 0.0471,
+"y": 0.3671
+},
+{
+"bolum": "İnkılap",
+"no": 5,
+"sayfa": 37,
+"x": 0.0472,
+"y": 0.0901
+},
+{
+"bolum": "İnkılap",
+"no": 6,
+"sayfa": 37,
+"x": 0.0472,
+"y": 0.4452
+},
+{
+"bolum": "İnkılap",
+"no": 7,
+"sayfa": 38,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "İnkılap",
+"no": 8,
+"sayfa": 38,
+"x": 0.0471,
+"y": 0.5818
+},
+{
+"bolum": "Din",
+"no": 1,
+"sayfa": 39,
+"x": 0.0464,
+"y": 0.1634
+},
+{
+"bolum": "Din",
+"no": 2,
+"sayfa": 39,
+"x": 0.0469,
+"y": 0.4768
+},
+{
+"bolum": "Din",
+"no": 3,
+"sayfa": 39,
+"x": 0.0471,
+"y": 0.7302
+},
+{
+"bolum": "Din",
+"no": 4,
+"sayfa": 40,
+"x": 0.0471,
+"y": 0.0899
+},
+{
+"bolum": "Din",
+"no": 5,
+"sayfa": 40,
+"x": 0.0472,
+"y": 0.2709
+},
+{
+"bolum": "Din",
+"no": 6,
+"sayfa": 40,
+"x": 0.0472,
+"y": 0.5166
+},
+{
+"bolum": "Din",
+"no": 7,
+"sayfa": 40,
+"x": 0.0472,
+"y": 0.7213
+},
+{
+"bolum": "Din",
+"no": 8,
+"sayfa": 41,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "Din",
+"no": 9,
+"sayfa": 41,
+"x": 0.047,
+"y": 0.3641
+},
+{
+"bolum": "Din",
+"no": 10,
+"sayfa": 41,
+"x": 0.052,
+"y": 0.673
+},
+{
+"bolum": "İngilizce",
+"no": 1,
+"sayfa": 42,
+"x": 0.0464,
+"y": 0.1634
+},
+{
+"bolum": "İngilizce",
+"no": 2,
+"sayfa": 42,
+"x": 0.0469,
+"y": 0.646
+},
+{
+"bolum": "İngilizce",
+"no": 3,
+"sayfa": 43,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "İngilizce",
+"no": 4,
+"sayfa": 43,
+"x": 0.0471,
+"y": 0.5815
+},
+{
+"bolum": "İngilizce",
+"no": 5,
+"sayfa": 44,
+"x": 0.0472,
+"y": 0.0901
+},
+{
+"bolum": "İngilizce",
+"no": 6,
+"sayfa": 44,
+"x": 0.0472,
+"y": 0.4297
+},
+{
+"bolum": "İngilizce",
+"no": 7,
+"sayfa": 44,
+"x": 0.0472,
+"y": 0.6907
+},
+{
+"bolum": "İngilizce",
+"no": 8,
+"sayfa": 45,
+"x": 0.0471,
+"y": 0.09
+},
+{
+"bolum": "İngilizce",
+"no": 9,
+"sayfa": 45,
+"x": 0.047,
+"y": 0.5937
+},
+{
+"bolum": "İngilizce",
+"no": 10,
+"sayfa": 46,
+"x": 0.052,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 11,
+"sayfa": 46,
+"x": 0.0506,
+"y": 0.5867
+},
+{
+"bolum": "İngilizce",
+"no": 12,
+"sayfa": 47,
+"x": 0.052,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 13,
+"sayfa": 47,
+"x": 0.0521,
+"y": 0.4213
+},
+{
+"bolum": "İngilizce",
+"no": 14,
+"sayfa": 47,
+"x": 0.0524,
+"y": 0.7021
+},
+{
+"bolum": "İngilizce",
+"no": 15,
+"sayfa": 48,
+"x": 0.0522,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 16,
+"sayfa": 48,
+"x": 0.0521,
+"y": 0.5963
+},
+{
+"bolum": "İngilizce",
+"no": 17,
+"sayfa": 49,
+"x": 0.0521,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 18,
+"sayfa": 49,
+"x": 0.0521,
+"y": 0.521
+},
+{
+"bolum": "İngilizce",
+"no": 19,
+"sayfa": 50,
+"x": 0.0521,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 20,
+"sayfa": 50,
+"x": 0.0516,
+"y": 0.5248
+},
+{
+"bolum": "İngilizce",
+"no": 21,
+"sayfa": 51,
+"x": 0.0506,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 22,
+"sayfa": 51,
+"x": 0.0516,
+"y": 0.6707
+},
+{
+"bolum": "İngilizce",
+"no": 23,
+"sayfa": 52,
+"x": 0.0516,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 24,
+"sayfa": 53,
+"x": 0.0518,
+"y": 0.0898
+},
+{
+"bolum": "İngilizce",
+"no": 25,
+"sayfa": 53,
+"x": 0.0518,
+"y": 0.5574
+},
+{
+"bolum": "İngilizce",
+"no": 26,
+"sayfa": 54,
+"x": 0.0517,
+"y": 0.0899
+},
+{
+"bolum": "İngilizce",
+"no": 27,
+"sayfa": 54,
+"x": 0.0516,
+"y": 0.6808
+}
+]
+}

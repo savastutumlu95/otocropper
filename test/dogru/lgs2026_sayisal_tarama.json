@@ -1,0 +1,287 @@
+{
+"kitap": "lgs2026_sayisal",
+"sayfa_sayisi": 33,
+"soru": 40,
+"sorular": [
+{
+"bolum": "Matematik",
+"no": 1,
+"sayfa": 3,
+"x": 0.12,
+"y": 0.2019
+},
+{
+"bolum": "Matematik",
+"no": 2,
+"sayfa": 3,
+"x": 0.1198,
+"y": 0.5024
+},
+{
+"bolum": "Matematik",
+"no": 3,
+"sayfa": 3,
+"x": 0.5207,
+"y": 0.2106
+},
+{
+"bolum": "Matematik",
+"no": 4,
+"sayfa": 3,
+"x": 0.52,
+"y": 0.5035
+},
+{
+"bolum": "Matematik",
+"no": 5,
+"sayfa": 4,
+"x": 0.1141,
+"y": 0.1164
+},
+{
+"bolum": "Matematik",
+"no": 6,
+"sayfa": 5,
+"x": 0.1154,
+"y": 0.1191
+},
+{
+"bolum": "Matematik",
+"no": 7,
+"sayfa": 6,
+"x": 0.1183,
+"y": 0.1164
+},
+{
+"bolum": "Matematik",
+"no": 8,
+"sayfa": 7,
+"x": 0.1147,
+"y": 0.1181
+},
+{
+"bolum": "Matematik",
+"no": 9,
+"sayfa": 7,
+"x": 0.1222,
+"y": 0.7126
+},
+{
+"bolum": "Matematik",
+"no": 10,
+"sayfa": 8,
+"x": 0.1215,
+"y": 0.1122
+},
+{
+"bolum": "Matematik",
+"no": 11,
+"sayfa": 9,
+"x": 0.1241,
+"y": 0.1078
+},
+{
+"bolum": "Matematik",
+"no": 12,
+"sayfa": 9,
+"x": 0.1208,
+"y": 0.4974
+},
+{
+"bolum": "Matematik",
+"no": 13,
+"sayfa": 10,
+"x": 0.1206,
+"y": 0.1112
+},
+{
+"bolum": "Matematik",
+"no": 14,
+"sayfa": 11,
+"x": 0.1166,
+"y": 0.1147
+},
+{
+"bolum": "Matematik",
+"no": 15,
+"sayfa": 12,
+"x": 0.1233,
+"y": 0.1118
+},
+{
+"bolum": "Matematik",
+"no": 16,
+"sayfa": 13,
+"x": 0.1239,
+"y": 0.1088
+},
+{
+"bolum": "Matematik",
+"no": 17,
+"sayfa": 14,
+"x": 0.1253,
+"y": 0.1089
+},
+{
+"bolum": "Matematik",
+"no": 18,
+"sayfa": 15,
+"x": 0.1186,
+"y": 0.1136
+},
+{
+"bolum": "Matematik",
+"no": 19,
+"sayfa": 16,
+"x": 0.1281,
+"y": 0.1103
+},
+{
+"bolum": "Matematik",
+"no": 20,
+"sayfa": 17,
+"x": 0.1222,
+"y": 0.1139
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 1,
+"sayfa": 18,
+"x": 0.1144,
+"y": 0.2057
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 2,
+"sayfa": 18,
+"x": 0.5149,
+"y": 0.2061
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 3,
+"sayfa": 19,
+"x": 0.1141,
+"y": 0.1178
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 4,
+"sayfa": 19,
+"x": 0.5141,
+"y": 0.1145
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 5,
+"sayfa": 20,
+"x": 0.121,
+"y": 0.115
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 6,
+"sayfa": 21,
+"x": 0.1123,
+"y": 0.1156
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 7,
+"sayfa": 21,
+"x": 0.5122,
+"y": 0.1134
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 8,
+"sayfa": 22,
+"x": 0.1193,
+"y": 0.1124
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 9,
+"sayfa": 22,
+"x": 0.5192,
+"y": 0.1139
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 10,
+"sayfa": 23,
+"x": 0.1171,
+"y": 0.1152
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 11,
+"sayfa": 24,
+"x": 0.1162,
+"y": 0.1145
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 12,
+"sayfa": 25,
+"x": 0.1265,
+"y": 0.1107
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 13,
+"sayfa": 26,
+"x": 0.1282,
+"y": 0.112
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 14,
+"sayfa": 27,
+"x": 0.117,
+"y": 0.114
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 15,
+"sayfa": 28,
+"x": 0.1184,
+"y": 0.1124
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 16,
+"sayfa": 28,
+"x": 0.5183,
+"y": 0.1103
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 17,
+"sayfa": 29,
+"x": 0.1184,
+"y": 0.1129
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 18,
+"sayfa": 29,
+"x": 0.5184,
+"y": 0.1109
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 19,
+"sayfa": 30,
+"x": 0.1252,
+"y": 0.1092
+},
+{
+"bolum": "Fen Bilimleri",
+"no": 20,
+"sayfa": 30,
+"x": 0.5246,
+"y": 0.1104
+}
+]
+}

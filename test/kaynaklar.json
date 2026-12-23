@@ -1,0 +1,128 @@
+[
+ {
+  "anahtar": "lgs2026_sayisal",
+  "yayin": "MEB, Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+  "adres": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/06/trlgs/a_2026_sayisal.pdf",
+  "bayt": 13570693,
+  "sha256": "b8759603144d61e7e2332ff2c4e5f784e3473348c376e2ba45424ef68d3ebfd3",
+  "indirildi": "2026-12-23",
+  "sayfa": 33
+ },
+ {
+  "anahtar": "lgs2026_sozel",
+  "yayin": "MEB, Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+  "adres": "https://cdn.eba.gov.tr/yardimcikaynaklar/2026/06/trlgs/a_2026_sozel.pdf",
+  "bayt": 11510187,
+  "sha256": "de7d40c690919932155eb83d1aedbb71b5fce0a7fe42b582af12a97637e2866e",
+  "indirildi": "2026-12-23",
+  "sayfa": 33
+ },
+ {
+  "anahtar": "iokbs2025_8",
+  "yayin": "MEB, Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+  "adres": "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2025_04/28174111_8_sinif_ve_hazirlik_sinifi_a_25.pdf",
+  "bayt": 3710408,
+  "sha256": "10c2b71f64679eeeebbf1d0931f8824f9e0c6319ef2ecdc87b8b0a06426e0363",
+  "indirildi": "2026-12-23",
+  "sayfa": 33
+ },
+ {
+  "anahtar": "ogm_3adim_matematik",
+  "yayin": "MEB, Ortaöğretim Genel Müdürlüğü",
+  "adres": "https://ogm-large-cdn.eba.gov.tr/ogm-materyal/3adim/tyt/matematik/matematik.pdf",
+  "bayt": 18776969,
+  "sha256": "6919a7e3ffa7c6b88a1121c48e391552480ed6914c1745fb472b96fc03328508",
+  "indirildi": "2026-12-23",
+  "sayfa": 222
+ },
+ {
+  "anahtar": "ogm_yks_kampi",
+  "yayin": "MEB, Ortaöğretim Genel Müdürlüğü",
+  "adres": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/yks/1/yks.pdf",
+  "bayt": 69944029,
+  "sha256": "24a993db7b611b47f3510a8cb00c1a05cbb9c73afe54b3032288f241e45bcc18",
+  "indirildi": "2026-12-23",
+  "sayfa": 262
+ },
+ {
+  "anahtar": "tubitak2025_ortaokul_mat",
+  "yayin": "TÜBİTAK",
+  "adres": "https://bilimolimpiyatlari.tubitak.gov.tr/files/MquHbjvo67PwGss9M9xDkbV569MzT8pCCdxgz5Rb.pdf",
+  "bayt": 1606291,
+  "sha256": "ade034f90f74565819622a70d265125d4f7656f3c04c5a43df8b1ede5185372e",
+  "indirildi": "2026-12-23",
+  "sayfa": 25
+ },
+ {
+  "anahtar": "kktc_kgs1_2026",
+  "yayin": "KKTC Millî Eğitim Bakanlığı",
+  "adres": "https://www.mebnet.net/sites/default/files/KGS12026Otrm1Sorular.pdf",
+  "bayt": 3073723,
+  "sha256": "8073ff354dc7d2c2d8c8df1c79fe996641f598a258b823e189a7d70bfb393c26",
+  "indirildi": "2026-12-23",
+  "sayfa": 20
+ },
+ {
+  "anahtar": "kktc_kgs2_2026",
+  "yayin": "KKTC Millî Eğitim Bakanlığı",
+  "adres": "https://www.mebnet.net/sites/default/files/KGS%202%202026%20Otrm%202.pdf",
+  "bayt": 7208120,
+  "sha256": "84e61268686b3e09e3313682fa4efcd2110d0b498e2b14b7a3fe39273bd9a11c",
+  "indirildi": "2026-12-23",
+  "sayfa": 18
+ },
+ {
+  "anahtar": "bartin_odm_2020",
+  "yayin": "Bartın Ölçme Değerlendirme Merkezi",
+  "adres": "https://bartinodm.meb.gov.tr/meb_iys_dosyalar/2020_06/18110220_ONLINE_1_SAY_A.pdf",
+  "bayt": 6894938,
+  "sha256": "cf66db6097c6efc6202cdf650a0f951e8a3746c7bebb838f75aa8a7100a82286",
+  "indirildi": "2026-12-23",
+  "sayfa": 20
+ },
+ {
+  "anahtar": "tekirdag_fen1",
+  "yayin": "Tekirdağ Ölçme Değerlendirme Merkezi",
+  "adres": "https://tekirdagodm.meb.gov.tr/meb_iys_dosyalar/2020_11/02204538_FenBilimleri_KTT_01.pdf",
+  "bayt": 3352629,
+  "sha256": "77a7c30b7d5052fa0cdc139dc805239b1dbda5b0c21826a5550af389f5da4329",
+  "indirildi": "2026-12-23",
+  "sayfa": 13
+ },
+ {
+  "anahtar": "tekirdag_mat2",
+  "yayin": "Tekirdağ Ölçme Değerlendirme Merkezi",
+  "adres": "https://tekirdagodm.meb.gov.tr/meb_iys_dosyalar/2020_11/04162017_Matematik_KTT_02_Uslu_Ifadeler.pdf",
+  "bayt": 2509760,
+  "sha256": "5c4f046082a5a3b5257def93ed62955ecfd6fbcf51d6e6c9af916ab883f3e9e3",
+  "indirildi": "2026-12-23",
+  "sayfa": 11
+ },
+ {
+  "anahtar": "tekirdag_tr4",
+  "yayin": "Tekirdağ Ölçme Değerlendirme Merkezi",
+  "adres": "https://tekirdagodm.meb.gov.tr/meb_iys_dosyalar/2020_11/12121749_Turkce_KTT_04_GenelTekrar.pdf",
+  "bayt": 2237065,
+  "sha256": "31436f59d7935d211474f2c349eac7e402e9f5111cb88d8ca73e70144dbcfbac",
+  "indirildi": "2026-12-23",
+  "sayfa": 9
+ },
+ {
+  "anahtar": "sanliurfa_odm_2020",
+  "yayin": "Şanlıurfa Ölçme Değerlendirme Merkezi",
+  "adres": "http://cdn.eba.gov.tr/icerik/2020/05/659887_sanliurfa_cs.pdf",
+  "bayt": 15412786,
+  "sha256": "aa01a0057e40028a514be291dd210f5eb54a0490bf21d23048cb9e93638c937c",
+  "indirildi": "2026-12-23",
+  "sayfa": 56
+ },
+ {
+  "anahtar": "ytu_yos_2019",
+  "yayin": "Yıldız Teknik Üniversitesi",
+  "adres": "https://sinav.yildiz.edu.tr/dosya/YTUYOS2019_A_Mali.pdf",
+  "bayt": 2005594,
+  "sha256": "cfda1b8c4ba3a7499aadbb672a25aba10cc71162c5b96892ff80a29f0b74cc20",
+  "indirildi": "2026-12-23",
+  "sayfa": 29
+ }
+]
