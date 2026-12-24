@@ -24,6 +24,14 @@ BOOKS = [  # row, files that belong to it
     ("Grade 8 practice questions 2020", "Şanlıurfa ODM", ["sanliurfa_odm_2020"]),
     ("YTÜYÖS 2019", "Yıldız Technical University", ["ytu_yos_2019"]),
 ]
+BOOKS_B = [  # second closed set, chosen on 24 December for the fourth version
+    ("LGS 2024, verbal part (seal)", "ODSGM", ["lgs2024_sozel"]),
+    ("Scholarship exam 2024, grades 9 to 11 (seal)", "ODSGM", ["iokbs2024_9"]),
+    ("Grade 8 practice questions 2020 (seal)", "Kayseri ODM", ["kayseri"]),
+    ("Upper-school placement 2026, session 1", "KKTC MEB", ["kktc_yer1"]),
+    ("YTÜYÖS 2017", "Yıldız Technical University", ["ytu2017"]),
+    ("Science Olympiad 2025, computing, with solutions", "TUBITAK", ["tub33"]),
+]
 TOL = 0.015
 
 
@@ -92,11 +100,11 @@ def score(run, truth):
             "saniye": run["saniye"]}, rows, false
 
 
-def report(run, truth, json_path=None, ek=""):
+def report(run, truth, json_path=None, ek="", books=None):
     """The table as text; the details go to json_path."""
     out = []
     table, detail = [], {}
-    for name, issuer, keys in BOOKS:
+    for name, issuer, keys in books or BOOKS:
         parts = []
         for key in keys:
             path = run / (key + ek) / "sonuc.json"
@@ -138,8 +146,10 @@ def main():
     p.add_argument("--dogru", type=Path, default=HERE / "dogru")
     p.add_argument("--json", type=Path)
     p.add_argument("--ek", default="", help="ending of the run folders, for example _tarama")
+    p.add_argument("--kume", default="a", choices=["a", "b"], help="first or second set")
     a = p.parse_args()
-    print(report(a.run, a.dogru, a.json, a.ek), end="")
+    truth = HERE / "dogru-b" if a.kume == "b" else a.dogru
+    print(report(a.run, truth, a.json, a.ek, BOOKS_B if a.kume == "b" else BOOKS), end="")
 
 
 if __name__ == "__main__":

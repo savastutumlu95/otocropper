@@ -1,48 +1,79 @@
-# The test: twelve booklets it had never seen, with the failures
+# The test: eighteen booklets nobody had tuned it on, with the failures
 
-**The new version brings about 93 of 100 questions out whole and with the right number, without anybody touching them. The old one brought about 80.** On two of the twelve booklets, text pages with a large seal printed behind them, the new one fails as badly as the old one.
+**On six exam booklets it met for the first time, the new version handed over about 89 of 100 questions ready to use: whole, and with the right number. The old one: 24.** On the first twelve booklets it is 97 against 80, but there the builders already knew what had gone wrong.
 
-*12 public booklets, 8 issuers, 784 pages, 2,848 questions. Old version (1.0.5) run on 23 December 2026, new version on 24 December. It is an engine being tested, not yet the app you can download.*
+*Old version: 1.0.5. New version: the fourth form of a new engine, tested on 24 December 2026. It is not yet the app you can download.*
 
-## Old and new, on the same questions
+## The six new booklets
+436 questions, 187 pages, 5 issuers. Three of them have a large seal printed behind the text and one prints the solution under every question: I chose them because that is where it had failed, or might.
+
 | | Old (1.0.5) | New |
 |---|--:|--:|
-| Found | 2,557 (89.8 %) | **2,702 (94.9 %)** |
-| Wrong number (of these without a mark) | 231 (0) | **8** (3) |
-| Standing in the right test | 1,727 | **2,693** |
-| False frames | 36 | 22 |
-| Whole cuts, by eye | 387 of 416 (93.0 %) | 475 of 513 (92.6 %) |
-| **Whole and rightly numbered, of 100 printed** | **80** | **93** |
-| The same without the two big books | 40 | 69 |
-| The same, median booklet | 62 | 90 |
-| Marked «please check» | 2,330 of 2,557 | 132 of 2,702 |
+| Found | 210 (48.2 %) | **427 (97.9 %)** |
+| Wrong number | 69 | **0** |
+| Standing in the right test | 116 | 420 |
+| False frames | 23 | 10 |
+| Whole cuts, by eye | 46 of 59 (78 %) | 99 of 118 (84 %) |
+| **Whole and rightly numbered, of 100 printed** | **24** | **89** |
 
-| Whole and rightly numbered, of 100 printed (estimate) | Old | New | | Old | New |
+| Found, and in brackets ready to use of 100 (estimate) | Questions | Old | New |
+|---|--:|--:|--:|
+| LGS 2024, verbal part (seal) | 50 | 14 (19) | 50 (100) |
+| Scholarship exam 2024, grades 9 to 11 (seal) | 105 | 23 (20) | 105 (100) |
+| Practice questions 2020, Kayseri (seal) | 96 | 66 (41) | 90 (84) |
+| Upper-school placement 2026, Northern Cyprus | 75 | 62 (8) | 75 (100) |
+| YTÜYÖS 2017 | 80 | 37 (36) | 78 (88) |
+| **Science Olympiad 2025, computing, with solutions** | 30 | 8 (0) | 29 (**20**) |
+
+95 % interval for the 89: 85 to 92. For «found»: 96.1 to 98.9 counting questions, 95.6 to 99.8 when whole booklets are drawn again.
+
+## The first twelve booklets
+2,848 questions, 784 pages, 8 issuers. The new version was tested here in two rounds: its first and third form in the night, its fourth in the morning. In between the builders were told the totals and the three kinds of failure, and could read the table; they say they opened no page of it. So the last column is a **second attempt at a known task**.
+
+| | Old (1.0.5) | New, third form | New, fourth form |
+|---|--:|--:|--:|
+| Found | 2,557 (89.8 %) | 2,702 (94.9 %) | **2,828 (99.3 %)** |
+| Wrong number (of these without a mark) | 231 (0) | 8 (3) | **4** (4) |
+| Standing in the right test | 1,727 | 2,693 | **2,827** |
+| False frames | 36 | 22 | 24 |
+| Whole cuts, by eye | 387 of 416 (93.0 %) | 475 of 513 (92.6 %) | 580 of 609 (95.2 %) |
+| **Whole and rightly numbered, of 100 printed** | **80** | **93** | **97** |
+| The same without the two big books | 40 | 69 | 92 |
+| The same, median booklet | 62 | 90 | 97 |
+| Six new booklets, for comparison | 24 | 85 | **89** |
+
+| Ready to use, of 100 (estimate) | Old | New | | Old | New |
 |---|--:|--:|---|--:|--:|
 | 3 Adım TYT Matematik | 89 | 100 | YTÜYÖS 2019 | 72 | 85 |
-| YKS Kampı TYT | 94 | 98 | LGS 2026, numerical | 20 | 82 |
-| Science Olympiad 2025 | 91 | 100 | KGS-2 2026 | 0 | 73 |
-| LGS trial 2020, Bartın | 95 | 98 | KGS-1 2026 | 51 | 92 |
-| Konu Tarama, Tekirdağ | 73 | 97 | **Scholarship exam 2025** | 7 | **8** |
-| Practice questions, Şanlıurfa | 29 | 87 | **LGS 2026, verbal** | 4 | **0** |
+| YKS Kampı TYT | 94 | 98 | LGS 2026, numerical (seal) | 20 | 92 |
+| Science Olympiad 2025, maths | 91 | 100 | **KGS-2 2026** | 0 | **78** |
+| LGS trial 2020, Bartın | 95 | 98 | KGS-1 2026 | 51 | 98 |
+| Konu Tarama, Tekirdağ | 73 | 95 | Scholarship exam 2025 (seal) | 7 | 99 |
+| Practice questions, Şanlıurfa (seal) | 29 | 96 | **LGS 2026, verbal (seal)** | 4 | **78** |
 
-**What got better:** the numbers and the tests. The new version works the numbers out for the whole book at once and, where it can read it, against the printed answer key.
+Scanned commercial exams: 79 of 80 found on the two unseen ones (old: 77), 358 of 360 on the eight studied before (old: 341); 431 of 437 cuts whole.
+Six booklets as scanned copies: 307 of 313 found (old: 201).
 
-**What did not:**
-1. **Two booklets with the seal: 16 of 140 questions found.** On the other ten it found 2,686 of 2,708 (99.2 %).
-2. **It does not tell you so.** Of the 146 questions it missed, its report named 9. Whoever cuts such a booklet has to count for himself.
-3. **The cuts themselves are no better:** 7 of 100 still lack something or show a neighbour, and only 4 of the 38 bad ones carried a mark. Mostly a picture standing to the right of the text, options lost under a formula, or a reading text left out.
-4. **It can get stuck.** In 1 of 32 runs Apple's text reader stopped working for good; the second start went through. An earlier form of the new version did it in 2 of 32.
+## What got better
+1. **The seal.** On the seven booklets that have one: 522 of 537 questions found. The old version found 178.
+2. **The numbers and the tests.** It works them out for the whole book at once: 4 wrong numbers in 3,255 found questions. The old one had 300 in 2,767.
 
-Scanned commercial exams: 79 of 80 found on the two new ones (old: 77), 358 of 360 on the eight I had studied before (old: 341); 430 of 437 cuts whole (98 %).
-Six booklets as scanned copies: 264 of 313 found (old: 201).
+## What is still wrong
+1. **What it says about itself is mostly not true.** It announced 54 missing questions; 6 were really missing. It missed 29 and named 6 of them. Its warning «this book could not be read fully» stood on four booklets: right on one, a false alarm on three (nothing, 1 of 90 and 6 of 96 questions were missing). A twenty-question test with two missing got no warning.
+2. **Printed solutions.** Where the solution stands under the question, 14 of 19 cuts show it. Such a booklet cannot be handed to a class as it comes out.
+3. **Options, pictures, reading texts.** On the first twelve booklets 5 of 100 cuts are not whole: options below the frame, a picture on the right, a gap text or reading text left out. Of the 48 bad cuts I saw in all, 5 carried a mark.
+4. **It got stuck once in 38 runs,** in the middle of cutting the longest book. A second start took up the work and finished it.
 
-**How it was judged.** Same questions, drawn before the first run. Where both versions had made the same frame, the first verdict stood for both. The other 406 frames and 100 of the shared ones were mixed under neutral names, judged, and the notes sealed before the key was opened. The judge was the same AI agent as the evening before: it agreed with itself on 244 of 245 repeated verdicts, but it had seen the old cuts once already, so it was not blind in the strict sense. **No person has judged these cuts yet.**
-The team that built the new version got no figure and no page of this test before the table was written. It handed in three times: the first form found 2,699 and got 7 numbers wrong, the second was replaced before it ran, the third is the one in the table ([test/KURALLAR.md](test/KURALLAR.md), notes 6 to 12).
+## How it was judged
+The same questions, drawn before the first run; on the new booklets 20 from each. The cuts of all versions were mixed under neutral names, judged, and the notes sealed before the key was opened. Where two versions had made the same frame, it got one verdict; 60 of those were mixed in again on the first twelve booklets and all 60 got the same verdict as before. **The judge was one AI agent. No person has judged these cuts yet.**
+
+One flaw of my own counting, found while judging: a number standing just outside a frame in the next column can be taken for the frame's own. I left the rule as it was written. Counted strictly, the fourth form would have 2,831 found and 3 wrong numbers, the third 2,703 found; on the six new booklets nothing changes for the new version ([test/KURALLAR.md](test/KURALLAR.md), notes 13 to 22).
+
+The second form was replaced before it ran; the first found 2,699.
 
 ---
 
-# The first result: the old version (1.0.5), 23 December
+# The first result: the old version (1.0.5) on the first twelve booklets, 23 December
 
 **23 December 2026 · Otocropper 1.0.5 · 784 pages · 2,848 questions · 8 issuers**
 
@@ -97,13 +128,13 @@ Six of the public booklets, printed and «scanned» by a fixed recipe (`test/tar
 The other 9 were missed in one Cypriot booklet; four of them are gaps in a text, numbered 15 to 18, not questions with a sentence of their own. In the same booklet the three questions found under a reading text came out without that text.
 
 ## What I did about it
-I did not write a rule for the seal. A new version was built that reads the whole book instead of trusting the frames. Its result stands above, **beside** this one and not in its place.
+I did not write a rule for the seal. A new version was built that reads the whole book instead of trusting the frames. Its results stand above, **beside** this one and not in its place.
 
 ## How it was done
 - **The rules were written before the first run** ([test/KURALLAR.md](test/KURALLAR.md)), with everything that was changed later and why.
 - The number of questions comes from each booklet's own printed numbering, checked against its answer key, never from the app. In two places book and key disagree; the note stands in `test/bolumler.json`.
 - «Found» means: the printed number stands in one of the app's frames and is the first one in it.
-- 60 questions per booklet (all, if fewer) were drawn with a fixed seed before anybody looked. **The eye was an AI agent (Claude), not a teacher.** Every verdict is in [goz-v105.csv](test/sonuc/goz-v105.csv), those of the comparison in [goz-kor.csv](test/sonuc/goz-kor.csv).
+- 60 questions per booklet (all, if fewer) were drawn with a fixed seed before anybody looked. **The eye was an AI agent (Claude), not a teacher.** Every verdict is in [goz-v105.csv](test/sonuc/goz-v105.csv), those of the comparisons in [goz-kor.csv](test/sonuc/goz-kor.csv), [goz-kor4a.csv](test/sonuc/goz-kor4a.csv) and, for the six new booklets, [goz-kor4b.csv](test/sonuc/goz-kor4b.csv).
 - **Not in the test**, because the model or I had seen them: the five books it was trained and first tested on (three publishers), sixteen more books used to tune the sorting, and the sixteen exams behind the exam edition.
 
 ## Do it again
@@ -116,7 +147,7 @@ Fetches the booklets from their issuers, compares fingerprints, builds the answe
 ```
 uv run tekrar.py --uygulama /Applications/Otocropper.app
 ```
-The new version's stored results are counted with `uv run tekrar.py --surum yeni3`.
+The new version’s stored results: `uv run tekrar.py --surum yeni4`; on the six new booklets: `uv run tekrar.py --surum yeni4 --kume b`. What it announced and what was true: `python3 haber.py b yeni4`.
 The booklets belong to their issuers and are not in this repository. Please do not pass them on.
 
 ## What this test does not show

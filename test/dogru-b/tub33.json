@@ -1,0 +1,217 @@
+{
+"kitap": "tub33",
+"sayfa_sayisi": 35,
+"soru": 30,
+"sorular": [
+{
+"bolum": "Bilgisayar",
+"no": 1,
+"sayfa": 2,
+"x": 0.1741,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 2,
+"sayfa": 3,
+"x": 0.1664,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 3,
+"sayfa": 4,
+"x": 0.1663,
+"y": 0.12
+},
+{
+"bolum": "Bilgisayar",
+"no": 4,
+"sayfa": 5,
+"x": 0.1665,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 5,
+"sayfa": 6,
+"x": 0.1717,
+"y": 0.1238
+},
+{
+"bolum": "Bilgisayar",
+"no": 6,
+"sayfa": 6,
+"x": 0.1667,
+"y": 0.5271
+},
+{
+"bolum": "Bilgisayar",
+"no": 7,
+"sayfa": 7,
+"x": 0.1743,
+"y": 0.1038
+},
+{
+"bolum": "Bilgisayar",
+"no": 8,
+"sayfa": 8,
+"x": 0.1742,
+"y": 0.1037
+},
+{
+"bolum": "Bilgisayar",
+"no": 9,
+"sayfa": 9,
+"x": 0.1666,
+"y": 0.1037
+},
+{
+"bolum": "Bilgisayar",
+"no": 10,
+"sayfa": 10,
+"x": 0.1796,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 11,
+"sayfa": 11,
+"x": 0.164,
+"y": 0.1254
+},
+{
+"bolum": "Bilgisayar",
+"no": 12,
+"sayfa": 13,
+"x": 0.1794,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 13,
+"sayfa": 15,
+"x": 0.1793,
+"y": 0.1636
+},
+{
+"bolum": "Bilgisayar",
+"no": 14,
+"sayfa": 17,
+"x": 0.1795,
+"y": 0.3264
+},
+{
+"bolum": "Bilgisayar",
+"no": 15,
+"sayfa": 17,
+"x": 0.1795,
+"y": 0.6296
+},
+{
+"bolum": "Bilgisayar",
+"no": 16,
+"sayfa": 18,
+"x": 0.1796,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 17,
+"sayfa": 18,
+"x": 0.1797,
+"y": 0.4127
+},
+{
+"bolum": "Bilgisayar",
+"no": 18,
+"sayfa": 19,
+"x": 0.1796,
+"y": 0.2684
+},
+{
+"bolum": "Bilgisayar",
+"no": 19,
+"sayfa": 19,
+"x": 0.1796,
+"y": 0.594
+},
+{
+"bolum": "Bilgisayar",
+"no": 20,
+"sayfa": 20,
+"x": 0.1791,
+"y": 0.1036
+},
+{
+"bolum": "Bilgisayar",
+"no": 21,
+"sayfa": 21,
+"x": 0.1787,
+"y": 0.2021
+},
+{
+"bolum": "Bilgisayar",
+"no": 22,
+"sayfa": 22,
+"x": 0.179,
+"y": 0.1036
+},
+{
+"bolum": "Bilgisayar",
+"no": 23,
+"sayfa": 24,
+"x": 0.1512,
+"y": 0.1391
+},
+{
+"bolum": "Bilgisayar",
+"no": 24,
+"sayfa": 25,
+"x": 0.1791,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 25,
+"sayfa": 27,
+"x": 0.1791,
+"y": 0.14
+},
+{
+"bolum": "Bilgisayar",
+"no": 26,
+"sayfa": 30,
+"x": 0.1767,
+"y": 0.121
+},
+{
+"bolum": "Bilgisayar",
+"no": 27,
+"sayfa": 31,
+"x": 0.1818,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 28,
+"sayfa": 32,
+"x": 0.1766,
+"y": 0.1199
+},
+{
+"bolum": "Bilgisayar",
+"no": 29,
+"sayfa": 33,
+"x": 0.1766,
+"y": 0.121
+},
+{
+"bolum": "Bilgisayar",
+"no": 30,
+"sayfa": 35,
+"x": 0.1816,
+"y": 0.12
+}
+]
+}

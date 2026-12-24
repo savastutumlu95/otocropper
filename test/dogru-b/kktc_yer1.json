@@ -1,0 +1,532 @@
+{
+"kitap": "kktc_yer1",
+"sayfa_sayisi": 16,
+"soru": 75,
+"sorular": [
+{
+"bolum": "Türkçe",
+"no": 1,
+"sayfa": 3,
+"x": 0.064,
+"y": 0.0791
+},
+{
+"bolum": "Türkçe",
+"no": 2,
+"sayfa": 3,
+"x": 0.0638,
+"y": 0.4434
+},
+{
+"bolum": "Türkçe",
+"no": 3,
+"sayfa": 3,
+"x": 0.0637,
+"y": 0.6515
+},
+{
+"bolum": "Türkçe",
+"no": 4,
+"sayfa": 3,
+"x": 0.5211,
+"y": 0.0785
+},
+{
+"bolum": "Türkçe",
+"no": 5,
+"sayfa": 3,
+"x": 0.5206,
+"y": 0.5537
+},
+{
+"bolum": "Türkçe",
+"no": 6,
+"sayfa": 3,
+"x": 0.5212,
+"y": 0.7424
+},
+{
+"bolum": "Türkçe",
+"no": 7,
+"sayfa": 4,
+"x": 0.0637,
+"y": 0.0777
+},
+{
+"bolum": "Türkçe",
+"no": 8,
+"sayfa": 4,
+"x": 0.0637,
+"y": 0.4295
+},
+{
+"bolum": "Türkçe",
+"no": 9,
+"sayfa": 4,
+"x": 0.0637,
+"y": 0.6987
+},
+{
+"bolum": "Türkçe",
+"no": 10,
+"sayfa": 4,
+"x": 0.5168,
+"y": 0.0771
+},
+{
+"bolum": "Türkçe",
+"no": 11,
+"sayfa": 4,
+"x": 0.5167,
+"y": 0.4508
+},
+{
+"bolum": "Türkçe",
+"no": 12,
+"sayfa": 4,
+"x": 0.5167,
+"y": 0.7403
+},
+{
+"bolum": "Türkçe",
+"no": 13,
+"sayfa": 5,
+"x": 0.0593,
+"y": 0.078
+},
+{
+"bolum": "Türkçe",
+"no": 14,
+"sayfa": 5,
+"x": 0.0595,
+"y": 0.313
+},
+{
+"bolum": "Türkçe",
+"no": 15,
+"sayfa": 5,
+"x": 0.0593,
+"y": 0.7458
+},
+{
+"bolum": "Türkçe",
+"no": 16,
+"sayfa": 5,
+"x": 0.5168,
+"y": 0.0778
+},
+{
+"bolum": "Türkçe",
+"no": 17,
+"sayfa": 5,
+"x": 0.5167,
+"y": 0.2991
+},
+{
+"bolum": "Türkçe",
+"no": 18,
+"sayfa": 5,
+"x": 0.5168,
+"y": 0.6837
+},
+{
+"bolum": "Türkçe",
+"no": 19,
+"sayfa": 6,
+"x": 0.0594,
+"y": 0.0801
+},
+{
+"bolum": "Türkçe",
+"no": 20,
+"sayfa": 6,
+"x": 0.0592,
+"y": 0.6929
+},
+{
+"bolum": "Türkçe",
+"no": 21,
+"sayfa": 6,
+"x": 0.5163,
+"y": 0.0777
+},
+{
+"bolum": "Türkçe",
+"no": 22,
+"sayfa": 7,
+"x": 0.0591,
+"y": 0.0801
+},
+{
+"bolum": "Türkçe",
+"no": 23,
+"sayfa": 7,
+"x": 0.059,
+"y": 0.4998
+},
+{
+"bolum": "Türkçe",
+"no": 24,
+"sayfa": 7,
+"x": 0.5165,
+"y": 0.0777
+},
+{
+"bolum": "Türkçe",
+"no": 25,
+"sayfa": 7,
+"x": 0.5163,
+"y": 0.4984
+},
+{
+"bolum": "Matematik",
+"no": 1,
+"sayfa": 8,
+"x": 0.064,
+"y": 0.0791
+},
+{
+"bolum": "Matematik",
+"no": 2,
+"sayfa": 8,
+"x": 0.0638,
+"y": 0.3111
+},
+{
+"bolum": "Matematik",
+"no": 3,
+"sayfa": 8,
+"x": 0.0637,
+"y": 0.6679
+},
+{
+"bolum": "Matematik",
+"no": 4,
+"sayfa": 8,
+"x": 0.5211,
+"y": 0.0785
+},
+{
+"bolum": "Matematik",
+"no": 5,
+"sayfa": 8,
+"x": 0.5211,
+"y": 0.3107
+},
+{
+"bolum": "Matematik",
+"no": 6,
+"sayfa": 8,
+"x": 0.5212,
+"y": 0.5359
+},
+{
+"bolum": "Matematik",
+"no": 7,
+"sayfa": 8,
+"x": 0.5211,
+"y": 0.7608
+},
+{
+"bolum": "Matematik",
+"no": 8,
+"sayfa": 9,
+"x": 0.0637,
+"y": 0.0767
+},
+{
+"bolum": "Matematik",
+"no": 9,
+"sayfa": 9,
+"x": 0.0637,
+"y": 0.4837
+},
+{
+"bolum": "Matematik",
+"no": 10,
+"sayfa": 9,
+"x": 0.0595,
+"y": 0.7089
+},
+{
+"bolum": "Matematik",
+"no": 11,
+"sayfa": 9,
+"x": 0.5167,
+"y": 0.0788
+},
+{
+"bolum": "Matematik",
+"no": 12,
+"sayfa": 9,
+"x": 0.5167,
+"y": 0.3568
+},
+{
+"bolum": "Matematik",
+"no": 13,
+"sayfa": 9,
+"x": 0.5167,
+"y": 0.5236
+},
+{
+"bolum": "Matematik",
+"no": 14,
+"sayfa": 9,
+"x": 0.5169,
+"y": 0.7546
+},
+{
+"bolum": "Matematik",
+"no": 15,
+"sayfa": 10,
+"x": 0.0589,
+"y": 0.0775
+},
+{
+"bolum": "Matematik",
+"no": 16,
+"sayfa": 10,
+"x": 0.0594,
+"y": 0.2702
+},
+{
+"bolum": "Matematik",
+"no": 17,
+"sayfa": 10,
+"x": 0.0593,
+"y": 0.5054
+},
+{
+"bolum": "Matematik",
+"no": 18,
+"sayfa": 10,
+"x": 0.0594,
+"y": 0.795
+},
+{
+"bolum": "Matematik",
+"no": 19,
+"sayfa": 10,
+"x": 0.5167,
+"y": 0.0779
+},
+{
+"bolum": "Matematik",
+"no": 20,
+"sayfa": 10,
+"x": 0.5166,
+"y": 0.3134
+},
+{
+"bolum": "Matematik",
+"no": 21,
+"sayfa": 10,
+"x": 0.5164,
+"y": 0.5583
+},
+{
+"bolum": "Matematik",
+"no": 22,
+"sayfa": 11,
+"x": 0.0591,
+"y": 0.0786
+},
+{
+"bolum": "Matematik",
+"no": 23,
+"sayfa": 11,
+"x": 0.059,
+"y": 0.5027
+},
+{
+"bolum": "Matematik",
+"no": 24,
+"sayfa": 11,
+"x": 0.5162,
+"y": 0.0786
+},
+{
+"bolum": "Matematik",
+"no": 25,
+"sayfa": 11,
+"x": 0.516,
+"y": 0.5031
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 1,
+"sayfa": 12,
+"x": 0.064,
+"y": 0.0791
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 2,
+"sayfa": 12,
+"x": 0.0638,
+"y": 0.4657
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 3,
+"sayfa": 12,
+"x": 0.0637,
+"y": 0.678
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 4,
+"sayfa": 12,
+"x": 0.5211,
+"y": 0.0778
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 5,
+"sayfa": 12,
+"x": 0.5211,
+"y": 0.6311
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 6,
+"sayfa": 13,
+"x": 0.0638,
+"y": 0.0766
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 7,
+"sayfa": 13,
+"x": 0.0637,
+"y": 0.5535
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 8,
+"sayfa": 13,
+"x": 0.0637,
+"y": 0.7983
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 9,
+"sayfa": 13,
+"x": 0.521,
+"y": 0.0788
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 10,
+"sayfa": 13,
+"x": 0.5168,
+"y": 0.5392
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 11,
+"sayfa": 13,
+"x": 0.5167,
+"y": 0.7478
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 12,
+"sayfa": 14,
+"x": 0.0593,
+"y": 0.0779
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 13,
+"sayfa": 14,
+"x": 0.0593,
+"y": 0.3012
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 14,
+"sayfa": 14,
+"x": 0.0595,
+"y": 0.6161
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 15,
+"sayfa": 14,
+"x": 0.5157,
+"y": 0.0772
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 16,
+"sayfa": 14,
+"x": 0.5158,
+"y": 0.2612
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 17,
+"sayfa": 14,
+"x": 0.5157,
+"y": 0.5881
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 18,
+"sayfa": 15,
+"x": 0.0594,
+"y": 0.0786
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 19,
+"sayfa": 15,
+"x": 0.0594,
+"y": 0.5699
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 20,
+"sayfa": 15,
+"x": 0.5166,
+"y": 0.078
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 21,
+"sayfa": 15,
+"x": 0.5164,
+"y": 0.4394
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 22,
+"sayfa": 15,
+"x": 0.5165,
+"y": 0.7195
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 23,
+"sayfa": 16,
+"x": 0.059,
+"y": 0.0775
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 24,
+"sayfa": 16,
+"x": 0.517,
+"y": 0.0785
+},
+{
+"bolum": "Fen ve Teknoloji",
+"no": 25,
+"sayfa": 16,
+"x": 0.5167,
+"y": 0.2819
+}
+]
+}

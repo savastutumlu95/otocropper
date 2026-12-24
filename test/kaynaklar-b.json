@@ -1,0 +1,50 @@
+[
+ {
+  "anahtar": "lgs2024_sozel",
+  "yayin": "MEB, Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+  "adres": "https://cdn.eba.gov.tr/yardimcikaynaklar/2024/06/lgs/2024sozel.pdf",
+  "bayt": 4479376,
+  "sha256": "cdcbc43c685e0fadec7cb59d34b79c6bb7901c82f79a6e7a845bcd219015b5c4",
+  "indirildi": "2026-12-24"
+ },
+ {
+  "anahtar": "iokbs2024_9",
+  "yayin": "MEB, Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+  "adres": "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2024_04/22174119_9_10_11_sinif_a_24.pdf",
+  "bayt": 1510821,
+  "sha256": "34870bd564e3827eda69455fa40476ddec3be9906df7a2ebb58a4ff391bca298",
+  "indirildi": "2026-12-24"
+ },
+ {
+  "anahtar": "kayseri",
+  "yayin": "Kayseri Ölçme Değerlendirme Merkezi",
+  "adres": "https://cdn.eba.gov.tr/icerik/2020/06/kayseri.pdf",
+  "bayt": 1689798,
+  "sha256": "92f8cc815e4ea4654fedb9839e18cd741e765330ba0a5814d61cda147d75c5dc",
+  "indirildi": "2026-12-24"
+ },
+ {
+  "anahtar": "kktc_yer1",
+  "yayin": "KKTC Millî Eğitim Bakanlığı",
+  "adres": "https://www.mebnet.net/sites/default/files/1.otrm_tur_mat_fen.pdf",
+  "bayt": 2164610,
+  "sha256": "33654089b9182bbb6737eff86fd11e250fb1fdefd5e0768973f79d0eda9975c9",
+  "indirildi": "2026-12-24"
+ },
+ {
+  "anahtar": "ytu2017",
+  "yayin": "Yıldız Teknik Üniversitesi",
+  "adres": "http://www.admissions.yildiz.edu.tr/images/files/YTUYOS%202017(1).pdf",
+  "bayt": 1255958,
+  "sha256": "feb27824fbc8d9130b763a8a4cb1cd0b7d34b038853d0885f919524b0d0e6754",
+  "indirildi": "2026-12-24"
+ },
+ {
+  "anahtar": "tub33",
+  "yayin": "TÜBİTAK",
+  "adres": "https://bilimolimpiyatlari.tubitak.gov.tr/files/2TywuumiVbuR8PHRMagLVRMlyKAz7euyqPfEpHEV.pdf",
+  "bayt": 979355,
+  "sha256": "d87a241a5f0d2d784be53291b25c45cc507f0657950f2375aa488244f908a598",
+  "indirildi": "2026-12-24"
+ }
+]

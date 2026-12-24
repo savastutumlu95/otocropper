@@ -1,0 +1,256 @@
+{
+"lgs2024_sozel": {
+"dosya": "lgs2024_sozel.pdf",
+"sutun": 2,
+"x": [
+[
+0.05,
+0.13
+],
+[
+0.48,
+0.58
+]
+],
+"bolumler": [
+{
+"ad": "Türkçe",
+"sayfa": [
+2,
+11
+],
+"soru": 20,
+"ilk_ust": 0.19
+},
+{
+"ad": "İnkılap",
+"sayfa": [
+12,
+15
+],
+"soru": 10,
+"ilk_ust": 0.19
+},
+{
+"ad": "Din",
+"sayfa": [
+16,
+18
+],
+"soru": 10,
+"ilk_ust": 0.19
+},
+{
+"ad": "İngilizce",
+"sayfa": [
+19,
+23
+],
+"soru": 10,
+"ilk_ust": 0.19
+}
+]
+},
+"iokbs2024_9": {
+"dosya": "iokbs2024_9.pdf",
+"sutun": 2,
+"x": [
+[
+0.05,
+0.13
+],
+[
+0.5,
+0.57
+]
+],
+"ust": 0.05,
+"bolumler": [
+{
+"ad": "Türk Dili ve Edebiyatı",
+"sayfa": [
+3,
+10
+],
+"soru": 25
+},
+{
+"ad": "Matematik",
+"sayfa": [
+11,
+16
+],
+"soru": 25
+},
+{
+"ad": "Fen Bilimleri",
+"sayfa": [
+17,
+22
+],
+"soru": 25
+},
+{
+"ad": "Sosyal Bilimler",
+"sayfa": [
+23,
+29
+],
+"soru": 25
+},
+{
+"ad": "Sosyal Bilimler (Din okumayanlar)",
+"sayfa": [
+29,
+30
+],
+"soru": 5,
+"ilk": 21
+}
+]
+},
+"kayseri": {
+"dosya": "kayseri.pdf",
+"x": [
+[
+0.04,
+0.115
+]
+],
+"bolumler": [
+{
+"ad": "Türkçe",
+"sayfa": [
+3,
+10
+],
+"soru": 18
+},
+{
+"ad": "Matematik",
+"sayfa": [
+11,
+24
+],
+"soru": 15
+},
+{
+"ad": "Fen Bilimleri",
+"sayfa": [
+25,
+32
+],
+"soru": 17
+},
+{
+"ad": "İnkılap",
+"sayfa": [
+33,
+36
+],
+"soru": 12
+},
+{
+"ad": "Din",
+"sayfa": [
+37,
+46
+],
+"soru": 19
+},
+{
+"ad": "İngilizce",
+"sayfa": [
+47,
+52
+],
+"soru": 15
+}
+]
+},
+"kktc_yer1": {
+"dosya": "kktc_yer1.pdf",
+"sutun": 2,
+"x": [
+[
+0.04,
+0.09
+],
+[
+0.49,
+0.56
+]
+],
+"bolumler": [
+{
+"ad": "Türkçe",
+"sayfa": [
+3,
+7
+],
+"soru": 25
+},
+{
+"ad": "Matematik",
+"sayfa": [
+8,
+11
+],
+"soru": 25
+},
+{
+"ad": "Fen ve Teknoloji",
+"sayfa": [
+12,
+16
+],
+"soru": 25
+}
+]
+},
+"ytu2017": {
+"dosya": "ytu2017.pdf",
+"sutun": 2,
+"x": [
+[
+0.07,
+0.13
+],
+[
+0.5,
+0.58
+]
+],
+"bolumler": [
+{
+"ad": "Matematik ve Genel Yetenek",
+"sayfa": [
+3,
+22
+],
+"soru": 80
+}
+]
+},
+"tub33": {
+"dosya": "tub33.pdf",
+"desen": "SORU",
+"x": [
+[
+0.04,
+0.3
+]
+],
+"bolumler": [
+{
+"ad": "Bilgisayar",
+"sayfa": [
+2,
+35
+],
+"soru": 30
+}
+],
+"kaydir": 0.036
+}
+}

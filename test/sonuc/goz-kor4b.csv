@@ -1,0 +1,361 @@
+version,file,section,question,page,verdict,note,blind_id
+v105,iokbs2024_9,Fen Bilimleri,15,20,good,,K0130
+v105,iokbs2024_9,Fen Bilimleri,16,20,missed,,
+v105,iokbs2024_9,Fen Bilimleri,21,21,missed,,
+v105,iokbs2024_9,Fen Bilimleri,22,21,good,,K0075
+v105,iokbs2024_9,Matematik,11,13,good,,K0139
+v105,iokbs2024_9,Matematik,14,14,good,,K0024
+v105,iokbs2024_9,Matematik,19,15,missed,,
+v105,iokbs2024_9,Sosyal Bilimler,11,25,missed,,
+v105,iokbs2024_9,Sosyal Bilimler,16,27,missed,,
+v105,iokbs2024_9,Sosyal Bilimler,19,27,missed,,
+v105,iokbs2024_9,Sosyal Bilimler,8,24,missed,,
+v105,iokbs2024_9,Sosyal Bilimler,9,25,missed,,
+v105,iokbs2024_9,Sosyal Bilimler (Din okumayanlar),21,29,good,,K0093
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,13,6,missed,,
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,14,6,missed,,
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,16,7,missed,,
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,22,8,missed,,
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,4,3,missed,,
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,6,4,missed,,
+v105,iokbs2024_9,Türk Dili ve Edebiyatı,9,5,missed,,
+v105,kayseri,Din,10,41,missed,,
+v105,kayseri,Din,3,37,good,,K0087
+v105,kayseri,Din,4,38,missed,,
+v105,kayseri,Din,9,40,good,,K0022
+v105,kayseri,Fen Bilimleri,11,30,neighbour,start of question 12 inside,K0154
+v105,kayseri,Fen Bilimleri,3,26,neighbour,most of question 4 inside,K0009
+v105,kayseri,Fen Bilimleri,6,28,neighbour,question 7 inside,K0002
+v105,kayseri,Matematik,4,14,good,,K0027
+v105,kayseri,Türkçe,10,6,missed,,
+v105,kayseri,Türkçe,13,7,good,,K0005
+v105,kayseri,Türkçe,14,8,good,,K0129
+v105,kayseri,Türkçe,16,9,good,,K0155
+v105,kayseri,Türkçe,4,4,missed,,
+v105,kayseri,Türkçe,6,5,neighbour,start of question 7 inside,K0037
+v105,kayseri,Türkçe,9,6,neighbour,question 10 inside,K0142
+v105,kayseri,İngilizce,10,50,missed,,
+v105,kayseri,İngilizce,13,51,missed,,
+v105,kayseri,İngilizce,2,47,missed,,
+v105,kayseri,İngilizce,3,47,good,,K0127
+v105,kayseri,İngilizce,5,48,good,,K0164
+v105,kktc_yer1,Fen ve Teknoloji,13,14,good,,K0109
+v105,kktc_yer1,Fen ve Teknoloji,15,14,good,,K0080
+v105,kktc_yer1,Fen ve Teknoloji,16,14,good,,K0035
+v105,kktc_yer1,Fen ve Teknoloji,21,15,good,,K0031
+v105,kktc_yer1,Fen ve Teknoloji,22,15,good,,K0159
+v105,kktc_yer1,Fen ve Teknoloji,5,12,good,,K0036
+v105,kktc_yer1,Matematik,11,9,good,,K0103
+v105,kktc_yer1,Matematik,17,10,good,,K0125
+v105,kktc_yer1,Matematik,19,10,good,,K0045
+v105,kktc_yer1,Matematik,7,8,good,,K0111
+v105,kktc_yer1,Matematik,8,9,good,,K0161
+v105,kktc_yer1,Türkçe,13,5,good,,K0041
+v105,kktc_yer1,Türkçe,14,5,good,,K0019
+v105,kktc_yer1,Türkçe,16,5,good,,K0020
+v105,kktc_yer1,Türkçe,20,6,good,,K0171
+v105,kktc_yer1,Türkçe,22,7,good,,K0105
+v105,kktc_yer1,Türkçe,3,3,good,,K0095
+v105,kktc_yer1,Türkçe,4,3,good,,K0016
+v105,kktc_yer1,Türkçe,5,3,good,,K0122
+v105,kktc_yer1,Türkçe,9,4,good,,K0121
+v105,lgs2024_sozel,Din,2,16,missed,,
+v105,lgs2024_sozel,Din,3,16,missed,,
+v105,lgs2024_sozel,Din,5,17,good,,K0134
+v105,lgs2024_sozel,Din,6,17,missed,,
+v105,lgs2024_sozel,Din,8,18,neighbour,questions 9 and 10 inside,K0140
+v105,lgs2024_sozel,Türkçe,11,6,missed,,
+v105,lgs2024_sozel,Türkçe,18,11,good,,K0068
+v105,lgs2024_sozel,Türkçe,2,2,missed,,
+v105,lgs2024_sozel,Türkçe,20,11,missed,,
+v105,lgs2024_sozel,Türkçe,3,3,neighbour,questions 4 and 5 inside,K0029
+v105,lgs2024_sozel,Türkçe,5,3,missed,,
+v105,lgs2024_sozel,Türkçe,7,4,missed,,
+v105,lgs2024_sozel,Türkçe,8,5,good,,K0101
+v105,lgs2024_sozel,İngilizce,10,23,missed,,
+v105,lgs2024_sozel,İngilizce,3,19,missed,,
+v105,lgs2024_sozel,İngilizce,4,20,missed,,
+v105,lgs2024_sozel,İngilizce,5,20,missed,,
+v105,lgs2024_sozel,İngilizce,8,21,missed,,
+v105,lgs2024_sozel,İngilizce,9,22,good,,K0061
+v105,lgs2024_sozel,İnkılap,2,12,missed,,
+v105,tub33,Bilgisayar,1,2,missed,,
+v105,tub33,Bilgisayar,11,11,missed,,
+v105,tub33,Bilgisayar,12,13,missed,,
+v105,tub33,Bilgisayar,16,18,missed,,
+v105,tub33,Bilgisayar,17,18,missed,,
+v105,tub33,Bilgisayar,18,19,missed,,
+v105,tub33,Bilgisayar,20,20,missed,,
+v105,tub33,Bilgisayar,22,22,cut,"options outside, first line cut",K0034
+v105,tub33,Bilgisayar,23,24,cut,option E cut through,K0162
+v105,tub33,Bilgisayar,24,25,cut,question sentence and options outside,K0173
+v105,tub33,Bilgisayar,25,27,cut,end of option E outside,K0124
+v105,tub33,Bilgisayar,27,31,missed,,
+v105,tub33,Bilgisayar,28,32,missed,,
+v105,tub33,Bilgisayar,29,33,good,,K0084
+v105,tub33,Bilgisayar,3,4,missed,,
+v105,tub33,Bilgisayar,30,35,missed,,
+v105,tub33,Bilgisayar,4,5,missed,,
+v105,tub33,Bilgisayar,5,6,missed,,
+v105,tub33,Bilgisayar,6,6,missed,,
+v105,tub33,Bilgisayar,9,9,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,10,5,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,13,6,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,14,6,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,16,6,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,22,8,good,,K0003
+v105,ytu2017,Matematik ve Genel Yetenek,32,10,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,36,11,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,39,12,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,4,3,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,44,13,good,,K0115
+v105,ytu2017,Matematik ve Genel Yetenek,55,16,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,6,4,good,,K0004
+v105,ytu2017,Matematik ve Genel Yetenek,61,17,cut,options cut through below,K0157
+v105,ytu2017,Matematik ve Genel Yetenek,65,18,cut,"number cut above, option E's figure cut below",K0143
+v105,ytu2017,Matematik ve Genel Yetenek,66,19,good,,K0030
+v105,ytu2017,Matematik ve Genel Yetenek,67,19,good,,K0148
+v105,ytu2017,Matematik ve Genel Yetenek,71,20,good,,K0078
+v105,ytu2017,Matematik ve Genel Yetenek,72,20,missed,,
+v105,ytu2017,Matematik ve Genel Yetenek,80,22,good,,K0001
+v105,ytu2017,Matematik ve Genel Yetenek,9,5,good,,K0168
+y3,iokbs2024_9,Fen Bilimleri,15,20,good,,K0130
+y3,iokbs2024_9,Fen Bilimleri,16,20,good,,K0092
+y3,iokbs2024_9,Fen Bilimleri,21,21,good,,K0042
+y3,iokbs2024_9,Fen Bilimleri,22,21,good,,K0075
+y3,iokbs2024_9,Matematik,11,13,good,,K0139
+y3,iokbs2024_9,Matematik,14,14,good,,K0024
+y3,iokbs2024_9,Matematik,19,15,good,,K0176
+y3,iokbs2024_9,Sosyal Bilimler,11,25,good,,K0089
+y3,iokbs2024_9,Sosyal Bilimler,16,27,good,,K0094
+y3,iokbs2024_9,Sosyal Bilimler,19,27,good,,K0114
+y3,iokbs2024_9,Sosyal Bilimler,8,24,good,,K0152
+y3,iokbs2024_9,Sosyal Bilimler,9,25,good,,K0098
+y3,iokbs2024_9,Sosyal Bilimler (Din okumayanlar),21,29,good,,K0093
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,13,6,good,,K0028
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,14,6,good,,K0070
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,16,7,good,,K0172
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,22,8,good,,K0118
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,4,3,good,,K0062
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,6,4,good,,K0144
+y3,iokbs2024_9,Türk Dili ve Edebiyatı,9,5,good,,K0102
+y3,kayseri,Din,10,41,neighbour,start of question 11 inside,K0015
+y3,kayseri,Din,3,37,good,,K0087
+y3,kayseri,Din,4,38,good,,K0067
+y3,kayseri,Din,9,40,good,,K0022
+y3,kayseri,Fen Bilimleri,11,30,good,,K0126
+y3,kayseri,Fen Bilimleri,3,26,good,,K0088
+y3,kayseri,Fen Bilimleri,6,28,good,,K0138
+y3,kayseri,Matematik,4,14,missed,,
+y3,kayseri,Türkçe,10,6,good,,K0073
+y3,kayseri,Türkçe,13,7,good,,K0005
+y3,kayseri,Türkçe,14,8,good,,K0129
+y3,kayseri,Türkçe,16,9,good,,K0155
+y3,kayseri,Türkçe,4,4,good,,K0116
+y3,kayseri,Türkçe,6,5,good,,K0059
+y3,kayseri,Türkçe,9,6,good,,K0006
+y3,kayseri,İngilizce,10,50,cut,"the information the question asks about is not with it, no copy",K0053
+y3,kayseri,İngilizce,13,51,good,,K0100
+y3,kayseri,İngilizce,2,47,good,,K0120
+y3,kayseri,İngilizce,3,47,good,,K0127
+y3,kayseri,İngilizce,5,48,good,,K0046
+y3,kktc_yer1,Fen ve Teknoloji,13,14,good,,K0109
+y3,kktc_yer1,Fen ve Teknoloji,15,14,good,,K0170
+y3,kktc_yer1,Fen ve Teknoloji,16,14,good,,K0035
+y3,kktc_yer1,Fen ve Teknoloji,21,15,good,,K0031
+y3,kktc_yer1,Fen ve Teknoloji,22,15,good,,K0159
+y3,kktc_yer1,Fen ve Teknoloji,5,12,good,,K0036
+y3,kktc_yer1,Matematik,11,9,good,,K0145
+y3,kktc_yer1,Matematik,17,10,good,,K0125
+y3,kktc_yer1,Matematik,19,10,good,,K0077
+y3,kktc_yer1,Matematik,7,8,good,,K0111
+y3,kktc_yer1,Matematik,8,9,good,,K0161
+y3,kktc_yer1,Türkçe,13,5,good,,K0041
+y3,kktc_yer1,Türkçe,14,5,good,,K0019
+y3,kktc_yer1,Türkçe,16,5,good,,K0097
+y3,kktc_yer1,Türkçe,20,6,good,,K0171
+y3,kktc_yer1,Türkçe,22,7,good,,K0105
+y3,kktc_yer1,Türkçe,3,3,good,,K0095
+y3,kktc_yer1,Türkçe,4,3,good,,K0016
+y3,kktc_yer1,Türkçe,5,3,good,,K0122
+y3,kktc_yer1,Türkçe,9,4,good,,K0121
+y3,lgs2024_sozel,Din,2,16,missed,,
+y3,lgs2024_sozel,Din,3,16,missed,,
+y3,lgs2024_sozel,Din,5,17,good,,K0134
+y3,lgs2024_sozel,Din,6,17,neighbour,question 7 inside,K0141
+y3,lgs2024_sozel,Din,8,18,neighbour,questions 9 and 10 inside,K0140
+y3,lgs2024_sozel,Türkçe,11,6,missed,,
+y3,lgs2024_sozel,Türkçe,18,11,good,,K0068
+y3,lgs2024_sozel,Türkçe,2,2,good,,K0048
+y3,lgs2024_sozel,Türkçe,20,11,good,,K0017
+y3,lgs2024_sozel,Türkçe,3,3,good,,K0156
+y3,lgs2024_sozel,Türkçe,5,3,good,,K0133
+y3,lgs2024_sozel,Türkçe,7,4,good,,K0158
+y3,lgs2024_sozel,Türkçe,8,5,good,,K0108
+y3,lgs2024_sozel,İngilizce,10,23,good,,K0091
+y3,lgs2024_sozel,İngilizce,3,19,missed,,
+y3,lgs2024_sozel,İngilizce,4,20,neighbour,questions 5 and 6 inside,K0010
+y3,lgs2024_sozel,İngilizce,5,20,missed,,
+y3,lgs2024_sozel,İngilizce,8,21,good,,K0110
+y3,lgs2024_sozel,İngilizce,9,22,good,,K0025
+y3,lgs2024_sozel,İnkılap,2,12,good,,K0032
+y3,tub33,Bilgisayar,1,2,neighbour,printed solution and answer inside,K0085
+y3,tub33,Bilgisayar,11,11,neighbour,printed solution and answer inside,K0117
+y3,tub33,Bilgisayar,12,13,neighbour,printed solution inside,K0063
+y3,tub33,Bilgisayar,16,18,neighbour,printed solution and answer inside,K0167
+y3,tub33,Bilgisayar,17,18,neighbour,printed solution and answer inside,K0112
+y3,tub33,Bilgisayar,18,19,neighbour,printed solution and answer inside,K0147
+y3,tub33,Bilgisayar,20,20,neighbour,printed solution and answer inside,K0057
+y3,tub33,Bilgisayar,22,22,good,,K0018
+y3,tub33,Bilgisayar,23,24,good,,K0065
+y3,tub33,Bilgisayar,24,25,good,,K0174
+y3,tub33,Bilgisayar,25,27,cut,end of option E outside,K0050
+y3,tub33,Bilgisayar,27,31,neighbour,printed solution and answer inside,K0106
+y3,tub33,Bilgisayar,28,32,neighbour,printed solution and answer inside,K0011
+y3,tub33,Bilgisayar,29,33,good,,K0169
+y3,tub33,Bilgisayar,3,4,neighbour,printed solution and answer inside,K0149
+y3,tub33,Bilgisayar,30,35,neighbour,printed solution and answer inside,K0079
+y3,tub33,Bilgisayar,4,5,missed,,
+y3,tub33,Bilgisayar,5,6,neighbour,printed solution and answer inside,K0056
+y3,tub33,Bilgisayar,6,6,neighbour,printed solution and answer inside,K0055
+y3,tub33,Bilgisayar,9,9,neighbour,printed solution and answer inside,K0081
+y3,ytu2017,Matematik ve Genel Yetenek,10,5,good,,K0123
+y3,ytu2017,Matematik ve Genel Yetenek,13,6,good,,K0021
+y3,ytu2017,Matematik ve Genel Yetenek,14,6,good,,K0054
+y3,ytu2017,Matematik ve Genel Yetenek,16,6,good,,K0071
+y3,ytu2017,Matematik ve Genel Yetenek,22,8,good,,K0003
+y3,ytu2017,Matematik ve Genel Yetenek,32,10,good,,K0086
+y3,ytu2017,Matematik ve Genel Yetenek,36,11,missed,,
+y3,ytu2017,Matematik ve Genel Yetenek,39,12,good,,K0107
+y3,ytu2017,Matematik ve Genel Yetenek,4,3,good,,K0013
+y3,ytu2017,Matematik ve Genel Yetenek,44,13,good,,K0115
+y3,ytu2017,Matematik ve Genel Yetenek,55,16,good,,K0090
+y3,ytu2017,Matematik ve Genel Yetenek,6,4,good,,K0004
+y3,ytu2017,Matematik ve Genel Yetenek,61,17,good,,K0014
+y3,ytu2017,Matematik ve Genel Yetenek,65,18,cut,base line of option E's figure cut,K0160
+y3,ytu2017,Matematik ve Genel Yetenek,66,19,good,,K0030
+y3,ytu2017,Matematik ve Genel Yetenek,67,19,good,,K0148
+y3,ytu2017,Matematik ve Genel Yetenek,71,20,good,,K0078
+y3,ytu2017,Matematik ve Genel Yetenek,72,20,good,,K0074
+y3,ytu2017,Matematik ve Genel Yetenek,80,22,good,,K0049
+y3,ytu2017,Matematik ve Genel Yetenek,9,5,good,,K0168
+y4,iokbs2024_9,Fen Bilimleri,15,20,good,,K0130
+y4,iokbs2024_9,Fen Bilimleri,16,20,good,,K0033
+y4,iokbs2024_9,Fen Bilimleri,21,21,good,,K0052
+y4,iokbs2024_9,Fen Bilimleri,22,21,good,,K0075
+y4,iokbs2024_9,Matematik,11,13,good,,K0139
+y4,iokbs2024_9,Matematik,14,14,good,,K0024
+y4,iokbs2024_9,Matematik,19,15,good,,K0066
+y4,iokbs2024_9,Sosyal Bilimler,11,25,good,,K0131
+y4,iokbs2024_9,Sosyal Bilimler,16,27,good,,K0064
+y4,iokbs2024_9,Sosyal Bilimler,19,27,good,,K0060
+y4,iokbs2024_9,Sosyal Bilimler,8,24,good,,K0023
+y4,iokbs2024_9,Sosyal Bilimler,9,25,good,,K0098
+y4,iokbs2024_9,Sosyal Bilimler (Din okumayanlar),21,29,good,,K0093
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,13,6,good,,K0039
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,14,6,good,,K0166
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,16,7,good,,K0136
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,22,8,good,,K0113
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,4,3,good,,K0083
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,6,4,good,,K0163
+y4,iokbs2024_9,Türk Dili ve Edebiyatı,9,5,good,,K0038
+y4,kayseri,Din,10,41,neighbour,start of question 11 inside,K0015
+y4,kayseri,Din,3,37,good,,K0087
+y4,kayseri,Din,4,38,good,,K0067
+y4,kayseri,Din,9,40,good,,K0022
+y4,kayseri,Fen Bilimleri,11,30,good,,K0126
+y4,kayseri,Fen Bilimleri,3,26,good,,K0088
+y4,kayseri,Fen Bilimleri,6,28,good,,K0138
+y4,kayseri,Matematik,4,14,missed,,
+y4,kayseri,Türkçe,10,6,good,,K0073
+y4,kayseri,Türkçe,13,7,good,,K0005
+y4,kayseri,Türkçe,14,8,good,,K0129
+y4,kayseri,Türkçe,16,9,good,,K0155
+y4,kayseri,Türkçe,4,4,good,,K0116
+y4,kayseri,Türkçe,6,5,good,,K0059
+y4,kayseri,Türkçe,9,6,good,,K0006
+y4,kayseri,İngilizce,10,50,cut,"the information the question asks about is not with it, no copy",K0053
+y4,kayseri,İngilizce,13,51,good,,K0100
+y4,kayseri,İngilizce,2,47,good,,K0120
+y4,kayseri,İngilizce,3,47,good,,K0127
+y4,kayseri,İngilizce,5,48,good,,K0046
+y4,kktc_yer1,Fen ve Teknoloji,13,14,good,,K0109
+y4,kktc_yer1,Fen ve Teknoloji,15,14,good,,K0170
+y4,kktc_yer1,Fen ve Teknoloji,16,14,good,,K0035
+y4,kktc_yer1,Fen ve Teknoloji,21,15,good,,K0031
+y4,kktc_yer1,Fen ve Teknoloji,22,15,good,,K0159
+y4,kktc_yer1,Fen ve Teknoloji,5,12,good,,K0036
+y4,kktc_yer1,Matematik,11,9,good,,K0145
+y4,kktc_yer1,Matematik,17,10,good,,K0125
+y4,kktc_yer1,Matematik,19,10,good,,K0077
+y4,kktc_yer1,Matematik,7,8,good,,K0111
+y4,kktc_yer1,Matematik,8,9,good,,K0161
+y4,kktc_yer1,Türkçe,13,5,good,,K0041
+y4,kktc_yer1,Türkçe,14,5,good,,K0019
+y4,kktc_yer1,Türkçe,16,5,good,,K0097
+y4,kktc_yer1,Türkçe,20,6,good,,K0171
+y4,kktc_yer1,Türkçe,22,7,good,,K0105
+y4,kktc_yer1,Türkçe,3,3,good,,K0095
+y4,kktc_yer1,Türkçe,4,3,good,,K0016
+y4,kktc_yer1,Türkçe,5,3,good,,K0122
+y4,kktc_yer1,Türkçe,9,4,good,,K0121
+y4,lgs2024_sozel,Din,2,16,good,,K0012
+y4,lgs2024_sozel,Din,3,16,good,,K0132
+y4,lgs2024_sozel,Din,5,17,good,,K0134
+y4,lgs2024_sozel,Din,6,17,good,,K0153
+y4,lgs2024_sozel,Din,8,18,good,,K0051
+y4,lgs2024_sozel,Türkçe,11,6,good,,K0135
+y4,lgs2024_sozel,Türkçe,18,11,good,,K0068
+y4,lgs2024_sozel,Türkçe,2,2,good,,K0151
+y4,lgs2024_sozel,Türkçe,20,11,good,,K0104
+y4,lgs2024_sozel,Türkçe,3,3,good,,K0146
+y4,lgs2024_sozel,Türkçe,5,3,good,,K0165
+y4,lgs2024_sozel,Türkçe,7,4,good,,K0175
+y4,lgs2024_sozel,Türkçe,8,5,good,,K0108
+y4,lgs2024_sozel,İngilizce,10,23,good,,K0072
+y4,lgs2024_sozel,İngilizce,3,19,good,,K0040
+y4,lgs2024_sozel,İngilizce,4,20,good,,K0076
+y4,lgs2024_sozel,İngilizce,5,20,good,,K0007
+y4,lgs2024_sozel,İngilizce,8,21,good,,K0043
+y4,lgs2024_sozel,İngilizce,9,22,good,,K0025
+y4,lgs2024_sozel,İnkılap,2,12,good,,K0008
+y4,tub33,Bilgisayar,1,2,neighbour,printed solution and answer inside,K0085
+y4,tub33,Bilgisayar,11,11,neighbour,printed solution and answer inside,K0117
+y4,tub33,Bilgisayar,12,13,neighbour,printed solution inside,K0063
+y4,tub33,Bilgisayar,16,18,neighbour,printed solution and answer inside,K0167
+y4,tub33,Bilgisayar,17,18,neighbour,printed solution and answer inside,K0112
+y4,tub33,Bilgisayar,18,19,neighbour,printed solution and answer inside,K0147
+y4,tub33,Bilgisayar,20,20,neighbour,printed solution and answer inside,K0057
+y4,tub33,Bilgisayar,22,22,good,,K0018
+y4,tub33,Bilgisayar,23,24,good,,K0065
+y4,tub33,Bilgisayar,24,25,good,,K0174
+y4,tub33,Bilgisayar,25,27,cut,end of option E outside,K0050
+y4,tub33,Bilgisayar,27,31,neighbour,printed solution and answer inside,K0106
+y4,tub33,Bilgisayar,28,32,neighbour,printed solution and answer inside,K0011
+y4,tub33,Bilgisayar,29,33,good,,K0169
+y4,tub33,Bilgisayar,3,4,cut,options D and E outside,K0047
+y4,tub33,Bilgisayar,30,35,neighbour,printed solution and answer inside,K0079
+y4,tub33,Bilgisayar,4,5,missed,,
+y4,tub33,Bilgisayar,5,6,neighbour,printed solution and answer inside,K0056
+y4,tub33,Bilgisayar,6,6,neighbour,printed solution and answer inside,K0055
+y4,tub33,Bilgisayar,9,9,neighbour,printed solution and answer inside,K0081
+y4,ytu2017,Matematik ve Genel Yetenek,10,5,good,,K0150
+y4,ytu2017,Matematik ve Genel Yetenek,13,6,good,,K0119
+y4,ytu2017,Matematik ve Genel Yetenek,14,6,good,,K0058
+y4,ytu2017,Matematik ve Genel Yetenek,16,6,good,,K0082
+y4,ytu2017,Matematik ve Genel Yetenek,22,8,good,,K0003
+y4,ytu2017,Matematik ve Genel Yetenek,32,10,good,,K0069
+y4,ytu2017,Matematik ve Genel Yetenek,36,11,cut,option C cut on the right,K0044
+y4,ytu2017,Matematik ve Genel Yetenek,39,12,good,,K0128
+y4,ytu2017,Matematik ve Genel Yetenek,4,3,good,,K0096
+y4,ytu2017,Matematik ve Genel Yetenek,44,13,good,,K0115
+y4,ytu2017,Matematik ve Genel Yetenek,55,16,good,,K0137
+y4,ytu2017,Matematik ve Genel Yetenek,6,4,good,,K0004
+y4,ytu2017,Matematik ve Genel Yetenek,61,17,good,,K0014
+y4,ytu2017,Matematik ve Genel Yetenek,65,18,cut,base line of option E's figure cut,K0160
+y4,ytu2017,Matematik ve Genel Yetenek,66,19,good,,K0030
+y4,ytu2017,Matematik ve Genel Yetenek,67,19,good,,K0148
+y4,ytu2017,Matematik ve Genel Yetenek,71,20,good,,K0078
+y4,ytu2017,Matematik ve Genel Yetenek,72,20,good,,K0099
+y4,ytu2017,Matematik ve Genel Yetenek,80,22,good,,K0026
+y4,ytu2017,Matematik ve Genel Yetenek,9,5,good,,K0168

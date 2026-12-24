@@ -100,3 +100,34 @@ team is building. Three things follow:
 12. **After the key was open, two checks that changed no verdict.** The ten shared frames with a bad verdict were looked at again in both versions:
     bad in both. The new version's 38 bad cuts were looked at as the finished pictures a teacher gets, with their shared-text copies: the same.
     Hangs, counted over 32 runs each: «New 1» 2 (second start fine), «New 3» 1 (second start fine), 1.0.5 none.
+
+---
+## Third round, written on 24 December, 06:11, before «New 4» had been started on anything
+13. **What the team of «New 4» (commit 461440c) knew:** the totals of the first two rounds, three kinds of failure described in words, and the
+    published table with names and figures per booklet. It says that it opened no page, no raw result and no picture. It practised the seal on
+    seals of its own drawing. So on the first set «New 4» is a **second attempt at a known task**, not a first look, and is called that.
+14. **Therefore a second closed set (B):** six public booklets that nobody of the team has been told about, chosen before the run, at least two
+    of them with a large seal behind the text, counted by the same program and the same rules. What «New 4» does there is the honest figure for
+    a book it meets for the first time. «New 3» and 1.0.5 run on set B as well, so that all three can be compared there.
+15. **Announcements are counted now, for all versions:** a missed question counts as announced when the report names its number or its page.
+    A warning for the whole booklet («uyari») is counted per booklet: right when at least one tenth of the questions are missing, a false
+    alarm when fewer are missing, a silent failure when at least one tenth are missing and no warning stands.
+16. **The eye:** on set A the same drawn questions; frames shared with «New 3» (0.8 %) keep their verdict, the others are judged under neutral
+    names, 60 of the shared ones mixed in. On set B 20 questions per booklet, same seed, all three versions mixed. Same judge as before, with
+    the same limit: one AI agent, no person.
+17. The first two results stay where they are. «New 4» gets its own column.
+18. **Two rules for set B, written 06:15, before any run on it.** In the computing olympiad the number stands in its own box above the
+    question («SORU 5»). There the mark is set on the first line of the question under that box, so that a frame may begin below the box. The
+    printed solution and «CEVAP: D» follow each question: a cut that shows them is counted as «neighbour», because the answer is in the picture.
+19. **08:19, set A judged.** 238 frames of «New 4» under neutral names, 60 of them shared with «New 3»; 808 more shared frames kept their
+    verdict. Notes sealed before the key was opened. All 60 repeated verdicts were the same as before.
+20. **08:19, a flaw in the counting, found while judging and left as it is.** The tolerance of 1.5 % can let the number of the next column into a
+    frame; if it is printed a hair higher, the frame is given to that question. The rule was fixed before the runs, so the tables keep it. With
+    the frame's own number first («New 4» on set A): 2,831 found instead of 2,828, 3 wrong numbers instead of 4. «New 3»: 2,703 instead of
+    2,702. «New 1» and 1.0.5: the same total. Set B: no change for «New 3» and «New 4», the same total for 1.0.5. Two such cuts were judged by
+    what they show (a whole question); in the count they stand as «wrong number».
+21. **08:21, set B judged.** 176 frames of the three versions mixed, notes sealed before the key was opened. By rule 18 fourteen of the nineteen
+    drawn cuts of the computing olympiad are «neighbour» for «New 4», because the printed solution is in the picture. Without that booklet
+    «ready to use» would be 94 of 100 instead of 89 (1.0.5: 26 instead of 24). The 89 is the figure we quote.
+22. **Hangs of «New 4»:** 1 in 38 runs, while cutting a book of 262 pages, a step its new time limit does not cover; the second start finished it.
+    In another run the time limit restarted the text reader by itself, as meant.
