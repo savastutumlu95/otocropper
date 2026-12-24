@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If this test helped your work, please name it like this."
+title: "Otocropper: the public test on eighteen Turkish exam booklets, failures included"
+type: dataset
+authors:
+  - family-names: Tutumlu
+    given-names: Savaş
+    website: https://savastutumlu.com
+url: https://okulyazilimevi.com/otocropper/
+repository-code: https://github.com/savastutumlu95/otocropper
+version: "2026-12-24"
+date-released: 2026-12-24
+license: MIT
+keywords: [question bank, document layout, object detection, benchmark, education, Turkish]
