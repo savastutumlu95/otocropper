@@ -79,3 +79,24 @@ team is building. Three things follow:
 5. Two of the team's helpers knew something about the set: the team that builds the new version saw the folder names of 14 booklets once, and
    one of its helpers wrote an answer file for a sister booklet of the Şanlıurfa one (same series, other province) before we stopped it. Its
    engine never ran on it.
+6. **24 December, 03:00, the new version came in two forms.** «New 1» (commit 5aec616) had been running for a minute when its team found, on a
+   booklet of its own, that it stops with an error where it finds no test at all, and handed in «New 2» (9b90c1a). No figure of this set had
+   been given to that team. Both run on the whole set and both stand in the table; a stop with an error counts as nothing found.
+7. Both programs turn a crooked page upright before they cut. Their frames are given back in the page as printed before counting. For the old
+   version this changed no figure.
+8. **03:22, a hang, before any figure of the new version was known.** «New 1» stopped working on one private booklet: Apple's own text reader
+   (Vision) waited for itself for 13 minutes. Rule from here on: a run that uses no processor time for five minutes is stopped and started
+   once more, as a teacher would do. The second start counts, and every hang is reported beside the table.
+9. **03:18, «New 3» instead of «New 2».** Before «New 2» had begun, its team replaced it (commit 1397d7f), still without having seen a figure
+   of this set. The changes came from its own practice booklets. «New 1» stays as the first try, «New 3» is the version it stands behind.
+   Nothing is changed any more until the table is written.
+10. **24 December, 05:10, before the blind judging.** 689 of the drawn questions have the same frame in the old and in the new version (less than
+   0.8 % of the page apart on every edge). They keep the verdict of the first judging, for both. Judged blind are the frames that differ
+   and, unmarked among them, 100 of the shared ones to see how steady the eye is.
+11. **24 December, 05:14, how blind it was.** The judge was the same AI agent, in the same sitting, that had judged the old version's cuts the evening
+    before. It repeated 244 of 245 verdicts (the one difference: «cut» or «neighbour» for the same bad frame). That shows a steady hand and
+    not a second opinion: it remembered some frames, and in a few cases could tell from the question which version a frame came from.
+    Notes sealed at 05:13:53, key opened after that.
+12. **After the key was open, two checks that changed no verdict.** The ten shared frames with a bad verdict were looked at again in both versions:
+    bad in both. The new version's 38 bad cuts were looked at as the finished pictures a teacher gets, with their shared-text copies: the same.
+    Hangs, counted over 32 runs each: «New 1» 2 (second start fine), «New 3» 1 (second start fine), 1.0.5 none.

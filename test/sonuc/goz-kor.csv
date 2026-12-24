@@ -1,0 +1,1245 @@
+version,file,section,question,page,verdict,note,blind_id
+v105,bartin_odm_2020,Fen Bilimleri,1,11,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,10,15,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,11,16,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,12,16,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,13,17,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,14,17,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,15,18,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,16,18,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,17,19,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,18,19,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,19,20,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,2,11,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,20,20,good,,K0333
+v105,bartin_odm_2020,Fen Bilimleri,3,12,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,4,12,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,5,13,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,6,13,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,7,14,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,8,14,good,,shared
+v105,bartin_odm_2020,Fen Bilimleri,9,15,good,,shared
+v105,bartin_odm_2020,Matematik,1,1,good,,shared
+v105,bartin_odm_2020,Matematik,10,5,good,,shared
+v105,bartin_odm_2020,Matematik,11,6,cut,lower edge runs through the measure of option D,K0083
+v105,bartin_odm_2020,Matematik,12,6,good,,shared
+v105,bartin_odm_2020,Matematik,13,7,good,,shared
+v105,bartin_odm_2020,Matematik,14,7,good,,shared
+v105,bartin_odm_2020,Matematik,15,8,good,,shared
+v105,bartin_odm_2020,Matematik,16,8,good,,shared
+v105,bartin_odm_2020,Matematik,17,9,good,,shared
+v105,bartin_odm_2020,Matematik,18,9,good,,shared
+v105,bartin_odm_2020,Matematik,19,10,good,,shared
+v105,bartin_odm_2020,Matematik,2,1,good,,shared
+v105,bartin_odm_2020,Matematik,20,10,good,,K0375
+v105,bartin_odm_2020,Matematik,3,2,cut,all four options missing,shared
+v105,bartin_odm_2020,Matematik,4,2,good,,shared
+v105,bartin_odm_2020,Matematik,5,3,good,,shared
+v105,bartin_odm_2020,Matematik,6,3,good,,K0304
+v105,bartin_odm_2020,Matematik,7,4,good,,shared
+v105,bartin_odm_2020,Matematik,8,4,good,,shared
+v105,bartin_odm_2020,Matematik,9,5,good,,shared
+v105,iokbs2025_8,Fen Bilimleri,1,15,missed,,
+v105,iokbs2025_8,Fen Bilimleri,12,19,missed,,
+v105,iokbs2025_8,Fen Bilimleri,14,20,missed,,
+v105,iokbs2025_8,Fen Bilimleri,15,21,missed,,
+v105,iokbs2025_8,Fen Bilimleri,17,22,missed,,
+v105,iokbs2025_8,Fen Bilimleri,2,15,missed,,
+v105,iokbs2025_8,Fen Bilimleri,20,23,missed,,
+v105,iokbs2025_8,Fen Bilimleri,4,16,missed,,
+v105,iokbs2025_8,Fen Bilimleri,6,17,missed,,
+v105,iokbs2025_8,Fen Bilimleri,7,18,missed,,
+v105,iokbs2025_8,Fen Bilimleri,8,18,missed,,
+v105,iokbs2025_8,Matematik,10,11,missed,,
+v105,iokbs2025_8,Matematik,12,12,missed,,
+v105,iokbs2025_8,Matematik,13,12,missed,,
+v105,iokbs2025_8,Matematik,16,13,missed,,
+v105,iokbs2025_8,Matematik,17,13,missed,,
+v105,iokbs2025_8,Matematik,18,13,missed,,
+v105,iokbs2025_8,Matematik,19,14,neighbour,question 20 inside,K0390
+v105,iokbs2025_8,Matematik,2,9,missed,,
+v105,iokbs2025_8,Matematik,3,9,missed,,
+v105,iokbs2025_8,Matematik,7,10,missed,,
+v105,iokbs2025_8,Matematik,8,10,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,10,26,good,,shared
+v105,iokbs2025_8,Sosyal Bilimler,11,26,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,12,26,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,13,27,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,15,27,good,,K0066
+v105,iokbs2025_8,Sosyal Bilimler,16,27,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,17,27,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,18,27,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,20,28,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,3,24,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,5,25,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,6,25,good,,shared
+v105,iokbs2025_8,Sosyal Bilimler,7,25,missed,,
+v105,iokbs2025_8,Sosyal Bilimler,9,26,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),11,28,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),14,29,good,,K0149
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),15,29,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),16,29,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),17,30,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),18,30,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),19,30,missed,,
+v105,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),20,30,missed,,
+v105,iokbs2025_8,Türkçe,1,3,missed,,
+v105,iokbs2025_8,Türkçe,10,5,missed,,
+v105,iokbs2025_8,Türkçe,12,5,missed,,
+v105,iokbs2025_8,Türkçe,13,6,missed,,
+v105,iokbs2025_8,Türkçe,14,6,good,,K0014
+v105,iokbs2025_8,Türkçe,16,6,missed,,
+v105,iokbs2025_8,Türkçe,17,7,missed,,
+v105,iokbs2025_8,Türkçe,19,7,missed,,
+v105,iokbs2025_8,Türkçe,2,3,missed,,
+v105,iokbs2025_8,Türkçe,20,8,missed,,
+v105,iokbs2025_8,Türkçe,4,3,missed,,
+v105,iokbs2025_8,Türkçe,5,4,missed,,
+v105,iokbs2025_8,Türkçe,6,4,missed,,
+v105,iokbs2025_8,Türkçe,7,4,missed,,
+v105,iokbs2025_8,Türkçe,8,4,missed,,
+v105,iokbs2025_8,Türkçe,9,5,missed,,
+v105,kktc_kgs1_2026,Fen ve Teknoloji,1,13,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,10,16,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,11,16,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,12,17,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,13,17,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,14,17,cut,dynamometers on the right missing,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,2,13,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,3,14,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,4,14,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,5,14,good,,K0291
+v105,kktc_kgs1_2026,Fen ve Teknoloji,6,15,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,7,15,good,,shared
+v105,kktc_kgs1_2026,Fen ve Teknoloji,8,15,good,,K0482
+v105,kktc_kgs1_2026,Fen ve Teknoloji,9,16,cut,table on the right missing,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,1,18,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,10,20,good,,K0445
+v105,kktc_kgs1_2026,Sosyal Bilgiler,2,18,good,,K0487
+v105,kktc_kgs1_2026,Sosyal Bilgiler,3,18,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,4,18,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,5,19,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,6,19,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,7,19,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,8,19,good,,shared
+v105,kktc_kgs1_2026,Sosyal Bilgiler,9,20,good,,shared
+v105,kktc_kgs1_2026,Türkçe,1,3,good,table stands in the with-passage copy,shared
+v105,kktc_kgs1_2026,Türkçe,10,7,good,,shared
+v105,kktc_kgs1_2026,Türkçe,11,7,good,,shared
+v105,kktc_kgs1_2026,Türkçe,12,7,good,,shared
+v105,kktc_kgs1_2026,Türkçe,13,8,good,,shared
+v105,kktc_kgs1_2026,Türkçe,14,8,good,,K0008
+v105,kktc_kgs1_2026,Türkçe,15,9,cut,picture on the right cut through,K0334
+v105,kktc_kgs1_2026,Türkçe,16,9,good,,K0045
+v105,kktc_kgs1_2026,Türkçe,17,9,good,,K0025
+v105,kktc_kgs1_2026,Türkçe,18,10,good,,shared
+v105,kktc_kgs1_2026,Türkçe,19,10,good,,shared
+v105,kktc_kgs1_2026,Türkçe,2,3,good,,shared
+v105,kktc_kgs1_2026,Türkçe,20,10,good,,shared
+v105,kktc_kgs1_2026,Türkçe,21,11,good,,shared
+v105,kktc_kgs1_2026,Türkçe,22,11,good,,shared
+v105,kktc_kgs1_2026,Türkçe,23,11,good,,shared
+v105,kktc_kgs1_2026,Türkçe,24,11,good,,shared
+v105,kktc_kgs1_2026,Türkçe,25,12,good,,K0357
+v105,kktc_kgs1_2026,Türkçe,26,12,good,,K0009
+v105,kktc_kgs1_2026,Türkçe,27,12,good,,shared
+v105,kktc_kgs1_2026,Türkçe,3,4,good,,shared
+v105,kktc_kgs1_2026,Türkçe,4,4,good,,K0051
+v105,kktc_kgs1_2026,Türkçe,5,4,good,,K0095
+v105,kktc_kgs1_2026,Türkçe,6,5,good,,shared
+v105,kktc_kgs1_2026,Türkçe,7,5,good,,K0140
+v105,kktc_kgs1_2026,Türkçe,8,6,good,,shared
+v105,kktc_kgs1_2026,Türkçe,9,6,good,,shared
+v105,kktc_kgs2_2026,Matematik,1,10,good,,shared
+v105,kktc_kgs2_2026,Matematik,10,13,good,,K0317
+v105,kktc_kgs2_2026,Matematik,11,13,good,,shared
+v105,kktc_kgs2_2026,Matematik,12,13,missed,,
+v105,kktc_kgs2_2026,Matematik,13,14,cut,second sack missing,K0115
+v105,kktc_kgs2_2026,Matematik,14,14,good,,shared
+v105,kktc_kgs2_2026,Matematik,15,14,good,,shared
+v105,kktc_kgs2_2026,Matematik,16,15,good,,shared
+v105,kktc_kgs2_2026,Matematik,17,15,good,,K0408
+v105,kktc_kgs2_2026,Matematik,18,15,good,,shared
+v105,kktc_kgs2_2026,Matematik,19,16,good,,shared
+v105,kktc_kgs2_2026,Matematik,2,10,good,,shared
+v105,kktc_kgs2_2026,Matematik,20,16,good,,K0488
+v105,kktc_kgs2_2026,Matematik,21,16,good,,shared
+v105,kktc_kgs2_2026,Matematik,22,16,good,,shared
+v105,kktc_kgs2_2026,Matematik,23,17,good,,K0330
+v105,kktc_kgs2_2026,Matematik,24,17,good,,K0394
+v105,kktc_kgs2_2026,Matematik,25,18,good,,shared
+v105,kktc_kgs2_2026,Matematik,26,18,missed,,
+v105,kktc_kgs2_2026,Matematik,27,18,cut,fuel gauge on the right missing,K0093
+v105,kktc_kgs2_2026,Matematik,3,10,good,,shared
+v105,kktc_kgs2_2026,Matematik,4,11,good,,shared
+v105,kktc_kgs2_2026,Matematik,5,11,missed,,
+v105,kktc_kgs2_2026,Matematik,6,11,good,,K0434
+v105,kktc_kgs2_2026,Matematik,7,12,good,,shared
+v105,kktc_kgs2_2026,Matematik,8,12,cut,"left edge cuts the number, 8 reads like 3",K0398
+v105,kktc_kgs2_2026,Matematik,9,12,good,,K0049
+v105,kktc_kgs2_2026,İngilizce,1,3,good,,shared
+v105,kktc_kgs2_2026,İngilizce,10,5,missed,,
+v105,kktc_kgs2_2026,İngilizce,11,5,good,,shared
+v105,kktc_kgs2_2026,İngilizce,12,5,good,,K0176
+v105,kktc_kgs2_2026,İngilizce,13,6,good,,K0122
+v105,kktc_kgs2_2026,İngilizce,14,6,good,,K0259
+v105,kktc_kgs2_2026,İngilizce,15,7,missed,,
+v105,kktc_kgs2_2026,İngilizce,16,7,missed,,
+v105,kktc_kgs2_2026,İngilizce,17,7,missed,,
+v105,kktc_kgs2_2026,İngilizce,18,7,missed,,
+v105,kktc_kgs2_2026,İngilizce,19,8,cut,"reading passage missing, the copy holds only its picture",shared
+v105,kktc_kgs2_2026,İngilizce,2,3,good,,shared
+v105,kktc_kgs2_2026,İngilizce,20,9,missed,,
+v105,kktc_kgs2_2026,İngilizce,21,9,cut,"reading passage missing, no copy with it",shared
+v105,kktc_kgs2_2026,İngilizce,22,9,cut,"reading passage missing, no copy with it",shared
+v105,kktc_kgs2_2026,İngilizce,3,3,good,,shared
+v105,kktc_kgs2_2026,İngilizce,4,3,good,,K0006
+v105,kktc_kgs2_2026,İngilizce,5,4,good,,K0426
+v105,kktc_kgs2_2026,İngilizce,6,4,good,,shared
+v105,kktc_kgs2_2026,İngilizce,7,4,good,,shared
+v105,kktc_kgs2_2026,İngilizce,8,4,good,,shared
+v105,kktc_kgs2_2026,İngilizce,9,5,good,,shared
+v105,lgs2026_sayisal,Fen Bilimleri,1,18,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,10,23,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,11,24,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,12,25,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,13,26,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,14,27,good,,shared
+v105,lgs2026_sayisal,Fen Bilimleri,15,28,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,16,28,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,17,29,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,18,29,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,19,30,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,2,18,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,20,30,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,3,19,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,4,19,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,5,20,good,,K0185
+v105,lgs2026_sayisal,Fen Bilimleri,6,21,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,7,21,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,8,22,missed,,
+v105,lgs2026_sayisal,Fen Bilimleri,9,22,missed,,
+v105,lgs2026_sayisal,Matematik,1,3,missed,,
+v105,lgs2026_sayisal,Matematik,10,8,missed,,
+v105,lgs2026_sayisal,Matematik,11,9,good,,shared
+v105,lgs2026_sayisal,Matematik,12,9,good,,shared
+v105,lgs2026_sayisal,Matematik,13,10,missed,,
+v105,lgs2026_sayisal,Matematik,14,11,missed,,
+v105,lgs2026_sayisal,Matematik,15,12,good,,K0486
+v105,lgs2026_sayisal,Matematik,16,13,missed,,
+v105,lgs2026_sayisal,Matematik,17,14,missed,,
+v105,lgs2026_sayisal,Matematik,18,15,missed,,
+v105,lgs2026_sayisal,Matematik,19,16,missed,,
+v105,lgs2026_sayisal,Matematik,2,3,missed,,
+v105,lgs2026_sayisal,Matematik,20,17,missed,,
+v105,lgs2026_sayisal,Matematik,3,3,missed,,
+v105,lgs2026_sayisal,Matematik,4,3,missed,,
+v105,lgs2026_sayisal,Matematik,5,4,good,,K0165
+v105,lgs2026_sayisal,Matematik,6,5,good,,K0146
+v105,lgs2026_sayisal,Matematik,7,6,good,,K0446
+v105,lgs2026_sayisal,Matematik,8,7,neighbour,question 9 inside,K0463
+v105,lgs2026_sayisal,Matematik,9,7,missed,,
+v105,lgs2026_sozel,Din,1,20,missed,,
+v105,lgs2026_sozel,Din,10,24,missed,,
+v105,lgs2026_sozel,Din,2,20,missed,,
+v105,lgs2026_sozel,Din,3,21,missed,,
+v105,lgs2026_sozel,Din,4,21,good,,shared
+v105,lgs2026_sozel,Din,5,22,missed,,
+v105,lgs2026_sozel,Din,6,22,missed,,
+v105,lgs2026_sozel,Din,7,23,missed,,
+v105,lgs2026_sozel,Din,8,23,good,,K0443
+v105,lgs2026_sozel,Din,9,24,missed,,
+v105,lgs2026_sozel,Türkçe,1,3,missed,,
+v105,lgs2026_sozel,Türkçe,10,8,missed,,
+v105,lgs2026_sozel,Türkçe,11,8,missed,,
+v105,lgs2026_sozel,Türkçe,12,9,missed,,
+v105,lgs2026_sozel,Türkçe,13,9,missed,,
+v105,lgs2026_sozel,Türkçe,14,10,missed,,
+v105,lgs2026_sozel,Türkçe,15,11,missed,,
+v105,lgs2026_sozel,Türkçe,16,12,missed,,
+v105,lgs2026_sozel,Türkçe,17,13,missed,,
+v105,lgs2026_sozel,Türkçe,18,13,missed,,
+v105,lgs2026_sozel,Türkçe,19,14,missed,,
+v105,lgs2026_sozel,Türkçe,2,3,missed,,
+v105,lgs2026_sozel,Türkçe,20,14,missed,,
+v105,lgs2026_sozel,Türkçe,3,4,missed,,
+v105,lgs2026_sozel,Türkçe,4,4,missed,,
+v105,lgs2026_sozel,Türkçe,5,5,missed,,
+v105,lgs2026_sozel,Türkçe,6,5,missed,,
+v105,lgs2026_sozel,Türkçe,7,6,missed,,
+v105,lgs2026_sozel,Türkçe,8,7,missed,,
+v105,lgs2026_sozel,Türkçe,9,7,missed,,
+v105,lgs2026_sozel,İngilizce,1,25,missed,,
+v105,lgs2026_sozel,İngilizce,10,30,missed,,
+v105,lgs2026_sozel,İngilizce,2,26,missed,,
+v105,lgs2026_sozel,İngilizce,3,26,missed,,
+v105,lgs2026_sozel,İngilizce,4,27,neighbour,question 5 inside,shared
+v105,lgs2026_sozel,İngilizce,5,27,missed,,
+v105,lgs2026_sozel,İngilizce,6,28,missed,,
+v105,lgs2026_sozel,İngilizce,7,28,missed,,
+v105,lgs2026_sozel,İngilizce,8,29,neighbour,question 9 inside,shared
+v105,lgs2026_sozel,İngilizce,9,29,missed,,
+v105,lgs2026_sozel,İnkılap,1,15,missed,,
+v105,lgs2026_sozel,İnkılap,10,19,missed,,
+v105,lgs2026_sozel,İnkılap,2,15,missed,,
+v105,lgs2026_sozel,İnkılap,3,16,missed,,
+v105,lgs2026_sozel,İnkılap,4,16,missed,,
+v105,lgs2026_sozel,İnkılap,5,17,neighbour,question 6 inside,K0363
+v105,lgs2026_sozel,İnkılap,6,17,missed,,
+v105,lgs2026_sozel,İnkılap,7,18,missed,,
+v105,lgs2026_sozel,İnkılap,8,18,missed,,
+v105,lgs2026_sozel,İnkılap,9,19,missed,,
+v105,ogm_3adim_matematik,1. Mantık · 1. Adım,6,14,good,,shared
+v105,ogm_3adim_matematik,10. Üslü ve Köklü İfadeler - 1 · 2. Adım,11,70,good,,shared
+v105,ogm_3adim_matematik,10. Üslü ve Köklü İfadeler - 1 · 2. Adım,7,69,good,,shared
+v105,ogm_3adim_matematik,10. Üslü ve Köklü İfadeler - 1 · 3. Adım,4,71,good,,K0062
+v105,ogm_3adim_matematik,11. Üslü ve Köklü İfadeler - 2 · 1. Adım,6,73,good,,shared
+v105,ogm_3adim_matematik,"13. Sayı, Kesir, Yaş, İşçi Problemleri -1 · 1. Adım",2,85,good,,shared
+v105,ogm_3adim_matematik,"14. Sayı, Kesir, Yaş, İşçi Problemleri -1 · 2. Adım",7,94,good,,shared
+v105,ogm_3adim_matematik,"15. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 1 · 2. Adım",1,99,good,,shared
+v105,ogm_3adim_matematik,"15. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 1 · 2. Adım",2,99,good,,shared
+v105,ogm_3adim_matematik,"15. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 1 · 2. Adım",8,100,good,,K0431
+v105,ogm_3adim_matematik,"16. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 2 · 3. Adım",1,107,good,,shared
+v105,ogm_3adim_matematik,17. Veri - 1 · 2. Adım,2,111,good,,shared
+v105,ogm_3adim_matematik,18. Veri - 1 · 1. Adım,1,115,good,,shared
+v105,ogm_3adim_matematik,18. Veri - 1 · 1. Adım,11,116,good,,shared
+v105,ogm_3adim_matematik,18. Veri - 1 · 2. Adım,8,118,good,,shared
+v105,ogm_3adim_matematik,18. Veri - 1 · 3. Adım,4,120,good,,shared
+v105,ogm_3adim_matematik,"19. Permütasyon, Kombinasyon, Binom · 1. Adım",9,122,good,,shared
+v105,ogm_3adim_matematik,2. Kümeler · 1. Adım,13,20,missed,,
+v105,ogm_3adim_matematik,2. Kümeler · 1. Adım,14,20,good,,K0050
+v105,ogm_3adim_matematik,2. Kümeler · 3. Adım,10,24,good,,shared
+v105,ogm_3adim_matematik,2. Kümeler · 3. Adım,2,23,good,,shared
+v105,ogm_3adim_matematik,2. Kümeler · 3. Adım,9,24,good,,shared
+v105,ogm_3adim_matematik,20. Olasılık · 3. Adım,9,132,good,,K0473
+v105,ogm_3adim_matematik,21. Fonksiyon Kavramı ve Özellikleri · 1. Adım,3,133,good,,K0041
+v105,ogm_3adim_matematik,22. Polinomlar ve Çarpanlara Ayırma · 1. Adım,1,139,good,,shared
+v105,ogm_3adim_matematik,"23. İkinci Dereceden Denklemler, Karmaşık Sayılar · 2. Adım",1,147,good,,K0460
+v105,ogm_3adim_matematik,"23. İkinci Dereceden Denklemler, Karmaşık Sayılar · 2. Adım",2,147,good,,shared
+v105,ogm_3adim_matematik,"23. İkinci Dereceden Denklemler, Karmaşık Sayılar · 3. Adım",6,149,good,,shared
+v105,ogm_3adim_matematik,"24. Üçgende Temel Kavramlar, Üçgen Eşitsizliği, Üçgenin Yardımcı Elemanları · 1. Adım",8,152,good,,shared
+v105,ogm_3adim_matematik,25. Üçgende Eşlik ve Benzerlik · 2. Adım,5,160,good,,K0249
+v105,ogm_3adim_matematik,25. Üçgende Eşlik ve Benzerlik · 3. Adım,3,161,good,,shared
+v105,ogm_3adim_matematik,26. Üçgenler · 1. Adım,8,164,good,,shared
+v105,ogm_3adim_matematik,27. Dik Üçgen ve Trigonometri · 1. Adım,3,169,good,,shared
+v105,ogm_3adim_matematik,28. Üçgenin Alanı · 2. Adım,2,177,good,,shared
+v105,ogm_3adim_matematik,29. Çokgenlerin ve Dörtgenlerin Özellikleri · 1. Adım,4,181,good,,K0411
+v105,ogm_3adim_matematik,29. Çokgenlerin ve Dörtgenlerin Özellikleri · 2. Adım,8,184,good,,shared
+v105,ogm_3adim_matematik,"3. Temel Kavramlar, Sayı Basamakları, Sayı Kümeleri - 1 · 2. Adım",2,27,good,,shared
+v105,ogm_3adim_matematik,"3. Temel Kavramlar, Sayı Basamakları, Sayı Kümeleri - 1 · 3. Adım",6,30,good,,shared
+v105,ogm_3adim_matematik,"30. Yamuk, Paralelkenar · 1. Adım",7,188,good,,shared
+v105,ogm_3adim_matematik,"30. Yamuk, Paralelkenar · 3. Adım",5,192,good,,K0068
+v105,ogm_3adim_matematik,"30. Yamuk, Paralelkenar · 3. Adım",6,192,good,,shared
+v105,ogm_3adim_matematik,"32. Kare, Deltoid · 1. Adım",2,199,good,,shared
+v105,ogm_3adim_matematik,"32. Kare, Deltoid · 1. Adım",3,199,good,,shared
+v105,ogm_3adim_matematik,"32. Kare, Deltoid · 2. Adım",3,201,good,,K0110
+v105,ogm_3adim_matematik,"32. Kare, Deltoid · 2. Adım",7,202,good,,K0002
+v105,ogm_3adim_matematik,"32. Kare, Deltoid · 3. Adım",5,204,good,,K0290
+v105,ogm_3adim_matematik,33. Dörtgenler · 2. Adım,1,207,good,,shared
+v105,ogm_3adim_matematik,34. Katı Cisimler - Prizmalar · 1. Adım,1,211,good,,shared
+v105,ogm_3adim_matematik,"4. Temel Kavramlar, Sayı Basamakları, Sayı Kümeleri - 2 · 3. Adım",7,36,good,,shared
+v105,ogm_3adim_matematik,5. Bölme - Bölünebilme Kuralları · 1. Adım,9,37,good,,shared
+v105,ogm_3adim_matematik,5. Bölme - Bölünebilme Kuralları · 2. Adım,4,39,good,,shared
+v105,ogm_3adim_matematik,5. Bölme - Bölünebilme Kuralları · 2. Adım,7,40,good,,shared
+v105,ogm_3adim_matematik,"6. EBOB - EKOK, Periyodik Olarak Tekrar Eden Durumlar · 1. Adım",8,44,good,,shared
+v105,ogm_3adim_matematik,"6. EBOB - EKOK, Periyodik Olarak Tekrar Eden Durumlar · 3. Adım",2,47,good,,shared
+v105,ogm_3adim_matematik,7. Birinci Dereceden Denklem ve Eşitsizlikler - 1 · 1. Adım,1,49,good,,shared
+v105,ogm_3adim_matematik,7. Birinci Dereceden Denklem ve Eşitsizlikler - 1 · 1. Adım,5,49,good,,shared
+v105,ogm_3adim_matematik,7. Birinci Dereceden Denklem ve Eşitsizlikler - 1 · 1. Adım,7,50,good,,shared
+v105,ogm_3adim_matematik,8. Birinci Dereceden Denklem ve Eşitsizlikler - 2 · 1. Adım,3,55,good,,shared
+v105,ogm_3adim_matematik,8. Birinci Dereceden Denklem ve Eşitsizlikler - 2 · 1. Adım,7,55,good,,shared
+v105,ogm_3adim_matematik,8. Birinci Dereceden Denklem ve Eşitsizlikler - 2 · 2. Adım,10,58,good,,shared
+v105,ogm_yks_kampi,Biyoloji Test-12,5,257,good,,shared
+v105,ogm_yks_kampi,Biyoloji Test-3,10,240,good,,shared
+v105,ogm_yks_kampi,Biyoloji Test-3,9,240,good,,shared
+v105,ogm_yks_kampi,Biyoloji Test-5,1,243,cut,option C cut on the right,K0338
+v105,ogm_yks_kampi,Biyoloji Test-5,5,243,good,,K0064
+v105,ogm_yks_kampi,Biyoloji Test-6,3,245,good,,shared
+v105,ogm_yks_kampi,Biyoloji Test-7,5,247,good,,K0387
+v105,ogm_yks_kampi,Biyoloji Test-9,3,251,good,,shared
+v105,ogm_yks_kampi,Coğrafya Test-12,6,106,good,,K0276
+v105,ogm_yks_kampi,Coğrafya Test-2,1,85,good,,K0075
+v105,ogm_yks_kampi,Coğrafya Test-2,5,85,good,,shared
+v105,ogm_yks_kampi,Coğrafya Test-3,3,87,good,,shared
+v105,ogm_yks_kampi,Coğrafya Test-4,8,90,good,,shared
+v105,ogm_yks_kampi,Felsefe Test-4,10,116,missed,,
+v105,ogm_yks_kampi,Felsefe Test-7,10,122,good,,K0160
+v105,ogm_yks_kampi,Felsefe Test-7,9,122,good,,K0379
+v105,ogm_yks_kampi,Felsefe Test-8,6,124,good,,K0156
+v105,ogm_yks_kampi,Fizik Test-1,10,184,good,,shared
+v105,ogm_yks_kampi,Fizik Test-1,9,184,good,,shared
+v105,ogm_yks_kampi,Fizik Test-10,3,201,good,,K0374
+v105,ogm_yks_kampi,Fizik Test-3,9,188,good,,shared
+v105,ogm_yks_kampi,Fizik Test-5,8,192,good,,shared
+v105,ogm_yks_kampi,Fizik Test-9,5,200,good,,K0078
+v105,ogm_yks_kampi,Kimya Test-11,4,227,good,,shared
+v105,ogm_yks_kampi,Kimya Test-13,4,231,good,,shared
+v105,ogm_yks_kampi,Kimya Test-13,5,232,good,,shared
+v105,ogm_yks_kampi,Kimya Test-2,11,210,good,,K0420
+v105,ogm_yks_kampi,Kimya Test-6,5,218,good,,K0427
+v105,ogm_yks_kampi,Kimya Test-8,5,221,missed,,
+v105,ogm_yks_kampi,Kimya Test-9,8,224,good,,shared
+v105,ogm_yks_kampi,Matematik Test-1,9,132,good,,shared
+v105,ogm_yks_kampi,Matematik Test-16,3,161,good,,shared
+v105,ogm_yks_kampi,Matematik Test-16,7,162,good,,shared
+v105,ogm_yks_kampi,Matematik Test-20,1,169,good,,K0217
+v105,ogm_yks_kampi,Matematik Test-3,7,136,good,,K0183
+v105,ogm_yks_kampi,Matematik Test-5,2,139,good,,K0105
+v105,ogm_yks_kampi,Matematik Test-6,3,141,good,,K0128
+v105,ogm_yks_kampi,Matematik Test-7,2,143,good,,K0034
+v105,ogm_yks_kampi,Matematik Test-7,8,144,good,,K0231
+v105,ogm_yks_kampi,Matematik Test-9,1,147,good,,K0438
+v105,ogm_yks_kampi,Tarih Test-2,1,63,good,,shared
+v105,ogm_yks_kampi,Tarih Test-2,5,64,good,,K0503
+v105,ogm_yks_kampi,Tarih Test-3,10,66,neighbour,last option of question 9 (E) stands at the top,shared
+v105,ogm_yks_kampi,Türkçe Test-1,6,13,missed,,
+v105,ogm_yks_kampi,Türkçe Test-10,4,31,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-13,8,38,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-15,1,41,good,,K0499
+v105,ogm_yks_kampi,Türkçe Test-16,3,43,good,,K0318
+v105,ogm_yks_kampi,Türkçe Test-16,6,44,good,,K0055
+v105,ogm_yks_kampi,Türkçe Test-18,9,48,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-20,9,52,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-21,8,54,good,,K0400
+v105,ogm_yks_kampi,Türkçe Test-22,2,55,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-22,4,55,missed,,
+v105,ogm_yks_kampi,Türkçe Test-5,4,21,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-5,5,21,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-6,7,24,good,,shared
+v105,ogm_yks_kampi,Türkçe Test-7,4,25,good,,K0395
+v105,ogm_yks_kampi,Türkçe Test-7,5,26,good,,K0031
+v105,ogm_yks_kampi,Türkçe Test-9,1,29,good,,K0193
+v105,sanliurfa_odm_2020,Din,2,39,missed,,
+v105,sanliurfa_odm_2020,Din,3,39,good,,shared
+v105,sanliurfa_odm_2020,Din,4,40,cut,options B to D missing,K0353
+v105,sanliurfa_odm_2020,Din,6,40,missed,,
+v105,sanliurfa_odm_2020,Din,7,40,good,,shared
+v105,sanliurfa_odm_2020,Din,9,41,neighbour,options of question 8 and start of 10 inside,K0301
+v105,sanliurfa_odm_2020,Fen Bilimleri,10,25,good,,shared
+v105,sanliurfa_odm_2020,Fen Bilimleri,13,26,missed,,
+v105,sanliurfa_odm_2020,Fen Bilimleri,14,26,good,,shared
+v105,sanliurfa_odm_2020,Fen Bilimleri,18,29,missed,,
+v105,sanliurfa_odm_2020,Fen Bilimleri,2,20,good,,K0230
+v105,sanliurfa_odm_2020,Fen Bilimleri,21,30,missed,,
+v105,sanliurfa_odm_2020,Fen Bilimleri,26,33,good,,K0424
+v105,sanliurfa_odm_2020,Fen Bilimleri,3,21,missed,,
+v105,sanliurfa_odm_2020,Fen Bilimleri,4,21,good,,shared
+v105,sanliurfa_odm_2020,Fen Bilimleri,5,22,good,,shared
+v105,sanliurfa_odm_2020,Fen Bilimleri,6,23,missed,,
+v105,sanliurfa_odm_2020,Fen Bilimleri,7,23,good,,K0484
+v105,sanliurfa_odm_2020,Fen Bilimleri,8,24,neighbour,question 9 inside,K0178
+v105,sanliurfa_odm_2020,Matematik,1,12,good,,K0244
+v105,sanliurfa_odm_2020,Matematik,12,18,missed,,
+v105,sanliurfa_odm_2020,Matematik,2,13,missed,,
+v105,sanliurfa_odm_2020,Matematik,6,15,missed,,
+v105,sanliurfa_odm_2020,Matematik,9,16,good,,shared
+v105,sanliurfa_odm_2020,Türkçe,1,3,neighbour,"question 2 inside, first line cut",K0145
+v105,sanliurfa_odm_2020,Türkçe,10,7,good,,shared
+v105,sanliurfa_odm_2020,Türkçe,13,8,good,,shared
+v105,sanliurfa_odm_2020,Türkçe,14,9,good,,shared
+v105,sanliurfa_odm_2020,Türkçe,16,9,good,,K0402
+v105,sanliurfa_odm_2020,Türkçe,17,9,good,,shared
+v105,sanliurfa_odm_2020,Türkçe,19,10,missed,,
+v105,sanliurfa_odm_2020,Türkçe,2,3,missed,,
+v105,sanliurfa_odm_2020,Türkçe,3,4,missed,,
+v105,sanliurfa_odm_2020,Türkçe,4,5,neighbour,"start of question 5 inside, number outside",K0136
+v105,sanliurfa_odm_2020,Türkçe,5,5,missed,,
+v105,sanliurfa_odm_2020,Türkçe,6,6,missed,,
+v105,sanliurfa_odm_2020,Türkçe,7,6,good,,shared
+v105,sanliurfa_odm_2020,Türkçe,9,7,missed,,
+v105,sanliurfa_odm_2020,İngilizce,10,46,missed,,
+v105,sanliurfa_odm_2020,İngilizce,11,46,missed,,
+v105,sanliurfa_odm_2020,İngilizce,12,47,missed,,
+v105,sanliurfa_odm_2020,İngilizce,13,47,missed,,
+v105,sanliurfa_odm_2020,İngilizce,15,48,missed,,
+v105,sanliurfa_odm_2020,İngilizce,19,50,missed,,
+v105,sanliurfa_odm_2020,İngilizce,2,42,missed,,
+v105,sanliurfa_odm_2020,İngilizce,20,50,missed,,
+v105,sanliurfa_odm_2020,İngilizce,21,51,neighbour,question 22 inside,K0239
+v105,sanliurfa_odm_2020,İngilizce,24,53,missed,,
+v105,sanliurfa_odm_2020,İngilizce,26,54,missed,,
+v105,sanliurfa_odm_2020,İngilizce,27,54,good,,shared
+v105,sanliurfa_odm_2020,İngilizce,4,43,neighbour,"start of question 4 inside, number outside",K0247
+v105,sanliurfa_odm_2020,İngilizce,5,44,good,,shared
+v105,sanliurfa_odm_2020,İngilizce,7,44,neighbour,"options of question 6 inside, number outside",K0197
+v105,sanliurfa_odm_2020,İnkılap,2,35,good,,shared
+v105,sanliurfa_odm_2020,İnkılap,3,36,missed,,
+v105,sanliurfa_odm_2020,İnkılap,4,36,missed,,
+v105,sanliurfa_odm_2020,İnkılap,5,37,good,,shared
+v105,sanliurfa_odm_2020,İnkılap,6,37,good,,shared
+v105,sanliurfa_odm_2020,İnkılap,7,38,good,,shared
+v105,sanliurfa_odm_2020,İnkılap,8,38,missed,,
+v105,tekirdag_fen1,Fen Bilimleri 1,1,2,missed,,
+v105,tekirdag_fen1,Fen Bilimleri 1,10,7,missed,,
+v105,tekirdag_fen1,Fen Bilimleri 1,11,8,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,12,8,good,,K0036
+v105,tekirdag_fen1,Fen Bilimleri 1,13,9,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,14,9,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,15,10,good,,K0354
+v105,tekirdag_fen1,Fen Bilimleri 1,16,11,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,17,11,good,,K0478
+v105,tekirdag_fen1,Fen Bilimleri 1,18,12,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,19,12,missed,,
+v105,tekirdag_fen1,Fen Bilimleri 1,2,3,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,20,13,good,,K0070
+v105,tekirdag_fen1,Fen Bilimleri 1,3,3,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,4,4,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,5,4,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,6,5,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,7,5,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,8,6,good,,shared
+v105,tekirdag_fen1,Fen Bilimleri 1,9,7,good,,shared
+v105,tekirdag_mat2,Matematik 2,1,2,good,,shared
+v105,tekirdag_mat2,Matematik 2,10,6,good,,shared
+v105,tekirdag_mat2,Matematik 2,11,6,good,,K0316
+v105,tekirdag_mat2,Matematik 2,12,7,missed,,
+v105,tekirdag_mat2,Matematik 2,13,8,missed,,
+v105,tekirdag_mat2,Matematik 2,14,8,good,,shared
+v105,tekirdag_mat2,Matematik 2,15,9,missed,,
+v105,tekirdag_mat2,Matematik 2,16,9,good,,K0314
+v105,tekirdag_mat2,Matematik 2,17,10,good,,K0098
+v105,tekirdag_mat2,Matematik 2,18,10,good,,K0506
+v105,tekirdag_mat2,Matematik 2,19,11,good,,K0198
+v105,tekirdag_mat2,Matematik 2,2,2,good,,shared
+v105,tekirdag_mat2,Matematik 2,20,11,cut,"number outside, options cut below",K0177
+v105,tekirdag_mat2,Matematik 2,3,3,good,,shared
+v105,tekirdag_mat2,Matematik 2,4,3,good,,shared
+v105,tekirdag_mat2,Matematik 2,5,4,good,,shared
+v105,tekirdag_mat2,Matematik 2,6,4,good,,K0373
+v105,tekirdag_mat2,Matematik 2,7,4,good,,shared
+v105,tekirdag_mat2,Matematik 2,8,4,good,,shared
+v105,tekirdag_mat2,Matematik 2,9,5,missed,,
+v105,tekirdag_tr4,Türkçe 4,1,2,good,,shared
+v105,tekirdag_tr4,Türkçe 4,10,5,good,,K0274
+v105,tekirdag_tr4,Türkçe 4,11,6,good,,shared
+v105,tekirdag_tr4,Türkçe 4,12,7,missed,,
+v105,tekirdag_tr4,Türkçe 4,13,7,missed,,
+v105,tekirdag_tr4,Türkçe 4,14,7,good,,shared
+v105,tekirdag_tr4,Türkçe 4,15,7,good,,shared
+v105,tekirdag_tr4,Türkçe 4,16,8,missed,,
+v105,tekirdag_tr4,Türkçe 4,17,8,cut,"last line cut, half a line of question 16 on top",K0236
+v105,tekirdag_tr4,Türkçe 4,18,9,missed,,
+v105,tekirdag_tr4,Türkçe 4,19,9,good,,shared
+v105,tekirdag_tr4,Türkçe 4,2,2,good,,shared
+v105,tekirdag_tr4,Türkçe 4,20,9,missed,,
+v105,tekirdag_tr4,Türkçe 4,3,3,good,,K0172
+v105,tekirdag_tr4,Türkçe 4,4,3,good,,K0199
+v105,tekirdag_tr4,Türkçe 4,5,3,good,,shared
+v105,tekirdag_tr4,Türkçe 4,6,4,missed,,
+v105,tekirdag_tr4,Türkçe 4,7,4,good,,K0091
+v105,tekirdag_tr4,Türkçe 4,8,5,good,,shared
+v105,tekirdag_tr4,Türkçe 4,9,5,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,1,2,good,,K0126
+v105,tubitak2025_ortaokul_mat,Matematik,10,6,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,11,6,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,12,6,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,13,8,good,,K0084
+v105,tubitak2025_ortaokul_mat,Matematik,14,8,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,15,8,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,16,8,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,17,10,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,18,10,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,19,10,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,2,2,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,20,10,good,,K0186
+v105,tubitak2025_ortaokul_mat,Matematik,21,12,good,,K0475
+v105,tubitak2025_ortaokul_mat,Matematik,22,12,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,23,12,good,,K0393
+v105,tubitak2025_ortaokul_mat,Matematik,24,12,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,25,14,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,26,14,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,27,14,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,28,14,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,29,16,good,,K0272
+v105,tubitak2025_ortaokul_mat,Matematik,3,2,good,,K0121
+v105,tubitak2025_ortaokul_mat,Matematik,30,16,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,31,16,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,32,16,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,4,2,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,5,4,good,,K0151
+v105,tubitak2025_ortaokul_mat,Matematik,6,4,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,7,4,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,8,4,good,,shared
+v105,tubitak2025_ortaokul_mat,Matematik,9,6,good,,K0226
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,1,3,good,,K0016
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,10,4,good,,K0489
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,12,5,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,13,5,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,14,5,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,16,6,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,17,6,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,19,7,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,2,3,good,,K0253
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,20,7,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,21,7,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,22,7,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,23,7,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,24,8,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,26,8,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,28,8,good,,K0480
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,3,3,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,30,9,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,31,9,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,32,9,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,33,9,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,34,9,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,35,9,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,36,10,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,37,10,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,39,11,good,,K0061
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,4,3,good,,K0466
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,41,12,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,42,12,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,44,13,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,46,13,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,47,13,good,,K0442
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,49,14,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,5,3,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,50,14,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,53,15,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,54,16,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,55,16,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,56,16,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,57,17,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,58,17,good,,K0099
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,6,4,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,60,18,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,61,18,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,62,18,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,64,19,good,,K0073
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,65,20,good,,K0419
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,66,20,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,67,20,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,68,21,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,69,21,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,7,4,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,71,22,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,72,22,missed,,
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,73,22,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,76,24,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,77,24,good,,K0415
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,78,24,good,,shared
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,80,25,cut,options missing,K0430
+v105,ytu_yos_2019,Matematik ve Genel Yetenek,9,4,missed,,
+y3,bartin_odm_2020,Fen Bilimleri,1,11,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,10,15,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,11,16,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,12,16,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,13,17,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,14,17,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,15,18,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,16,18,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,17,19,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,18,19,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,19,20,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,2,11,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,20,20,good,,K0333
+y3,bartin_odm_2020,Fen Bilimleri,3,12,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,4,12,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,5,13,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,6,13,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,7,14,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,8,14,good,,shared
+y3,bartin_odm_2020,Fen Bilimleri,9,15,good,,shared
+y3,bartin_odm_2020,Matematik,1,1,good,,shared
+y3,bartin_odm_2020,Matematik,10,5,good,,shared
+y3,bartin_odm_2020,Matematik,11,6,good,,K0200
+y3,bartin_odm_2020,Matematik,12,6,good,,shared
+y3,bartin_odm_2020,Matematik,13,7,good,,shared
+y3,bartin_odm_2020,Matematik,14,7,good,,shared
+y3,bartin_odm_2020,Matematik,15,8,good,,shared
+y3,bartin_odm_2020,Matematik,16,8,good,,shared
+y3,bartin_odm_2020,Matematik,17,9,good,,shared
+y3,bartin_odm_2020,Matematik,18,9,good,,shared
+y3,bartin_odm_2020,Matematik,19,10,good,,shared
+y3,bartin_odm_2020,Matematik,2,1,good,,shared
+y3,bartin_odm_2020,Matematik,20,10,good,,K0375
+y3,bartin_odm_2020,Matematik,3,2,cut,all four options missing,shared
+y3,bartin_odm_2020,Matematik,4,2,good,,shared
+y3,bartin_odm_2020,Matematik,5,3,good,,shared
+y3,bartin_odm_2020,Matematik,6,3,good,,K0304
+y3,bartin_odm_2020,Matematik,7,4,good,,shared
+y3,bartin_odm_2020,Matematik,8,4,good,,shared
+y3,bartin_odm_2020,Matematik,9,5,good,,shared
+y3,iokbs2025_8,Fen Bilimleri,1,15,missed,,
+y3,iokbs2025_8,Fen Bilimleri,12,19,missed,,
+y3,iokbs2025_8,Fen Bilimleri,14,20,missed,,
+y3,iokbs2025_8,Fen Bilimleri,15,21,missed,,
+y3,iokbs2025_8,Fen Bilimleri,17,22,missed,,
+y3,iokbs2025_8,Fen Bilimleri,2,15,missed,,
+y3,iokbs2025_8,Fen Bilimleri,20,23,missed,,
+y3,iokbs2025_8,Fen Bilimleri,4,16,missed,,
+y3,iokbs2025_8,Fen Bilimleri,6,17,missed,,
+y3,iokbs2025_8,Fen Bilimleri,7,18,missed,,
+y3,iokbs2025_8,Fen Bilimleri,8,18,missed,,
+y3,iokbs2025_8,Matematik,10,11,missed,,
+y3,iokbs2025_8,Matematik,12,12,missed,,
+y3,iokbs2025_8,Matematik,13,12,missed,,
+y3,iokbs2025_8,Matematik,16,13,missed,,
+y3,iokbs2025_8,Matematik,17,13,missed,,
+y3,iokbs2025_8,Matematik,18,13,missed,,
+y3,iokbs2025_8,Matematik,19,14,missed,,
+y3,iokbs2025_8,Matematik,2,9,missed,,
+y3,iokbs2025_8,Matematik,3,9,missed,,
+y3,iokbs2025_8,Matematik,7,10,missed,,
+y3,iokbs2025_8,Matematik,8,10,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,10,26,good,,shared
+y3,iokbs2025_8,Sosyal Bilimler,11,26,good,,K0082
+y3,iokbs2025_8,Sosyal Bilimler,12,26,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,13,27,neighbour,questions 14 and 15 inside,K0280
+y3,iokbs2025_8,Sosyal Bilimler,15,27,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,16,27,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,17,27,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,18,27,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,20,28,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,3,24,missed,,
+y3,iokbs2025_8,Sosyal Bilimler,5,25,good,,K0206
+y3,iokbs2025_8,Sosyal Bilimler,6,25,good,,shared
+y3,iokbs2025_8,Sosyal Bilimler,7,25,neighbour,question 8 inside,K0187
+y3,iokbs2025_8,Sosyal Bilimler,9,26,good,,K0389
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),11,28,missed,,
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),14,29,good,,K0096
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),15,29,missed,,
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),16,29,missed,,
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),17,30,missed,,
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),18,30,missed,,
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),19,30,missed,,
+y3,iokbs2025_8,Sosyal Bilimler (Din okumayanlar),20,30,missed,,
+y3,iokbs2025_8,Türkçe,1,3,missed,,
+y3,iokbs2025_8,Türkçe,10,5,missed,,
+y3,iokbs2025_8,Türkçe,12,5,missed,,
+y3,iokbs2025_8,Türkçe,13,6,missed,,
+y3,iokbs2025_8,Türkçe,14,6,missed,,
+y3,iokbs2025_8,Türkçe,16,6,missed,,
+y3,iokbs2025_8,Türkçe,17,7,missed,,
+y3,iokbs2025_8,Türkçe,19,7,missed,,
+y3,iokbs2025_8,Türkçe,2,3,missed,,
+y3,iokbs2025_8,Türkçe,20,8,missed,,
+y3,iokbs2025_8,Türkçe,4,3,missed,,
+y3,iokbs2025_8,Türkçe,5,4,missed,,
+y3,iokbs2025_8,Türkçe,6,4,missed,,
+y3,iokbs2025_8,Türkçe,7,4,missed,,
+y3,iokbs2025_8,Türkçe,8,4,missed,,
+y3,iokbs2025_8,Türkçe,9,5,missed,,
+y3,kktc_kgs1_2026,Fen ve Teknoloji,1,13,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,10,16,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,11,16,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,12,17,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,13,17,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,14,17,cut,dynamometers on the right missing,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,2,13,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,3,14,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,4,14,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,5,14,good,,K0291
+y3,kktc_kgs1_2026,Fen ve Teknoloji,6,15,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,7,15,good,,shared
+y3,kktc_kgs1_2026,Fen ve Teknoloji,8,15,cut,dynamometers on the right missing,K0092
+y3,kktc_kgs1_2026,Fen ve Teknoloji,9,16,cut,table on the right missing,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,1,18,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,10,20,good,,K0441
+y3,kktc_kgs1_2026,Sosyal Bilgiler,2,18,good,,K0487
+y3,kktc_kgs1_2026,Sosyal Bilgiler,3,18,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,4,18,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,5,19,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,6,19,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,7,19,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,8,19,good,,shared
+y3,kktc_kgs1_2026,Sosyal Bilgiler,9,20,good,,shared
+y3,kktc_kgs1_2026,Türkçe,1,3,good,table stands in the with-passage copy,shared
+y3,kktc_kgs1_2026,Türkçe,10,7,good,,shared
+y3,kktc_kgs1_2026,Türkçe,11,7,good,,shared
+y3,kktc_kgs1_2026,Türkçe,12,7,good,,shared
+y3,kktc_kgs1_2026,Türkçe,13,8,good,,shared
+y3,kktc_kgs1_2026,Türkçe,14,8,good,,K0008
+y3,kktc_kgs1_2026,Türkçe,15,9,cut,picture on the right cut through,K0309
+y3,kktc_kgs1_2026,Türkçe,16,9,good,,K0045
+y3,kktc_kgs1_2026,Türkçe,17,9,good,,K0425
+y3,kktc_kgs1_2026,Türkçe,18,10,good,,shared
+y3,kktc_kgs1_2026,Türkçe,19,10,good,,shared
+y3,kktc_kgs1_2026,Türkçe,2,3,good,,shared
+y3,kktc_kgs1_2026,Türkçe,20,10,good,,shared
+y3,kktc_kgs1_2026,Türkçe,21,11,good,,shared
+y3,kktc_kgs1_2026,Türkçe,22,11,good,,shared
+y3,kktc_kgs1_2026,Türkçe,23,11,good,,shared
+y3,kktc_kgs1_2026,Türkçe,24,11,good,,shared
+y3,kktc_kgs1_2026,Türkçe,25,12,good,,K0337
+y3,kktc_kgs1_2026,Türkçe,26,12,good,,K0366
+y3,kktc_kgs1_2026,Türkçe,27,12,good,,shared
+y3,kktc_kgs1_2026,Türkçe,3,4,good,,shared
+y3,kktc_kgs1_2026,Türkçe,4,4,good,,K0051
+y3,kktc_kgs1_2026,Türkçe,5,4,good,,K0095
+y3,kktc_kgs1_2026,Türkçe,6,5,good,,shared
+y3,kktc_kgs1_2026,Türkçe,7,5,good,,K0140
+y3,kktc_kgs1_2026,Türkçe,8,6,good,,shared
+y3,kktc_kgs1_2026,Türkçe,9,6,good,,shared
+y3,kktc_kgs2_2026,Matematik,1,10,good,,shared
+y3,kktc_kgs2_2026,Matematik,10,13,good,,K0317
+y3,kktc_kgs2_2026,Matematik,11,13,good,,shared
+y3,kktc_kgs2_2026,Matematik,12,13,good,,K0052
+y3,kktc_kgs2_2026,Matematik,13,14,cut,second sack missing,K0310
+y3,kktc_kgs2_2026,Matematik,14,14,good,,shared
+y3,kktc_kgs2_2026,Matematik,15,14,good,,shared
+y3,kktc_kgs2_2026,Matematik,16,15,good,,shared
+y3,kktc_kgs2_2026,Matematik,17,15,good,,K0129
+y3,kktc_kgs2_2026,Matematik,18,15,good,,shared
+y3,kktc_kgs2_2026,Matematik,19,16,good,,shared
+y3,kktc_kgs2_2026,Matematik,2,10,good,,shared
+y3,kktc_kgs2_2026,Matematik,20,16,cut,right strip of the picture cut off,K0422
+y3,kktc_kgs2_2026,Matematik,21,16,good,,shared
+y3,kktc_kgs2_2026,Matematik,22,16,good,,shared
+y3,kktc_kgs2_2026,Matematik,23,17,good,,K0288
+y3,kktc_kgs2_2026,Matematik,24,17,good,,K0205
+y3,kktc_kgs2_2026,Matematik,25,18,good,,shared
+y3,kktc_kgs2_2026,Matematik,26,18,cut,grid on the right missing,K0455
+y3,kktc_kgs2_2026,Matematik,27,18,cut,fuel gauge on the right missing,K0181
+y3,kktc_kgs2_2026,Matematik,3,10,good,,shared
+y3,kktc_kgs2_2026,Matematik,4,11,good,,shared
+y3,kktc_kgs2_2026,Matematik,5,11,good,,K0432
+y3,kktc_kgs2_2026,Matematik,6,11,good,,K0434
+y3,kktc_kgs2_2026,Matematik,7,12,good,,shared
+y3,kktc_kgs2_2026,Matematik,8,12,good,,K0021
+y3,kktc_kgs2_2026,Matematik,9,12,good,,K0049
+y3,kktc_kgs2_2026,İngilizce,1,3,good,,shared
+y3,kktc_kgs2_2026,İngilizce,10,5,cut,right part of the sentence missing,K0067
+y3,kktc_kgs2_2026,İngilizce,11,5,good,,shared
+y3,kktc_kgs2_2026,İngilizce,12,5,good,,K0176
+y3,kktc_kgs2_2026,İngilizce,13,6,good,,K0053
+y3,kktc_kgs2_2026,İngilizce,14,6,good,,K0107
+y3,kktc_kgs2_2026,İngilizce,15,7,cut,"gap text missing, only the options",K0283
+y3,kktc_kgs2_2026,İngilizce,16,7,cut,"gap text missing, only the options",K0335
+y3,kktc_kgs2_2026,İngilizce,17,7,cut,"gap text missing, only the options",K0417
+y3,kktc_kgs2_2026,İngilizce,18,7,cut,"gap text missing, only the options",K0467
+y3,kktc_kgs2_2026,İngilizce,19,8,cut,"reading passage missing, the copy holds only its picture",shared
+y3,kktc_kgs2_2026,İngilizce,2,3,good,,shared
+y3,kktc_kgs2_2026,İngilizce,20,9,cut,"reading text missing, no copy with it",K0120
+y3,kktc_kgs2_2026,İngilizce,21,9,cut,"reading passage missing, no copy with it",shared
+y3,kktc_kgs2_2026,İngilizce,22,9,cut,"reading passage missing, no copy with it",shared
+y3,kktc_kgs2_2026,İngilizce,3,3,good,,shared
+y3,kktc_kgs2_2026,İngilizce,4,3,good,,K0006
+y3,kktc_kgs2_2026,İngilizce,5,4,good,,K0426
+y3,kktc_kgs2_2026,İngilizce,6,4,good,,shared
+y3,kktc_kgs2_2026,İngilizce,7,4,good,,shared
+y3,kktc_kgs2_2026,İngilizce,8,4,good,,shared
+y3,kktc_kgs2_2026,İngilizce,9,5,good,,shared
+y3,lgs2026_sayisal,Fen Bilimleri,1,18,good,,K0359
+y3,lgs2026_sayisal,Fen Bilimleri,10,23,good,,K0268
+y3,lgs2026_sayisal,Fen Bilimleri,11,24,good,,K0329
+y3,lgs2026_sayisal,Fen Bilimleri,12,25,good,,K0451
+y3,lgs2026_sayisal,Fen Bilimleri,13,26,good,,K0214
+y3,lgs2026_sayisal,Fen Bilimleri,14,27,good,,shared
+y3,lgs2026_sayisal,Fen Bilimleri,15,28,good,,K0119
+y3,lgs2026_sayisal,Fen Bilimleri,16,28,good,,K0010
+y3,lgs2026_sayisal,Fen Bilimleri,17,29,good,,K0468
+y3,lgs2026_sayisal,Fen Bilimleri,18,29,good,,K0292
+y3,lgs2026_sayisal,Fen Bilimleri,19,30,good,,K0179
+y3,lgs2026_sayisal,Fen Bilimleri,2,18,good,,K0215
+y3,lgs2026_sayisal,Fen Bilimleri,20,30,good,,K0251
+y3,lgs2026_sayisal,Fen Bilimleri,3,19,neighbour,question 4 inside,K0012
+y3,lgs2026_sayisal,Fen Bilimleri,4,19,missed,,
+y3,lgs2026_sayisal,Fen Bilimleri,5,20,good,,K0246
+y3,lgs2026_sayisal,Fen Bilimleri,6,21,neighbour,"question 7 inside, options cut",K0101
+y3,lgs2026_sayisal,Fen Bilimleri,7,21,missed,,
+y3,lgs2026_sayisal,Fen Bilimleri,8,22,good,,K0491
+y3,lgs2026_sayisal,Fen Bilimleri,9,22,good,,K0017
+y3,lgs2026_sayisal,Matematik,1,3,good,,K0032
+y3,lgs2026_sayisal,Matematik,10,8,good,,K0204
+y3,lgs2026_sayisal,Matematik,11,9,good,,shared
+y3,lgs2026_sayisal,Matematik,12,9,good,,shared
+y3,lgs2026_sayisal,Matematik,13,10,good,,K0447
+y3,lgs2026_sayisal,Matematik,14,11,cut,figure and options missing,K0047
+y3,lgs2026_sayisal,Matematik,15,12,good,,K0094
+y3,lgs2026_sayisal,Matematik,16,13,good,,K0349
+y3,lgs2026_sayisal,Matematik,17,14,good,,K0113
+y3,lgs2026_sayisal,Matematik,18,15,good,,K0405
+y3,lgs2026_sayisal,Matematik,19,16,good,,K0285
+y3,lgs2026_sayisal,Matematik,2,3,neighbour,question 4 inside,K0195
+y3,lgs2026_sayisal,Matematik,20,17,good,,K0153
+y3,lgs2026_sayisal,Matematik,3,3,good,,K0476
+y3,lgs2026_sayisal,Matematik,4,3,missed,,
+y3,lgs2026_sayisal,Matematik,5,4,good,,K0461
+y3,lgs2026_sayisal,Matematik,6,5,good,,K0022
+y3,lgs2026_sayisal,Matematik,7,6,good,,K0331
+y3,lgs2026_sayisal,Matematik,8,7,good,,K0472
+y3,lgs2026_sayisal,Matematik,9,7,good,,K0358
+y3,lgs2026_sozel,Din,1,20,missed,,
+y3,lgs2026_sozel,Din,10,24,missed,,
+y3,lgs2026_sozel,Din,2,20,missed,,
+y3,lgs2026_sozel,Din,3,21,missed,,
+y3,lgs2026_sozel,Din,4,21,good,,shared
+y3,lgs2026_sozel,Din,5,22,missed,,
+y3,lgs2026_sozel,Din,6,22,missed,,
+y3,lgs2026_sozel,Din,7,23,missed,,
+y3,lgs2026_sozel,Din,8,23,missed,,
+y3,lgs2026_sozel,Din,9,24,missed,,
+y3,lgs2026_sozel,Türkçe,1,3,missed,,
+y3,lgs2026_sozel,Türkçe,10,8,missed,,
+y3,lgs2026_sozel,Türkçe,11,8,missed,,
+y3,lgs2026_sozel,Türkçe,12,9,missed,,
+y3,lgs2026_sozel,Türkçe,13,9,missed,,
+y3,lgs2026_sozel,Türkçe,14,10,missed,,
+y3,lgs2026_sozel,Türkçe,15,11,missed,,
+y3,lgs2026_sozel,Türkçe,16,12,missed,,
+y3,lgs2026_sozel,Türkçe,17,13,missed,,
+y3,lgs2026_sozel,Türkçe,18,13,missed,,
+y3,lgs2026_sozel,Türkçe,19,14,missed,,
+y3,lgs2026_sozel,Türkçe,2,3,missed,,
+y3,lgs2026_sozel,Türkçe,20,14,missed,,
+y3,lgs2026_sozel,Türkçe,3,4,missed,,
+y3,lgs2026_sozel,Türkçe,4,4,missed,,
+y3,lgs2026_sozel,Türkçe,5,5,missed,,
+y3,lgs2026_sozel,Türkçe,6,5,missed,,
+y3,lgs2026_sozel,Türkçe,7,6,missed,,
+y3,lgs2026_sozel,Türkçe,8,7,missed,,
+y3,lgs2026_sozel,Türkçe,9,7,missed,,
+y3,lgs2026_sozel,İngilizce,1,25,missed,,
+y3,lgs2026_sozel,İngilizce,10,30,missed,,
+y3,lgs2026_sozel,İngilizce,2,26,missed,,
+y3,lgs2026_sozel,İngilizce,3,26,missed,,
+y3,lgs2026_sozel,İngilizce,4,27,neighbour,question 5 inside,shared
+y3,lgs2026_sozel,İngilizce,5,27,missed,,
+y3,lgs2026_sozel,İngilizce,6,28,missed,,
+y3,lgs2026_sozel,İngilizce,7,28,missed,,
+y3,lgs2026_sozel,İngilizce,8,29,neighbour,question 9 inside,shared
+y3,lgs2026_sozel,İngilizce,9,29,missed,,
+y3,lgs2026_sozel,İnkılap,1,15,missed,,
+y3,lgs2026_sozel,İnkılap,10,19,missed,,
+y3,lgs2026_sozel,İnkılap,2,15,missed,,
+y3,lgs2026_sozel,İnkılap,3,16,neighbour,question 4 inside,K0081
+y3,lgs2026_sozel,İnkılap,4,16,missed,,
+y3,lgs2026_sozel,İnkılap,5,17,neighbour,question 6 inside,K0302
+y3,lgs2026_sozel,İnkılap,6,17,missed,,
+y3,lgs2026_sozel,İnkılap,7,18,missed,,
+y3,lgs2026_sozel,İnkılap,8,18,missed,,
+y3,lgs2026_sozel,İnkılap,9,19,missed,,
+y3,ogm_3adim_matematik,1. Mantık · 1. Adım,6,14,good,,shared
+y3,ogm_3adim_matematik,10. Üslü ve Köklü İfadeler - 1 · 2. Adım,11,70,good,,shared
+y3,ogm_3adim_matematik,10. Üslü ve Köklü İfadeler - 1 · 2. Adım,7,69,good,,shared
+y3,ogm_3adim_matematik,10. Üslü ve Köklü İfadeler - 1 · 3. Adım,4,71,good,,K0062
+y3,ogm_3adim_matematik,11. Üslü ve Köklü İfadeler - 2 · 1. Adım,6,73,good,,shared
+y3,ogm_3adim_matematik,"13. Sayı, Kesir, Yaş, İşçi Problemleri -1 · 1. Adım",2,85,good,,shared
+y3,ogm_3adim_matematik,"14. Sayı, Kesir, Yaş, İşçi Problemleri -1 · 2. Adım",7,94,good,,shared
+y3,ogm_3adim_matematik,"15. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 1 · 2. Adım",1,99,good,,shared
+y3,ogm_3adim_matematik,"15. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 1 · 2. Adım",2,99,good,,shared
+y3,ogm_3adim_matematik,"15. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 1 · 2. Adım",8,100,good,,K0431
+y3,ogm_3adim_matematik,"16. Kar - Zarar, Yüzde, Karışım, Hareket Problemleri - 2 · 3. Adım",1,107,good,,shared
+y3,ogm_3adim_matematik,17. Veri - 1 · 2. Adım,2,111,good,,shared
+y3,ogm_3adim_matematik,18. Veri - 1 · 1. Adım,1,115,good,,shared
+y3,ogm_3adim_matematik,18. Veri - 1 · 1. Adım,11,116,good,,shared
+y3,ogm_3adim_matematik,18. Veri - 1 · 2. Adım,8,118,good,,shared
+y3,ogm_3adim_matematik,18. Veri - 1 · 3. Adım,4,120,good,,shared
+y3,ogm_3adim_matematik,"19. Permütasyon, Kombinasyon, Binom · 1. Adım",9,122,good,,shared
+y3,ogm_3adim_matematik,2. Kümeler · 1. Adım,13,20,good,,K0243
+y3,ogm_3adim_matematik,2. Kümeler · 1. Adım,14,20,good,,K0050
+y3,ogm_3adim_matematik,2. Kümeler · 3. Adım,10,24,good,,shared
+y3,ogm_3adim_matematik,2. Kümeler · 3. Adım,2,23,good,,shared
+y3,ogm_3adim_matematik,2. Kümeler · 3. Adım,9,24,good,,shared
+y3,ogm_3adim_matematik,20. Olasılık · 3. Adım,9,132,good,,K0473
+y3,ogm_3adim_matematik,21. Fonksiyon Kavramı ve Özellikleri · 1. Adım,3,133,good,,K0041
+y3,ogm_3adim_matematik,22. Polinomlar ve Çarpanlara Ayırma · 1. Adım,1,139,good,,shared
+y3,ogm_3adim_matematik,"23. İkinci Dereceden Denklemler, Karmaşık Sayılar · 2. Adım",1,147,good,,K0460
+y3,ogm_3adim_matematik,"23. İkinci Dereceden Denklemler, Karmaşık Sayılar · 2. Adım",2,147,good,,shared
+y3,ogm_3adim_matematik,"23. İkinci Dereceden Denklemler, Karmaşık Sayılar · 3. Adım",6,149,good,,shared
+y3,ogm_3adim_matematik,"24. Üçgende Temel Kavramlar, Üçgen Eşitsizliği, Üçgenin Yardımcı Elemanları · 1. Adım",8,152,good,,shared
+y3,ogm_3adim_matematik,25. Üçgende Eşlik ve Benzerlik · 2. Adım,5,160,good,,K0249
+y3,ogm_3adim_matematik,25. Üçgende Eşlik ve Benzerlik · 3. Adım,3,161,good,,shared
+y3,ogm_3adim_matematik,26. Üçgenler · 1. Adım,8,164,good,,shared
+y3,ogm_3adim_matematik,27. Dik Üçgen ve Trigonometri · 1. Adım,3,169,good,,shared
+y3,ogm_3adim_matematik,28. Üçgenin Alanı · 2. Adım,2,177,good,,shared
+y3,ogm_3adim_matematik,29. Çokgenlerin ve Dörtgenlerin Özellikleri · 1. Adım,4,181,good,,K0411
+y3,ogm_3adim_matematik,29. Çokgenlerin ve Dörtgenlerin Özellikleri · 2. Adım,8,184,good,,shared
+y3,ogm_3adim_matematik,"3. Temel Kavramlar, Sayı Basamakları, Sayı Kümeleri - 1 · 2. Adım",2,27,good,,shared
+y3,ogm_3adim_matematik,"3. Temel Kavramlar, Sayı Basamakları, Sayı Kümeleri - 1 · 3. Adım",6,30,good,,shared
+y3,ogm_3adim_matematik,"30. Yamuk, Paralelkenar · 1. Adım",7,188,good,,shared
+y3,ogm_3adim_matematik,"30. Yamuk, Paralelkenar · 3. Adım",5,192,good,,K0068
+y3,ogm_3adim_matematik,"30. Yamuk, Paralelkenar · 3. Adım",6,192,good,,shared
+y3,ogm_3adim_matematik,"32. Kare, Deltoid · 1. Adım",2,199,good,,shared
+y3,ogm_3adim_matematik,"32. Kare, Deltoid · 1. Adım",3,199,good,,shared
+y3,ogm_3adim_matematik,"32. Kare, Deltoid · 2. Adım",3,201,good,,K0026
+y3,ogm_3adim_matematik,"32. Kare, Deltoid · 2. Adım",7,202,good,,K0002
+y3,ogm_3adim_matematik,"32. Kare, Deltoid · 3. Adım",5,204,good,,K0290
+y3,ogm_3adim_matematik,33. Dörtgenler · 2. Adım,1,207,good,,shared
+y3,ogm_3adim_matematik,34. Katı Cisimler - Prizmalar · 1. Adım,1,211,good,,shared
+y3,ogm_3adim_matematik,"4. Temel Kavramlar, Sayı Basamakları, Sayı Kümeleri - 2 · 3. Adım",7,36,good,,shared
+y3,ogm_3adim_matematik,5. Bölme - Bölünebilme Kuralları · 1. Adım,9,37,good,,shared
+y3,ogm_3adim_matematik,5. Bölme - Bölünebilme Kuralları · 2. Adım,4,39,good,,shared
+y3,ogm_3adim_matematik,5. Bölme - Bölünebilme Kuralları · 2. Adım,7,40,good,,shared
+y3,ogm_3adim_matematik,"6. EBOB - EKOK, Periyodik Olarak Tekrar Eden Durumlar · 1. Adım",8,44,good,,shared
+y3,ogm_3adim_matematik,"6. EBOB - EKOK, Periyodik Olarak Tekrar Eden Durumlar · 3. Adım",2,47,good,,shared
+y3,ogm_3adim_matematik,7. Birinci Dereceden Denklem ve Eşitsizlikler - 1 · 1. Adım,1,49,good,,shared
+y3,ogm_3adim_matematik,7. Birinci Dereceden Denklem ve Eşitsizlikler - 1 · 1. Adım,5,49,good,,shared
+y3,ogm_3adim_matematik,7. Birinci Dereceden Denklem ve Eşitsizlikler - 1 · 1. Adım,7,50,good,,shared
+y3,ogm_3adim_matematik,8. Birinci Dereceden Denklem ve Eşitsizlikler - 2 · 1. Adım,3,55,good,,shared
+y3,ogm_3adim_matematik,8. Birinci Dereceden Denklem ve Eşitsizlikler - 2 · 1. Adım,7,55,good,,shared
+y3,ogm_3adim_matematik,8. Birinci Dereceden Denklem ve Eşitsizlikler - 2 · 2. Adım,10,58,good,,shared
+y3,ogm_yks_kampi,Biyoloji Test-12,5,257,good,,shared
+y3,ogm_yks_kampi,Biyoloji Test-3,10,240,good,,shared
+y3,ogm_yks_kampi,Biyoloji Test-3,9,240,good,,shared
+y3,ogm_yks_kampi,Biyoloji Test-5,1,243,good,,K0383
+y3,ogm_yks_kampi,Biyoloji Test-5,5,243,good,,K0234
+y3,ogm_yks_kampi,Biyoloji Test-6,3,245,good,,shared
+y3,ogm_yks_kampi,Biyoloji Test-7,5,247,good,,K0085
+y3,ogm_yks_kampi,Biyoloji Test-9,3,251,good,,shared
+y3,ogm_yks_kampi,Coğrafya Test-12,6,106,good,,K0276
+y3,ogm_yks_kampi,Coğrafya Test-2,1,85,good,,K0399
+y3,ogm_yks_kampi,Coğrafya Test-2,5,85,good,,shared
+y3,ogm_yks_kampi,Coğrafya Test-3,3,87,good,,shared
+y3,ogm_yks_kampi,Coğrafya Test-4,8,90,good,,shared
+y3,ogm_yks_kampi,Felsefe Test-4,10,116,good,,K0190
+y3,ogm_yks_kampi,Felsefe Test-7,10,122,good,,K0160
+y3,ogm_yks_kampi,Felsefe Test-7,9,122,good,,K0252
+y3,ogm_yks_kampi,Felsefe Test-8,6,124,good,,K0116
+y3,ogm_yks_kampi,Fizik Test-1,10,184,good,,shared
+y3,ogm_yks_kampi,Fizik Test-1,9,184,good,,shared
+y3,ogm_yks_kampi,Fizik Test-10,3,201,good,,K0495
+y3,ogm_yks_kampi,Fizik Test-3,9,188,good,,shared
+y3,ogm_yks_kampi,Fizik Test-5,8,192,good,,shared
+y3,ogm_yks_kampi,Fizik Test-9,5,200,good,,K0114
+y3,ogm_yks_kampi,Kimya Test-11,4,227,good,,shared
+y3,ogm_yks_kampi,Kimya Test-13,4,231,good,,shared
+y3,ogm_yks_kampi,Kimya Test-13,5,232,good,,shared
+y3,ogm_yks_kampi,Kimya Test-2,11,210,good,,K0420
+y3,ogm_yks_kampi,Kimya Test-6,5,218,good,,K0404
+y3,ogm_yks_kampi,Kimya Test-8,5,221,good,,K0248
+y3,ogm_yks_kampi,Kimya Test-9,8,224,good,,shared
+y3,ogm_yks_kampi,Matematik Test-1,9,132,good,,shared
+y3,ogm_yks_kampi,Matematik Test-16,3,161,good,,shared
+y3,ogm_yks_kampi,Matematik Test-16,7,162,good,,shared
+y3,ogm_yks_kampi,Matematik Test-20,1,169,good,,K0004
+y3,ogm_yks_kampi,Matematik Test-3,7,136,good,,K0279
+y3,ogm_yks_kampi,Matematik Test-5,2,139,good,,K0142
+y3,ogm_yks_kampi,Matematik Test-6,3,141,good,,K0141
+y3,ogm_yks_kampi,Matematik Test-7,2,143,good,,K0275
+y3,ogm_yks_kampi,Matematik Test-7,8,144,good,,K0231
+y3,ogm_yks_kampi,Matematik Test-9,1,147,good,,K0097
+y3,ogm_yks_kampi,Tarih Test-2,1,63,good,,shared
+y3,ogm_yks_kampi,Tarih Test-2,5,64,good,,K0209
+y3,ogm_yks_kampi,Tarih Test-3,10,66,neighbour,last option of question 9 (E) stands at the top,shared
+y3,ogm_yks_kampi,Türkçe Test-1,6,13,good,,K0100
+y3,ogm_yks_kampi,Türkçe Test-10,4,31,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-13,8,38,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-15,1,41,good,,K0192
+y3,ogm_yks_kampi,Türkçe Test-16,3,43,good,,K0221
+y3,ogm_yks_kampi,Türkçe Test-16,6,44,good,,K0055
+y3,ogm_yks_kampi,Türkçe Test-18,9,48,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-20,9,52,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-21,8,54,good,,K0203
+y3,ogm_yks_kampi,Türkçe Test-22,2,55,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-22,4,55,good,,K0462
+y3,ogm_yks_kampi,Türkçe Test-5,4,21,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-5,5,21,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-6,7,24,good,,shared
+y3,ogm_yks_kampi,Türkçe Test-7,4,25,good,,K0469
+y3,ogm_yks_kampi,Türkçe Test-7,5,26,good,,K0118
+y3,ogm_yks_kampi,Türkçe Test-9,1,29,good,,K0174
+y3,sanliurfa_odm_2020,Din,2,39,good,,K0134
+y3,sanliurfa_odm_2020,Din,3,39,good,,shared
+y3,sanliurfa_odm_2020,Din,4,40,missed,,
+y3,sanliurfa_odm_2020,Din,6,40,good,,K0046
+y3,sanliurfa_odm_2020,Din,7,40,good,,shared
+y3,sanliurfa_odm_2020,Din,9,41,good,,K0440
+y3,sanliurfa_odm_2020,Fen Bilimleri,10,25,good,,shared
+y3,sanliurfa_odm_2020,Fen Bilimleri,13,26,good,,K0184
+y3,sanliurfa_odm_2020,Fen Bilimleri,14,26,good,,shared
+y3,sanliurfa_odm_2020,Fen Bilimleri,18,29,good,,K0293
+y3,sanliurfa_odm_2020,Fen Bilimleri,2,20,good,,K0039
+y3,sanliurfa_odm_2020,Fen Bilimleri,21,30,good,,K0211
+y3,sanliurfa_odm_2020,Fen Bilimleri,26,33,good,,K0042
+y3,sanliurfa_odm_2020,Fen Bilimleri,3,21,good,,K0131
+y3,sanliurfa_odm_2020,Fen Bilimleri,4,21,good,,shared
+y3,sanliurfa_odm_2020,Fen Bilimleri,5,22,good,,shared
+y3,sanliurfa_odm_2020,Fen Bilimleri,6,23,good,,K0356
+y3,sanliurfa_odm_2020,Fen Bilimleri,7,23,good,,K0484
+y3,sanliurfa_odm_2020,Fen Bilimleri,8,24,good,,K0286
+y3,sanliurfa_odm_2020,Matematik,1,12,good,,K0502
+y3,sanliurfa_odm_2020,Matematik,12,18,good,,K0139
+y3,sanliurfa_odm_2020,Matematik,2,13,good,,K0454
+y3,sanliurfa_odm_2020,Matematik,6,15,good,,K0464
+y3,sanliurfa_odm_2020,Matematik,9,16,good,,shared
+y3,sanliurfa_odm_2020,Türkçe,1,3,neighbour,question 2 inside,K0138
+y3,sanliurfa_odm_2020,Türkçe,10,7,good,,shared
+y3,sanliurfa_odm_2020,Türkçe,13,8,good,,shared
+y3,sanliurfa_odm_2020,Türkçe,14,9,good,,shared
+y3,sanliurfa_odm_2020,Türkçe,16,9,good,,K0161
+y3,sanliurfa_odm_2020,Türkçe,17,9,good,,shared
+y3,sanliurfa_odm_2020,Türkçe,19,10,good,,K0076
+y3,sanliurfa_odm_2020,Türkçe,2,3,missed,,
+y3,sanliurfa_odm_2020,Türkçe,3,4,good,,K0350
+y3,sanliurfa_odm_2020,Türkçe,4,5,good,,K0240
+y3,sanliurfa_odm_2020,Türkçe,5,5,good,,K0498
+y3,sanliurfa_odm_2020,Türkçe,6,6,good,,K0410
+y3,sanliurfa_odm_2020,Türkçe,7,6,good,,shared
+y3,sanliurfa_odm_2020,Türkçe,9,7,missed,,
+y3,sanliurfa_odm_2020,İngilizce,10,46,good,,K0267
+y3,sanliurfa_odm_2020,İngilizce,11,46,good,,K0407
+y3,sanliurfa_odm_2020,İngilizce,12,47,good,,K0320
+y3,sanliurfa_odm_2020,İngilizce,13,47,good,,K0029
+y3,sanliurfa_odm_2020,İngilizce,15,48,good,,K0264
+y3,sanliurfa_odm_2020,İngilizce,19,50,good,,K0409
+y3,sanliurfa_odm_2020,İngilizce,2,42,good,,K0377
+y3,sanliurfa_odm_2020,İngilizce,20,50,good,,K0163
+y3,sanliurfa_odm_2020,İngilizce,21,51,good,,K0481
+y3,sanliurfa_odm_2020,İngilizce,24,53,missed,,
+y3,sanliurfa_odm_2020,İngilizce,26,54,cut,right part with options C and D missing,K0155
+y3,sanliurfa_odm_2020,İngilizce,27,54,good,,shared
+y3,sanliurfa_odm_2020,İngilizce,4,43,good,,K0369
+y3,sanliurfa_odm_2020,İngilizce,5,44,good,,shared
+y3,sanliurfa_odm_2020,İngilizce,7,44,good,,K0384
+y3,sanliurfa_odm_2020,İnkılap,2,35,good,,shared
+y3,sanliurfa_odm_2020,İnkılap,3,36,good,,K0322
+y3,sanliurfa_odm_2020,İnkılap,4,36,good,,K0074
+y3,sanliurfa_odm_2020,İnkılap,5,37,good,,shared
+y3,sanliurfa_odm_2020,İnkılap,6,37,good,,shared
+y3,sanliurfa_odm_2020,İnkılap,7,38,good,,shared
+y3,sanliurfa_odm_2020,İnkılap,8,38,good,,K0015
+y3,tekirdag_fen1,Fen Bilimleri 1,1,2,good,,K0201
+y3,tekirdag_fen1,Fen Bilimleri 1,10,7,good,,K0232
+y3,tekirdag_fen1,Fen Bilimleri 1,11,8,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,12,8,good,,K0258
+y3,tekirdag_fen1,Fen Bilimleri 1,13,9,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,14,9,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,15,10,good,,K0477
+y3,tekirdag_fen1,Fen Bilimleri 1,16,11,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,17,11,good,,K0135
+y3,tekirdag_fen1,Fen Bilimleri 1,18,12,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,19,12,good,,K0376
+y3,tekirdag_fen1,Fen Bilimleri 1,2,3,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,20,13,good,,K0070
+y3,tekirdag_fen1,Fen Bilimleri 1,3,3,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,4,4,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,5,4,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,6,5,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,7,5,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,8,6,good,,shared
+y3,tekirdag_fen1,Fen Bilimleri 1,9,7,good,,shared
+y3,tekirdag_mat2,Matematik 2,1,2,good,,shared
+y3,tekirdag_mat2,Matematik 2,10,6,good,,shared
+y3,tekirdag_mat2,Matematik 2,11,6,good,,K0316
+y3,tekirdag_mat2,Matematik 2,12,7,good,,K0470
+y3,tekirdag_mat2,Matematik 2,13,8,good,,K0265
+y3,tekirdag_mat2,Matematik 2,14,8,good,,shared
+y3,tekirdag_mat2,Matematik 2,15,9,good,,K0485
+y3,tekirdag_mat2,Matematik 2,16,9,good,,K0504
+y3,tekirdag_mat2,Matematik 2,17,10,good,,K0324
+y3,tekirdag_mat2,Matematik 2,18,10,good,,K0287
+y3,tekirdag_mat2,Matematik 2,19,11,good,,K0198
+y3,tekirdag_mat2,Matematik 2,2,2,good,,shared
+y3,tekirdag_mat2,Matematik 2,20,11,good,,K0058
+y3,tekirdag_mat2,Matematik 2,3,3,good,,shared
+y3,tekirdag_mat2,Matematik 2,4,3,good,,shared
+y3,tekirdag_mat2,Matematik 2,5,4,good,,shared
+y3,tekirdag_mat2,Matematik 2,6,4,good,,K0373
+y3,tekirdag_mat2,Matematik 2,7,4,good,,shared
+y3,tekirdag_mat2,Matematik 2,8,4,good,,shared
+y3,tekirdag_mat2,Matematik 2,9,5,missed,,
+y3,tekirdag_tr4,Türkçe 4,1,2,good,,shared
+y3,tekirdag_tr4,Türkçe 4,10,5,good,,K0088
+y3,tekirdag_tr4,Türkçe 4,11,6,good,,shared
+y3,tekirdag_tr4,Türkçe 4,12,7,good,,K0312
+y3,tekirdag_tr4,Türkçe 4,13,7,good,,K0154
+y3,tekirdag_tr4,Türkçe 4,14,7,good,,shared
+y3,tekirdag_tr4,Türkçe 4,15,7,good,,shared
+y3,tekirdag_tr4,Türkçe 4,16,8,good,,K0261
+y3,tekirdag_tr4,Türkçe 4,17,8,good,,K0028
+y3,tekirdag_tr4,Türkçe 4,18,9,good,,K0362
+y3,tekirdag_tr4,Türkçe 4,19,9,good,,shared
+y3,tekirdag_tr4,Türkçe 4,2,2,good,,shared
+y3,tekirdag_tr4,Türkçe 4,20,9,missed,,
+y3,tekirdag_tr4,Türkçe 4,3,3,good,,K0172
+y3,tekirdag_tr4,Türkçe 4,4,3,good,,K0347
+y3,tekirdag_tr4,Türkçe 4,5,3,good,,shared
+y3,tekirdag_tr4,Türkçe 4,6,4,good,,K0024
+y3,tekirdag_tr4,Türkçe 4,7,4,good,,K0325
+y3,tekirdag_tr4,Türkçe 4,8,5,good,,shared
+y3,tekirdag_tr4,Türkçe 4,9,5,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,1,2,good,,K0342
+y3,tubitak2025_ortaokul_mat,Matematik,10,6,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,11,6,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,12,6,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,13,8,good,,K0084
+y3,tubitak2025_ortaokul_mat,Matematik,14,8,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,15,8,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,16,8,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,17,10,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,18,10,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,19,10,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,2,2,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,20,10,good,,K0186
+y3,tubitak2025_ortaokul_mat,Matematik,21,12,good,,K0188
+y3,tubitak2025_ortaokul_mat,Matematik,22,12,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,23,12,good,,K0393
+y3,tubitak2025_ortaokul_mat,Matematik,24,12,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,25,14,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,26,14,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,27,14,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,28,14,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,29,16,good,,K0360
+y3,tubitak2025_ortaokul_mat,Matematik,3,2,good,,K0121
+y3,tubitak2025_ortaokul_mat,Matematik,30,16,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,31,16,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,32,16,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,4,2,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,5,4,good,,K0013
+y3,tubitak2025_ortaokul_mat,Matematik,6,4,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,7,4,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,8,4,good,,shared
+y3,tubitak2025_ortaokul_mat,Matematik,9,6,good,,K0226
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,1,3,missed,,
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,10,4,missed,,
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,12,5,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,13,5,cut,options missing,K0143
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,14,5,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,16,6,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,17,6,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,19,7,good,,K0436
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,2,3,good,,K0253
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,20,7,cut,upper line of the formula cut,K0228
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,21,7,cut,options missing,K0233
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,22,7,good,,K0159
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,23,7,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,24,8,good,,K0474
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,26,8,good,,K0382
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,28,8,cut,options d and e missing,K0326
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,3,3,good,,K0170
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,30,9,good,,K0007
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,31,9,good,,K0222
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,32,9,cut,nearly empty frame above the question,K0180
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,33,9,good,,K0327
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,34,9,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,35,9,neighbour,part of question 32 inside,K0219
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,36,10,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,37,10,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,39,11,good,,K0027
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,4,3,good,,K0307
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,41,12,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,42,12,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,44,13,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,46,13,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,47,13,good,,K0442
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,49,14,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,5,3,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,50,14,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,53,15,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,54,16,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,55,16,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,56,16,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,57,17,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,58,17,good,,K0099
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,6,4,good,,K0450
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,60,18,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,61,18,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,62,18,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,64,19,good,,K0212
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,65,20,good,,K0419
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,66,20,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,67,20,good,,K0306
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,68,21,good,,K0158
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,69,21,good,,K0202
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,7,4,good,,K0104
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,71,22,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,72,22,good,,K0063
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,73,22,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,76,24,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,77,24,good,,K0103
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,78,24,good,,shared
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,80,25,missed,,
+y3,ytu_yos_2019,Matematik ve Genel Yetenek,9,4,cut,options missing,K0057
