@@ -62,7 +62,7 @@ def main():
         data, problems = dogru_yap.build(key, spec, pdfs)
         text = json.dumps(data, ensure_ascii=False, indent=0) + "\n"
         (truth / f"{key}.json").write_text(text, encoding="utf-8")
-        same = text == (HERE / f"dogru{ek}" / f"{key}.json").read_text(encoding="utf-8")
+        same = json.loads(text) == json.loads((HERE / f"dogru{ek}" / f"{key}.json").read_text(encoding="utf-8"))
         wrong += not same or bool(problems)
     print(f"answer files: {len(specs)} built again from the booklets, {len(specs) - wrong} identical to ours")
     source = HERE / "sonuc" / a.surum
