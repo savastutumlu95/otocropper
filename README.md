@@ -15,7 +15,7 @@
 
 Burası programın herkese açık testi. Program: [okulyazilimevi.com/otocropper](https://okulyazilimevi.com/otocropper/). Yeni sürüm önce bir okulda denenecek.
 
-**Bir öğretmen gözü eksik.** Kesimlere şimdiye kadar yalnız bir yapay zekâ baktı. Siz bakarsanız ya da testi tekrarlarsanız, ne bulduğunuzu bana yazın.
+**Dışarıdan bir göz eksik.** Kesimleri bir yapay zekâ değerlendirdi; dışarıdan henüz kimse bakmadı. Testi tekrarlarsanız ne bulduğunuzu bana yazın.
 
 ## English
 

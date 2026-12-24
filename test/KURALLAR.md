@@ -131,3 +131,12 @@ team is building. Three things follow:
     «ready to use» would be 94 of 100 instead of 89 (1.0.5: 26 instead of 24). The 89 is the figure we quote.
 22. **Hangs of «New 4»:** 1 in 38 runs, while cutting a book of 262 pages, a step its new time limit does not cover; the second start finished it.
     In another run the time limit restarted the text reader by itself, as meant.
+23. **24 December, 11:25, a mistake in this test, against the program tested.** Notes 12 and 22 count hangs. The watcher that found them added up the
+    processor time of the living processes only. When a helper that had worked long came to its end, the sum fell, and the rest had to work as
+    long again before it counted as work; so it could stop a healthy run. The times prove it for «New 4»: the stopped run lasted 522 seconds at
+    most, and its last line is of second 501, so it cannot have stood still for 300. **«New 4»: no hang in 38 runs.** For «New 3» (1 in 32) the
+    times allow both; it is not shown. For «New 1» one of the two was looked at while it stood, in Apple's text reader; the other was the
+    watcher's word. Found while testing the next version, when a run was stopped less than three minutes after it had written a file. The
+    watcher now adds up the work of every process, finished ones included; tried on healthy work, which the old one stopped and the new one
+    lets through, and on a real standstill, which the new one finds. No count of questions, numbers or cuts depends on this: a stopped run
+    was started again and finished.

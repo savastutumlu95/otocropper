@@ -59,17 +59,18 @@ Six booklets as scanned copies: 307 of 313 found (old: 201).
 2. **The numbers and the tests.** It works them out for the whole book at once: 4 wrong numbers in 3,255 found questions. The old one had 300 in 2,767.
 
 ## What is still wrong
-*As of 24 December 2026. Points 1 and 4 are being mended; when that is tested, the lines change here and carry the new date.*
+*As of 24 December 2026. Point 1 is being mended; when that is tested, the lines change here and carry the new date.*
 
 1. **What it says about itself is mostly not true.** It announced 54 missing questions; 6 were really missing. It missed 29 and named 6 of them. Its warning «this book could not be read fully» stood on four booklets: right on one, a false alarm on three (nothing, 1 of 90 and 6 of 96 questions were missing). A twenty-question test with two missing got no warning.
 2. **Printed solutions.** Where the solution stands under the question, 14 of 19 cuts show it. Such a booklet cannot be handed to a class as it comes out.
 3. **Options, pictures, reading texts.** On the first twelve booklets 5 of 100 cuts are not whole: options below the frame, a picture on the right, a gap text or reading text left out. Of the 48 bad cuts I saw in all, 5 carried a mark.
-4. **It got stuck once in 38 runs,** in the middle of cutting the longest book. A second start took up the work and finished it.
+
+**Taken back on 24 December, 11:30: «It got stuck once in 38 runs».** That stood here as point 4 since the morning, and it was wrong. The fault was mine: the program I watched the runs with counted working time wrongly and stopped a healthy run, about twenty seconds after its last sign of life. In 38 runs I have not seen this version stand still ([test/KURALLAR.md](test/KURALLAR.md), note 23).
 
 ## How it was judged
-The same questions, drawn before the first run; on the new booklets 20 from each. The cuts of all versions were mixed under neutral names, judged, and the notes sealed before the key was opened. Where two versions had made the same frame, it got one verdict; 60 of those were mixed in again on the first twelve booklets and all 60 got the same verdict as before. **The judge was one AI agent. No person has judged these cuts yet.**
+The same questions, drawn before the first run; on the new booklets 20 from each. The cuts of all versions were mixed under neutral names, judged, and the notes sealed before the key was opened. Where two versions had made the same frame, it got one verdict; 60 of those were mixed in again on the first twelve booklets and all 60 got the same verdict as before. **The judge was one AI agent. Nobody outside has judged these cuts yet.**
 
-One flaw of my own counting, found while judging: a number standing just outside a frame in the next column can be taken for the frame's own. I left the rule as it was written. Counted strictly, the fourth form would have 2,831 found and 3 wrong numbers, the third 2,703 found; on the six new booklets nothing changes for the new version ([test/KURALLAR.md](test/KURALLAR.md), notes 13 to 22).
+One flaw of my own counting, found while judging: a number standing just outside a frame in the next column can be taken for the frame's own. I left the rule as it was written. Counted strictly, the fourth form would have 2,831 found and 3 wrong numbers, the third 2,703 found; on the six new booklets nothing changes for the new version ([test/KURALLAR.md](test/KURALLAR.md), notes 13 to 23).
 
 The second form was replaced before it ran; the first found 2,699.
 
@@ -90,4 +91,4 @@ We did all of that from an empty folder on 24 December: the same tables. To cut 
 The booklets belong to their issuers and are not in this repository. Please do not pass them on.
 
 ## What this test does not show
-Books for small children, two pages scanned as one, photographs taken with a phone, handwriting on the page, languages other than Turkish and a little English and French. Nobody outside has repeated it yet, and no teacher has judged the cuts. If you do, tell me what you got: savas@stratagem-systems.com
+Books for small children, two pages scanned as one, photographs taken with a phone, handwriting on the page, languages other than Turkish and a little English and French. Nobody outside has repeated it or judged the cuts yet. If you do, tell me what you got: savas@stratagem-systems.com
