@@ -140,3 +140,8 @@ team is building. Three things follow:
     watcher now adds up the work of every process, finished ones included; tried on healthy work, which the old one stopped and the new one
     lets through, and on a real standstill, which the new one finds. No count of questions, numbers or cuts depends on this: a stopped run
     was started again and finished.
+24. **24 December, noon, «New 4.1» (commit cc2b099).** Handed in as «same cuts, better notices». Run on all eighteen booklets and compared with
+    «New 4» frame by frame (page, number, unit, test, every edge within 0.1 % of the page): 3,289 frames, no difference. So no cut was judged
+    again. Notices, by rule 15: 9 made, 7 true, against 54 and 6; warnings for a whole booklet: none, against one right and three false; two
+    silent failures, against one. Its team knew the figures of «New 4» and the reasons behind the false notices, no page and no name: a
+    second attempt at a known task. No run stood still; one was stopped by the faulty watcher of note 23 and finished on its second start.

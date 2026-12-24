@@ -2,7 +2,7 @@
 
 **On six exam booklets it met for the first time, the new version handed over about 89 of 100 questions ready to use: whole, and with the right number. The old one: 24.** On the first twelve booklets it is 97 against 80, but there the builders already knew what had gone wrong.
 
-*Old version: 1.0.5; its own page with every failure is [TEST-1.0.5.md](TEST-1.0.5.md). New version: the fourth form of a new engine, tested on 24 December 2026. It is not the app you can get today.*
+*Old version: 1.0.5; its own page with every failure is [TEST-1.0.5.md](TEST-1.0.5.md). New version: the fourth form of a new engine, tested on 24 December 2026. A form 4.1 of the same day differs only in what it says about itself: on all eighteen booklets its 3,289 frames are the same, so every figure here holds for it too. It is not the app you can get today.*
 
 ## The six new booklets
 436 questions, 187 pages, 5 issuers. Three of them have a large seal printed behind the text and one prints the solution under every question: I chose them because that is where it had failed, or might.
@@ -59,9 +59,9 @@ Six booklets as scanned copies: 307 of 313 found (old: 201).
 2. **The numbers and the tests.** It works them out for the whole book at once: 4 wrong numbers in 3,255 found questions. The old one had 300 in 2,767.
 
 ## What is still wrong
-*As of 24 December 2026. Point 1 is being mended; when that is tested, the lines change here and carry the new date.*
+*As of 24 December 2026, noon.*
 
-1. **What it says about itself is mostly not true.** It announced 54 missing questions; 6 were really missing. It missed 29 and named 6 of them. Its warning «this book could not be read fully» stood on four booklets: right on one, a false alarm on three (nothing, 1 of 90 and 6 of 96 questions were missing). A twenty-question test with two missing got no warning.
+1. **It doesn't tell you everything it missed.** Of the 29 missed questions it points to 7, by their page. What it does say is now mostly true: 9 notices, 7 of them right. In the morning it had been 54 notices and only 6 right, and a false alarm for three whole booklets; those are gone. But two booklets with a tenth of their questions missing (5 of 50, 2 of 20) got no warning either. This was mended after the builders had read the morning's figures, on the same eighteen booklets, so it is a second attempt at a known task.
 2. **Printed solutions.** Where the solution stands under the question, 14 of 19 cuts show it. Such a booklet cannot be handed to a class as it comes out.
 3. **Options, pictures, reading texts.** On the first twelve booklets 5 of 100 cuts are not whole: options below the frame, a picture on the right, a gap text or reading text left out. Of the 48 bad cuts I saw in all, 5 carried a mark.
 
@@ -70,7 +70,7 @@ Six booklets as scanned copies: 307 of 313 found (old: 201).
 ## How it was judged
 The same questions, drawn before the first run; on the new booklets 20 from each. The cuts of all versions were mixed under neutral names, judged, and the notes sealed before the key was opened. Where two versions had made the same frame, it got one verdict; 60 of those were mixed in again on the first twelve booklets and all 60 got the same verdict as before. **The judge was one AI agent. Nobody outside has judged these cuts yet.**
 
-One flaw of my own counting, found while judging: a number standing just outside a frame in the next column can be taken for the frame's own. I left the rule as it was written. Counted strictly, the fourth form would have 2,831 found and 3 wrong numbers, the third 2,703 found; on the six new booklets nothing changes for the new version ([test/KURALLAR.md](test/KURALLAR.md), notes 13 to 23).
+One flaw of my own counting, found while judging: a number standing just outside a frame in the next column can be taken for the frame's own. I left the rule as it was written. Counted strictly, the fourth form would have 2,831 found and 3 wrong numbers, the third 2,703 found; on the six new booklets nothing changes for the new version ([test/KURALLAR.md](test/KURALLAR.md), notes 13 to 24).
 
 The second form was replaced before it ran; the first found 2,699.
 
@@ -85,7 +85,7 @@ The second form was replaced before it ran; the first found 2,699.
 cd test
 uv run tekrar.py --surum yeni4 --kume b
 ```
-Fetches the six booklets from their issuers, compares fingerprints, builds the answer files again and counts the stored results. A minute or two, any computer. Without `--kume b` it takes the first twelve booklets, with `--surum v105` the old version. What the program announced and what was true: `python3 haber.py b yeni4`.
+Fetches the six booklets from their issuers, compares fingerprints, builds the answer files again and counts the stored results. A minute or two, any computer. Without `--kume b` it takes the first twelve booklets, with `--surum v105` the old version. What the program announced and what was true: `python3 haber.py b yeni4 yeni41`.
 
 We did all of that from an empty folder on 24 December: the same tables. To cut the booklets again you need the program itself; we did that for the old version, and all 2,593 frames came out identical.
 The booklets belong to their issuers and are not in this repository. Please do not pass them on.
