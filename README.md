@@ -13,7 +13,7 @@
 
 **Ne kadar iyi?** Yeni sürümde, ilk kez gördüğü altı sınav kitapçığında her 100 sorudan yaklaşık 89’u kimse dokunmadan, bütün ve doğru numarayla çıktı. Eski sürümde bu sayı 24’tü. Sayfanın arkasında mühür olması artık onu durdurmuyor. Çözümü sorunun altında basılı olan kitapçıkta ise çözüm de resmin içinde kaldı. Tablo, bütün hatalar ve testi kendiniz tekrarlamanın yolu [TEST.md](TEST.md)’de (İngilizce).
 
-Burası programın herkese açık testi. Program: [okulyazilimevi.com/otocropper](https://okulyazilimevi.com/otocropper/). Yeni sürüm önce bir okulda denenecek.
+Burası programın herkese açık testi. Program: [okulyazilimevi.com/otocropper](https://okulyazilimevi.com/otocropper/). Yeni sürüm henüz indirmeye açık değil.
 
 **Dışarıdan bir göz eksik.** Kesimleri bir yapay zekâ değerlendirdi; dışarıdan henüz kimse bakmadı. Testi tekrarlarsanız ne bulduğunuzu bana yazın.
 
@@ -25,7 +25,7 @@ A teacher has the book but needs three questions out of it. I built this so that
 
 **How good is it?** With the new version, on six exam booklets it met for the first time, about 89 of every 100 questions came out whole and rightly numbered without anybody touching them. With the old version it was 24. A seal printed behind the text no longer stops it. Where the solution is printed under each question, the solution stays in the picture. The tables and all the failures: [TEST.md](TEST.md).
 
-This is its public test. The app: [okulyazilimevi.com/otocropper](https://okulyazilimevi.com/otocropper/). The new version will be tried at a school first.
+This is its public test. The app: [okulyazilimevi.com/otocropper](https://okulyazilimevi.com/otocropper/). The new version isn’t for download yet.
 
 **Count it yourself**, on any computer, with [uv](https://docs.astral.sh/uv/):
 ```
