@@ -17,7 +17,7 @@ def engine(app, *args):
     env = {"HOME": os.environ["HOME"], "PATH": "/usr/bin:/bin", "TMPDIR": os.environ.get("TMPDIR", "/tmp"),
            "PYTHONHOME": str(res / "Runtime/python"), "PYTHONDONTWRITEBYTECODE": "1", "PYTHONNOUSERSITE": "1",
            "PYTHONUTF8": "1", "TESSERACT_CMD": str(app / "Contents/MacOS/tesseract"),
-           "TESSDATA_PREFIX": str(res / "tessdata")}
+           "TESSDATA_PREFIX": str(res / "tessdata"), "OTO_ARACLAR": str(app / "Contents/MacOS")}
     return [str(app / "Contents/MacOS/otocropper-python"), "-u", "-s", str(res / "engine/native_engine.py"), *args], env
 
 
